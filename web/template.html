@@ -186,6 +186,7 @@ h2:focus,h1:focus{outline:0}
 .awas{display:grid;grid-template-columns:24px minmax(0,1fr);gap:16px;margin-top:16px;padding:16px;background:var(--pasir);border:2px solid var(--tinta);border-radius:8px}
 .awas svg{width:24px;height:24px}
 .awas p{overflow-wrap:anywhere}
+.awas .rujuk{background:var(--kertas)}
 .kosong{background:var(--kertas);border:2px dashed var(--perforasi);border-radius:8px;padding:40px 24px}
 .kosong h3{font-size:1.4rem}
 .kosong p{margin-top:8px;max-width:38em;color:var(--tinta-2)}
@@ -453,7 +454,7 @@ body:has(#filter.buka) .ke-atas{visibility:hidden}
     <a class="tombol-peta" href="#sumber">Buka halaman Sumber</a>
   </div>
   <div class="pesisir" aria-hidden="true">
-    <svg data-laju="26" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice"><circle cx="1050" cy="190" r="66" fill="#fff6dc"/><path fill="#fff" d="M190 150a34 34 0 0 1 62-16 26 26 0 0 1 44 14 18 18 0 0 1 4 36H184a18 18 0 0 1 6-34zM690 96a24 24 0 0 1 45-12 19 19 0 0 1 32 10 13 13 0 0 1 3 26h-84a13 13 0 0 1 4-24z"/></svg>
+    <svg data-laju="26" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice"><circle cx="1050" cy="190" r="66" fill="#fff6dc"/><path fill="#efe6d3" d="M190 150a34 34 0 0 1 62-16 26 26 0 0 1 44 14 18 18 0 0 1 4 36H184a18 18 0 0 1 6-34zM690 96a24 24 0 0 1 45-12 19 19 0 0 1 32 10 13 13 0 0 1 3 26h-84a13 13 0 0 1 4-24z"/></svg>
     <svg data-laju="18" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice"><path fill="#b4d9df" d="M0 560V262q50-44 104-18 40-50 100-20 56-34 96 22 50-14 80 34 40 0 60 30h1000v250zM1440 560V250q-60-52-120-10-50-44-104 6-46-8-70 34-40-4-66 30h-90v250z"/></svg>
     <svg data-laju="11" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice"><path fill="#7cc4d6" d="M0 560V318q60-12 120 0t120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0v242z"/><path fill="#5f9f92" d="M850 330c8-46 40-62 66-60 14-26 54-26 66 2 30-2 48 24 54 58z"/><path fill="#4aa8c1" d="M0 560V372q80-16 160 0t160 0 160 0 160 0 160 0 160 0 160 0 160 0 160 0v188z"/></svg>
     <svg data-laju="5" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice"><path fill="#fff" d="M0 560V432q90-18 180 0t180 0 180 0 180 0 180 0 180 0 180 0 180 0v128z"/><path fill="#1c8bae" d="M0 560V441q90-18 180 0t180 0 180 0 180 0 180 0 180 0 180 0 180 0v119z"/></svg>
@@ -631,9 +632,13 @@ const nilai=(h,s)=>`<span class="harga">${h}${s&&h!=='Gratis'?` <em>/ ${esc(s.re
 /* "Ada, harga nego" menjadi "Ada" dengan keterangan kecil di bawahnya. */
 const nilaiTeks=t=>{const [a,b]=t.split(', ');return nilai(esc(a).replace(/Rp /g,'Rp\u00a0').replace(/ (\/ .+)$/,' <em>$1</em>'))+(b?`<small class="ket-nilai">${esc(b[0].toUpperCase()+b.slice(1))}</small>`:'')};
 /* Nomor sumber selalu di awal baris tanggal, supaya posisinya sama di semua baris. */
-const meta=(o,harga)=>`${harga?'<span class="lencana">Perkiraan</span>':''}<span class="meta">${rujuk(o.sumber)}<span class="terbit">${terbit(tglAsal(o))}</span></span>`;
-/* Baris: [label, isi, asal data, ada angka harga]. Keterangan asal cukup sekali, di baris terakhir dari sumber yang sama. */
-const susun=b=>`<dl class="grup">${b.map(([l,h,o,angka],i)=>`<div class="br"><dt>${ikon(IKON_BARIS[l])}${l}</dt><dd>${h}${o&&(o.sumber||angka)&&!b.slice(i+1).some(x=>x[2]===o)?meta(o,b.some(x=>x[2]===o&&x[3])):''}</dd></div>`).join('')}</dl>`;
+const LENCANA='<span class="lencana">Perkiraan</span>';
+const meta=o=>`<span class="meta">${rujuk(o.sumber)}<span class="terbit">${terbit(tglAsal(o))}</span></span>`;
+/* Baris: [label, isi, asal data, ada angka harga]. Untuk sumber yang sama, lencana cukup di angka terakhir dan tanggal cukup di baris terakhir. */
+const susun=b=>`<dl class="grup">${b.map(([l,h,o,angka],i)=>{
+  const sisa=b.slice(i+1).filter(x=>x[2]===o);
+  return `<div class="br"><dt>${ikon(IKON_BARIS[l])}${l}</dt><dd>${h}${o&&angka&&!sisa.some(x=>x[3])?LENCANA:''}${o&&(o.sumber||angka)&&!sisa.length?meta(o):''}</dd></div>`;
+}).join('')}</dl>`;
 function isiMasuk(o,lengkap){
   const h=tulisHarga(o?.harga);
   return susun([['Masuk',h?nilai(h,o.satuan):nihil,(h||lengkap)&&o,!!h]]);
@@ -820,7 +825,8 @@ let langsung={}; try{langsung=JSON.parse(localStorage.getItem(KUNCI_CUACA))||{}}
 const isiCuaca=p=>{const c=BMKG.pantai[p.nama], l=langsung[c?.adm4]; return tabelCuaca(c,BMKG.diambil,new Date(),l?.ambil>Date.parse(BMKG.diambil)&&Array.isArray(l.ramalan)?l:undefined)};
 async function ambilCuaca(){
   const antre=[...new Set(Object.values(BMKG.pantai).map(c=>c.adm4))].filter(a=>Date.now()-Math.max(langsung[a]?.ambil||0,cobaCuaca[a]||0)>=UMUR_CUACA);
-  const pekerja=async()=>{for(let a;a=antre.shift();){
+  /* Tiga kegagalan berarti BMKG sedang menolak atau jaringan putus: sisa antrean dibatalkan, dicoba lagi setelah 30 menit. */
+  let gagal=0; const pekerja=async()=>{for(let a;a=antre.shift();){
     cobaCuaca[a]=Date.now();
     try{
       const j=await fetch('https://www.bmkg.go.id/publik/cuaca/'+a,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(12000)});
@@ -829,7 +835,7 @@ async function ambilCuaca(){
       try{localStorage.setItem(KUNCI_CUACA,JSON.stringify(langsung))}catch{}
       const p=dlg.open&&perNo.get(+dlg.dataset.no);
       if(p&&BMKG.pantai[p.nama]?.adm4===a) $('#cuaca-detail').innerHTML=isiCuaca(p);
-    }catch(e){console.info('Cuaca BMKG '+a+' memakai data yang tersimpan:',e.message)}
+    }catch(e){if(++gagal>=3) antre.splice(0).forEach(x=>cobaCuaca[x]=Date.now());console.info('Cuaca BMKG '+a+' memakai data yang tersimpan:',e.message)}
   }};
   await Promise.all([pekerja(),pekerja(),pekerja(),pekerja()]);
 }

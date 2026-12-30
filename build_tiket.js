@@ -44,6 +44,9 @@ assert(uji.isiMasuk({ harga: 20000, satuan: 'per orang' }).includes('<em>/ orang
 assert(uji.isiCamp({ tersedia: false }).includes('Tidak boleh') && uji.isiCamp({ tersedia: true, harga: 0 }).includes('Gratis'));
 assert(/Biaya camp.*Belum diketahui.*Sewa tenda.*150\.000/s.test(uji.isiCamp({ tersedia: true, harga: 150000 }, { jenis: 'tenda', satuan: 'tenda' }, true)));
 
+// Lencana Perkiraan hanya menempel pada angka harga, bukan pada baris "Ada" yang sumbernya sama.
+assert(/Gratis<\/span><span class="lencana">/.test(uji.isiCamp({ tersedia: true, harga: 0, sumber: 'https://a.id/x' }, { sewa: 'Ada, harga belum diketahui' })));
+assert.equal(uji.isiCamp({ tersedia: true, harga: 0, sumber: 'https://a.id/x' }, { sewa: 'Ada, harga belum diketahui' }).split('lencana').length, 2);
 const data = JSON.parse(baca('data/pantai.json')), teks = p => [p.catatan, p.catatan_riset, p.deskripsi, p.peringatan?.teks, p.tiket_masuk.catatan, p.parkir.catatan, p.camp.catatan].filter(Boolean).join(' ');
 for (const p of data) {
   assert(!/chunk|daftar ini|camp\.sumber|path gambar|geocoding|cek posisi|\(40\d\)|metadata|natural=|status dikosongkan|tampilkan peringatan|\(\d+ pencarian\)/i.test(teks(p)), `teks internal pada ${p.nama}`);

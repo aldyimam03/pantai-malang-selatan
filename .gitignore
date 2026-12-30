@@ -1,3 +1,19 @@
+# Hanya file proyek di root yang boleh masuk; sisanya diabaikan
+/*
+!/.gitignore
+!/build_tiket.js
+!/tiket-pantai.html
+!/index.html
+!/visualisasi_pantai_malang_selatan.html
+!/pantai_malang_selatan.csv
+!/DESIGN.md
+!/PRODUCT.md
+!/web/
+!/data/
+!/lib/
+!/chunks/
+!/.impeccable/
+
 # Data sensitif dan konfigurasi lokal
 .env
 .env.*
