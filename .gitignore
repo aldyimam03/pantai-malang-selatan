@@ -31,3 +31,6 @@
 *.log
 *.tmp
 node_modules/
+
+# Key Google Maps lokal (dibaca build, tidak di-commit)
+maps.local.json
