@@ -6,6 +6,10 @@ const json = f => JSON.parse(baca(f));
 const aman = o => JSON.stringify(o).replace(/</g, '\\u003c');
 const skrip = s => `<script>${s.replace(/\/\/# sourceMappingURL=.*/g, '').replace(/<\/script/gi, '<\\/script')}</script>`;
 
+const gmaps = fs.existsSync(path.join(__dirname, 'data/gmaps.json')) ? json('data/gmaps.json') : {};
+// Tanpa maps.local.json key kosong: halaman tetap jadi, hanya foto Google yang tidak tampil.
+const kunciMaps = fs.existsSync(path.join(__dirname, 'maps.local.json')) ? json('maps.local.json').key || '' : '';
+
 const isi = {
   LEAFLET_CSS: `<style>${baca('lib/leaflet.css').replace(/url\((images\/|#default)[^)]*\)/g, 'none')}</style>`,
   FONT: `<style>@font-face{font-family:"Familjen Grotesk";font-weight:400 700;font-display:swap;src:url(${b64('lib/familjen-grotesk-latin.woff2', 'font/woff2')}) format("woff2")}.logo-google{background-image:url(${b64('lib/logo-google.png', 'image/png')})}</style>`,
@@ -13,8 +17,8 @@ const isi = {
   GSAP: skrip(baca('lib/gsap.min.js')) + skrip(baca('lib/ScrollTrigger.min.js')),
   LENIS: skrip(baca('lib/lenis.min.js')),
   THREE: `<script>window.__THREE_SRC=${aman(baca('lib/three.module.min.js'))}</script>`,
-  DATA: `<script>window.PANTAI=${aman(JSON.parse(baca('data/pantai.json')))};window.BERKEMAH=${aman(json('data/berkemah.json'))};window.GARIS=${aman(JSON.parse(baca('data/garis-pantai.json')))}</script>`,
-  // Rating hanya dari data/rating.json bila file itu ada; halaman tidak pernah memanggil API.
+  DATA: `<script>window.PANTAI=${aman(JSON.parse(baca('data/pantai.json')))};window.BERKEMAH=${aman(json('data/berkemah.json'))};window.GARIS=${aman(JSON.parse(baca('data/garis-pantai.json')))};window.GMAPS=${aman(gmaps)};window.GMAPS_KEY=${aman(kunciMaps)}</script>`,
+  // Rating hanya dari data/rating.json bila file itu ada. Dari API Google, halaman hanya memanggil foto.
   BMKG: `<script>window.BMKG=${aman(json('data/bmkg.json'))};window.RATING=${aman(fs.existsSync(path.join(__dirname, 'data/rating.json')) ? json('data/rating.json') : {})}</script>`,
 };
 let html = baca('web/template.html');
@@ -30,7 +34,7 @@ blok.forEach(s => new vm.Script(s));
 const templat = baca('web/template.html');
 assert(!/<(script|img|iframe|source)[^>]+src=["']?(https?:)?\/\//i.test(templat) && !/<link[^>]+href=["']?https?:/i.test(templat) && !/url\(["']?https?:/i.test(html), 'ada sumber daya eksternal');
 
-const uji = vm.runInNewContext(/<script id="logika">([\s\S]*?)<\/script>/.exec(templat)[1] + ';({rentang,kelasHarga,cocok,pecahSumber,kumpulkanSumber,nomori,isiCamp,isiMasuk,bertaut,tabelCuaca,ubahBmkg,ikonCuaca,JALUR})');
+const uji = vm.runInNewContext(/<script id="logika">([\s\S]*?)<\/script>/.exec(templat)[1] + ';({atribusiAman,urlFoto,rentang,kelasHarga,cocok,pecahSumber,kumpulkanSumber,nomori,isiCamp,isiMasuk,bertaut,tabelCuaca,ubahBmkg,ikonCuaca,JALUR})');
 const sama = (a, b) => assert.equal(JSON.stringify(a), JSON.stringify(b));
 sama(uji.rentang('Rp 10.000 - Rp 15.000'), [10000, 15000]);
 sama(uji.rentang('5-10 ribu'), [5000, 10000]);
@@ -74,7 +78,12 @@ const segar = uji.tabelCuaca(contohCuaca, cuaca.diambil, awal, { ambil: +awal, r
 assert(baris(segar) === 9 && segar.includes('Diambil langsung dari BMKG, pukul'));
 assert.throws(() => uji.ubahBmkg(jawaban, 'y')); assert.throws(() => uji.ubahBmkg({ data: [] }, 'x'));
 assert(uji.tabelCuaca(undefined).includes('belum tersedia'));
-assert(!/AIza[\w-]{10}|maps\.googleapis|places\.googleapis/.test(html), 'kunci atau panggilan API Google ada di halaman');
+// Key hanya boleh ada di window.GMAPS_KEY, dan satu-satunya endpoint Google API adalah foto.
+assert(!/AIza[\w-]{10}/.test(html.replace(`window.GMAPS_KEY=${aman(kunciMaps)}`, '')), 'kunci API ada di luar window.GMAPS_KEY');
+assert(!/places\.googleapis|maps\.googleapis\.com\/(?!maps\/api\/place\/photo\?)/.test(html), 'panggilan API Google selain foto');
+assert(uji.urlFoto('a&b', 'k') === 'https://maps.googleapis.com/maps/api/place/photo?maxwidth=800&photo_reference=a%26b&key=k' && uji.urlFoto('a', '') === '');
+assert.equal(uji.atribusiAman('<a href="https://maps.google.com/x">A &amp; B</a><img src=x onerror=1>'), '<a href="https://maps.google.com/x" target="_blank" rel="noopener noreferrer">A &amp; B</a>');
+assert(!/<(script|img)|javascript:|onclick/i.test(uji.atribusiAman('<a href="javascript:alert(1)" onclick="x">y</a><scr<b>ipt>')));
 // Tiket di hero memuat label Camp, jadi semua pantainya harus boleh berkemah.
 const hero = [.../const pilihan=\[([^\]]+)\]/.exec(templat)[1].matchAll(/'([^']+)'/g)].map(m => 'Pantai ' + m[1]);
 for (const nama of hero) assert.equal(data.find(p => p.nama === nama)?.camp.tersedia, true, `${nama} di hero tidak boleh camp`);

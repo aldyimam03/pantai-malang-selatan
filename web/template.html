@@ -148,6 +148,8 @@ h2:focus,h1:focus{outline:0}
 .gambar{position:relative;margin:8px 0 8px 8px;border-radius:4px;overflow:hidden;min-height:176px;background:#cfeaf2}
 .gambar svg{position:absolute;inset:0;width:100%;height:100%}
 .gambar .tegak{display:none}
+.gambar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.kredit-foto{flex-wrap:wrap}
 @media (min-width:1241px){.badan .gambar .tegak{display:block}.badan .gambar svg:not(.tegak){display:none}}
 .ket{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.93);color:var(--tinta);font-size:.75rem;line-height:16px;padding:4px 8px;border-radius:4px}
 .isi{display:flex;flex-direction:column;align-items:flex-start;padding:16px 24px}
@@ -487,10 +489,11 @@ body:has(#filter.buka) .ke-atas{visibility:hidden}
     <ul class="poin lisensi">
       <li>Data peta: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap, ODbL</a>.</li>
       <li>Prakiraan cuaca: <a href="https://data.bmkg.go.id/prakiraan-cuaca/" target="_blank" rel="noopener">BMKG</a>, data terbuka per desa. Halaman ini mengambilnya langsung dari bmkg.go.id saat dibuka, paling sering sekali per desa tiap 30 menit, dan memakai data cadangan bila gagal. Nama BMKG ditulis tanpa logo.</li>
+      <li>Foto pantai, alamat, telepon, website, dan jam buka berasal dari Google. Foto diambil langsung dari Google saat halaman dibuka, dan nama pengunggahnya ditulis di detail pantai.</li>
       <li>Logo Google adalah merek dagang Google LLC, dipakai hanya sebagai penanda asal rating. Berkas: <a href="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" target="_blank" rel="noopener">googlelogo_color_272x92dp.png</a>. Halaman ini tidak berafiliasi dengan Google atau BMKG.</li>
       <li>Huruf judul: <a href="https://fonts.google.com/specimen/Familjen+Grotesk" target="_blank" rel="noopener">Familjen Grotesk</a>, hak cipta 2021 The Familjen Grotesk Project Authors, <a href="https://openfontlicense.org" target="_blank" rel="noopener">SIL Open Font License 1.1</a>.</li>
       <li>Pustaka: Leaflet (BSD-2-Clause), three.js (MIT), Lenis (MIT, hak cipta 2024 darkroom.engineering), dan GSAP (lisensi standar GSAP).</li>
-      <li>Ikon dan gambar pantai adalah ilustrasi buatan sendiri, bukan foto.</li>
+      <li>Ikon dan gambar berlabel "Ilustrasi, bukan foto" adalah buatan sendiri.</li>
     </ul>
   </div>
 </section>
@@ -668,6 +671,16 @@ function isiCamp(o,r={},lengkap){
   return susun(b);
 }
 
+const urlFoto=(ref,key)=>ref&&key?`https://maps.googleapis.com/maps/api/place/photo?maxwidth=800&photo_reference=${encodeURIComponent(ref)}&key=${encodeURIComponent(key)}`:'';
+/* Atribusi foto berupa HTML dari Google: hanya tautan http(s) dan teks yang dipertahankan. */
+function atribusiAman(h){
+  const teks=t=>t.replace(/<[^>]*>/g,'').replace(/[<>"']|&(?!#?\w+;)/g,c=>'&#'+c.charCodeAt(0)+';');
+  return String(h??'').split(/(<a\b[^>]*>[\s\S]*?<\/a>)/i).map(x=>{
+    const m=/^<a\b[^>]*?\shref="(https?:\/\/[^"<>]*)"[^>]*>([\s\S]*?)<\/a>$/i.exec(x);
+    return m?`<a href="${m[1]}" target="_blank" rel="noopener noreferrer">${teks(m[2])}</a>`:teks(x);
+  }).join('');
+}
+
 function acak(teks){
   let h=2166136261; for(const c of teks) h=Math.imul(h^c.codePointAt(0),16777619);
   return ()=>{h=h+0x6D2B79F5|0;let t=Math.imul(h^h>>>15,1|h);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
@@ -768,7 +781,29 @@ const namaKec=p=>p.kec===TAK_TAHU?'Kecamatan belum terverifikasi':'Kecamatan '+e
 const km=p=>p.km==null?null:p.km.toLocaleString('id-ID')+' km';
 const AWAS='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5L23 21.5H1z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 9.5v5.5M12 17v2" style="stroke:var(--latar)" stroke-width="2.2"/></svg>';
 const jenisAwas=w=>/terlarang|dilarang|larangan|tidak dibuka untuk umum/i.test(w.kartu+' '+w.teks)?'larang':'hati';
-const gambar=(p,tegak='')=>`<div class="gambar">${ilustrasi(p)}${tegak}<span class="ket">Ilustrasi, bukan foto</span></div>`;
+const fotoGoogle=p=>{const f=GMAPS[p.nama]?.foto?.[0], url=urlFoto(f?.ref,GMAPS_KEY);return url?{url,atribusi:(f.atribusi||[]).map(atribusiAman).join(', ')}:null};
+/* Foto menimpa ilustrasi, jadi bila foto gagal dimuat ilustrasinya sudah ada di bawahnya. */
+const gambar=(p,tegak='')=>{const f=fotoGoogle(p);return `<div class="gambar">${ilustrasi(p)}${tegak}${f?`<img src="${esc(f.url)}" alt="${esc(p.judul)}" loading="lazy" decoding="async">`:''}<span class="ket">${f?'Foto: Google':'Ilustrasi, bukan foto'}</span></div>`};
+document.addEventListener('error',e=>{
+  const kotak=e.target.tagName==='IMG'&&e.target.closest('.gambar'); if(!kotak) return;
+  kotak.querySelector('.ket').textContent='Ilustrasi, bukan foto';
+  if(kotak.nextElementSibling?.classList.contains('kredit-foto')) kotak.nextElementSibling.remove();
+  e.target.remove();
+},true);
+const situs=u=>/^https?:\/\//i.test(u||'')?u:'';
+const tautLuar=(u,teks)=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${teks}</a>`;
+function infoGoogle(p){
+  const g=GMAPS[p.nama];
+  if(!g) return '<p class="nihil">Info Google belum tersedia</p>';
+  const web=situs(g.website), peta=situs(g.tautan_maps);
+  const baris=[['Alamat',esc(g.alamat)||'Belum tersedia'],
+    g.telepon&&['Telepon',`<a href="tel:${esc(g.telepon.replace(/[^\d+]/g,''))}">${esc(g.telepon)}</a>`],
+    web&&['Website',tautLuar(web,esc(inang(web)))],
+    ['Jam buka',g.jam_buka?.length?g.jam_buka.map(esc).join('<br>'):'Jam buka belum tersedia']].filter(Boolean);
+  return `<div class="gulung"><table class="tabel fakta"><tbody>${baris.map(([l,i])=>`<tr><th scope="row">${l}</th><td>${i}</td></tr>`).join('')}</tbody></table></div>
+    ${peta?tautLuar(peta,'Buka di Google Maps').replace('<a ','<a class="tombol-peta" '):''}
+    <p class="atribusi">Data dari Google${g.diambil?`, diambil ${tanggal(g.diambil)}`:''}</p>`;
+}
 const petaLink=p=>p.gmaps?`<a href="${esc(p.gmaps)}" target="_blank" rel="noopener noreferrer">Google Maps<span class="sr"> untuk ${esc(p.judul)}</span></a>`:'Belum ada';
 /* Isi data/rating.json: {"Pantai X": {"rating": 4.5, "jumlah": 1234}}. Tanpa file itu RATING kosong. */
 const isiRating=p=>{const x=RATING[p.nama];return x?.rating!=null?`<p><span class="harga">${x.rating.toLocaleString('id-ID')}</span> dari ${(x.jumlah??0).toLocaleString('id-ID')} ulasan</p>`:'<p class="nihil">Rating belum tersedia</p>'};
@@ -863,16 +898,17 @@ function buka(no){
     const camp=k==='camp', v=(camp?p.camp?.tersedia:f[k])??null, [t,g]=IKON[v];
     return `<li><svg viewBox="0 0 24 24" aria-hidden="true">${g}</svg><span>${FAS[k]}<small>${camp&&v!==null?(v?'Boleh ':'Tidak boleh ')+rujuk(p.camp.sumber):t}</small></span></li>`;
   };
-  const w=p.peringatan, lembar=i=>`<div class="sobekan">${i}</div>`;
+  const foto=fotoGoogle(p), w=p.peringatan, lembar=i=>`<div class="sobekan">${i}</div>`;
   const lokasi=[['Kecamatan',p.kec===TAK_TAHU?'Belum terverifikasi':esc(p.kec)+(p.kec_status?`<small>${esc(p.kec_status)}</small>`:'')],['Desa',esc(p.desa)||'Belum diketahui'],['Tipe',esc(namaTipe(p).replace('Tipe belum','Belum'))],
     ['Koordinat',p.lat!=null?`${p.lat}, ${p.lon}`:'Belum ditemukan'],['Jarak',km(p)?km(p)+'<small>garis lurus dari pusat Kota Malang</small>':'Belum diketahui'],['Peta',petaLink(p)],['Sumber',rujuk(p.sumber)||'Belum tercatat']];
   dlg.innerHTML=`<div class="atas"><span>Tiket no. ${p.no}</span><button type="button" class="tutup" autofocus>Tutup
     <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12"/></svg></button></div>
-  <div class="dalam">${gambar(p)}
+  <div class="dalam">${gambar(p)}${foto?`<p class="atribusi kredit-foto">${foto.atribusi?`<span>Foto: ${foto.atribusi}.</span> `:''}<span>Data dan foto dari Google</span></p>`:''}
     <h2 id="judul-detail">${esc(p.judul)}</h2><p>${namaKec(p)}</p>
     ${w?`<div class="awas ${jenisAwas(w)}" role="note">${AWAS}<div><strong>${esc(w.kartu)}</strong><p>${bertaut(w.teks)} ${rujuk(w.sumber)}</p></div></div>`:''}
     <h3>${ikon('ombak')}Tentang pantai ini</h3>${p.deskripsi?`<p>${bertaut(p.deskripsi)} ${rujuk(p.deskripsi_sumber)}</p>`:'<p class="nihil">Deskripsi belum tersedia</p>'}
     ${catatanPantai(p).length?`<a class="tombol-peta" href="#sumber-catatan-${p.no}">Baca catatan lengkap</a>`:''}
+    <h3>${ikon('toko')}Info Google</h3>${infoGoogle(p)}
     <h3>${ikon('tiket')}Harga tiket</h3><div class="lembar">${lembar(isiMasuk(p.tiket_masuk,true))}${lembar(isiParkir(p.parkir,true))}${lembar(isiCamp(p.camp,BERKEMAH[no],true))}</div>
     <h3>${ikon('toko')}Fasilitas</h3><ul class="fasil">${Object.keys(FAS).map(itemFasil).join('')}</ul>
     ${p.fasilitas_sumber?meta({sumber:p.fasilitas_sumber,tanggal:p.fasilitas_tanggal}):'<span class="terbit">Sumber belum tercatat</span>'}
