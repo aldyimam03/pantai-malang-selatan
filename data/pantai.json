@@ -1,0 +1,4658 @@
+[
+ {
+  "no": 1,
+  "nama": "Pantai Anjat",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4042425,
+  "lon": 112.5464878,
+  "km": 48.1,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.404243,112.546488",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan halaman web yang membahas pantai ini.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 2,
+  "nama": "Pantai Bahagia",
+  "kec": "Bantur",
+  "desa": "",
+  "lat": -8.403281,
+  "lon": 112.5274773,
+  "km": 48.5,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.403281,112.527477",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "Sumber menyebut tidak ada tiket masuk khusus; pengunjung hanya membayar retribusi dan parkir, digabung dalam satu rentang 2.000-10.000. Angka retribusi tersendiri tidak disebut.",
+   "sumber": "https://kumparan.com/seputar-malang/pantai-bahagia-malang-tawarkan-pemandangan-yang-menawan-24NmwU2oIv6",
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "Retribusi dan parkir digabung dalam rentang 2.000-10.000, tidak dirinci per jenis kendaraan.",
+   "sumber": "https://kumparan.com/seputar-malang/pantai-bahagia-malang-tawarkan-pemandangan-yang-menawan-24NmwU2oIv6",
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": null,
+   "parkir": true,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://kumparan.com/seputar-malang/pantai-bahagia-malang-tawarkan-pemandangan-yang-menawan-24NmwU2oIv6",
+  "deskripsi": "Pantai berpasir hitam dengan air biru kehijauan di Sumberbening, Bantur, yang teduh karena dikelilingi pepohonan.",
+  "deskripsi_sumber": "https://kumparan.com/seputar-malang/pantai-bahagia-malang-tawarkan-pemandangan-yang-menawan-24NmwU2oIv6",
+  "catatan_riset": "Hanya satu sumber (konten pengguna kumparan, tanpa tanggal terbit). Sumber menempatkan pantai di Sumberbening, Kecamatan Bantur.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 3,
+  "nama": "Pantai Bajulmati",
+  "kec": "Gedangan",
+  "desa": "Gajahrejo",
+  "lat": -8.4373164,
+  "lon": 112.642247,
+  "km": 50.9,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "",
+  "gmaps": "https://www.google.com/maps?q=-8.437316,112.642247",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Sumber menulis sekitar 10.000. Mamikos (2024-04-05) menyebut angka yang sama.",
+   "sumber": "https://www.hipwee.com/travel/rekomendasi-wisata-pantai-di-malang/",
+   "tanggal": "2026-07-03"
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "Sumber menyebut tarif parkir berbeda menurut jenis kendaraan, tanpa angka.",
+   "sumber": "https://www.hipwee.com/travel/rekomendasi-wisata-pantai-di-malang/",
+   "tanggal": "2026-07-03"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Ada area camping, tarif tidak disebut. Kumparan (tanpa tanggal) menyebut pengunjung harus membawa tenda dan perlengkapan sendiri.",
+   "sumber": "https://www.hipwee.com/travel/rekomendasi-wisata-pantai-di-malang/",
+   "tanggal": "2026-07-03"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://www.hipwee.com/travel/rekomendasi-wisata-pantai-di-malang/",
+  "deskripsi": "Pantai berpasir putih yang dikenal sebagai lokasi konservasi penyu (BSTC), dengan ombak kuat sehingga lebih cocok untuk jalan santai dan foto daripada berenang.",
+  "deskripsi_sumber": "https://www.hipwee.com/travel/rekomendasi-wisata-pantai-di-malang/",
+  "catatan_riset": "Sumber kumparan menyebut berenang dilarang karena ombak besar: https://kumparan.com/seputar-malang/pantai-bajulmati-malang-habitat-penyu-yang-wajib-dikunjungi-24RQ1A1PCCc",
+  "kec_status": null,
+  "fasilitas_tanggal": "2026-07-03",
+  "peringatan": {
+   "kartu": "Berenang dilarang, ombak besar",
+   "teks": "Sumber menyebut berenang dilarang karena ombak besar.",
+   "sumber": "https://kumparan.com/seputar-malang/pantai-bajulmati-malang-habitat-penyu-yang-wajib-dikunjungi-24RQ1A1PCCc"
+  }
+ },
+ {
+  "no": 4,
+  "nama": "Pantai Balekambang",
+  "kec": "Bantur",
+  "desa": "Srigonco",
+  "lat": -8.403315,
+  "lon": 112.539768,
+  "km": 48.2,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "",
+  "gmaps": "https://www.google.com/maps?q=-8.403315,112.539768",
+  "tiket_masuk": {
+   "harga": 20000,
+   "satuan": "per orang",
+   "catatan": "Tiket sudah termasuk akses ke Pantai Regen. JatimTIMES (2026-02-21) dan Hipwee (2026-07-03) menyebut angka yang sama; sumber lama 10.000-15.000.",
+   "sumber": "https://rri.co.id/wisata/2327758/pesona-pantai-balekambang-wisata-tanah-lot-versi-jawa-timur",
+   "tanggal": "2026-04-12"
+  },
+  "parkir": {
+   "motor": 5000,
+   "mobil": 10000,
+   "catatan": "Bus 15.000. Hipwee (2026-07-03) menyebut angka yang sama.",
+   "sumber": "https://jatimtimes.com/baca/3331338768/20260221/214000/pengelola-pantai-balekambang-siapkan-ngabuburit-asik-nunggu-buka-puasa-sambil-main-layangan",
+   "tanggal": "2026-02-21"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": 150000,
+   "satuan": null,
+   "catatan": "Harga per tenda, bukan per orang: tenda kapasitas 4 orang, matras, dan kursi pantai; durasi tidak disebut. Belum tentu berlaku sekarang. Tarif camping dengan tenda sendiri tidak ditemukan. Paket acara Juli 2025 seharga 250.000 per tenda.",
+   "sumber": "https://jatimtimes.com/baca/311735/20240509/162800/keindahan-pura-di-balekambang-bisa-dinikmati-24-jam-selama-libur-panjang-tak-kalah-sama-pantai-di-bali",
+   "tanggal": "2024-05-09"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": true
+  },
+  "fasilitas_sumber": "https://www.hipwee.com/travel/rekomendasi-wisata-pantai-di-malang/",
+  "deskripsi": "Pantai di Desa Srigonco yang dijuluki Tanah Lot-nya Jawa Timur karena Pura Amerta Jati, dengan pasir putih yang luas.",
+  "deskripsi_sumber": "https://rri.co.id/wisata/2327758/pesona-pantai-balekambang-wisata-tanah-lot-versi-jawa-timur",
+  "catatan_riset": "Mushola dari sumber lain: https://www.popmama.com/life/health/pantai-malang-terdekat-dengan-pemandangan-memukau-00-np6kv-n8njnl (2025-06-06). Homestay pengelola sekitar 250.000-350.000 menurut RRI.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 5,
+  "nama": "Pantai Bantol",
+  "kec": "Donomulyo",
+  "desa": "Banjarejo",
+  "lat": -8.3951611,
+  "lon": 112.4521222,
+  "km": 50.2,
+  "tipe": "tidak ada di OSM",
+  "sumber": "web: direktori pariwisata (koordinat tunggal)",
+  "catatan": "data dari web; desa dari web (Banjarejo) berbeda dengan data peta (Ngliyep); koordinat dari satu direktori",
+  "gmaps": "https://www.google.com/maps?q=-8.395161,112.452122",
+  "tiket_masuk": {
+   "harga": 5000,
+   "satuan": "per orang",
+   "catatan": "Gramedia (2022-10-26) menyebut angka yang sama.",
+   "sumber": "https://www.orami.co.id/magazine/pantai-di-malang",
+   "tanggal": "2024-11-06"
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Area campsite tersedia, tarif tidak disebut.",
+   "sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/peningkatan-pengunjung-pantai-bantol",
+   "tanggal": "2023-09-11"
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/peningkatan-pengunjung-pantai-bantol",
+  "deskripsi": "Pantai berpasir putih halus di Desa Banjarejo yang memiliki laguna air tawar.",
+  "deskripsi_sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/peningkatan-pengunjung-pantai-bantol",
+  "catatan_riset": "Orami menyarankan mobil jip karena akses lewat hutan jati sulit. Cuplikan pencarian direktoripariwisata.id (tanpa tanggal) menyebut ada lahan parkir serta tidak ada warung dan penginapan, tetapi halamannya tidak bisa dibuka.",
+  "kec_status": null,
+  "fasilitas_tanggal": "2023-09-11",
+  "peringatan": null
+ },
+ {
+  "no": 6,
+  "nama": "Pantai Banyu Meneng",
+  "kec": "Bantur",
+  "desa": "",
+  "lat": -8.3963787,
+  "lon": 112.5153302,
+  "km": 48,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "",
+  "gmaps": "https://www.google.com/maps?q=-8.396379,112.515330",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Satu tiket berlaku juga untuk Pantai Selok dan Pantai Kondang Merak. TIMES Indonesia (2026-03-24): dewasa 10.000, anak-anak 5.000.",
+   "sumber": "https://www.hipwee.com/travel/rekomendasi-wisata-pantai-di-malang/",
+   "tanggal": "2026-07-03"
+  },
+  "parkir": {
+   "motor": 10000,
+   "mobil": 15000,
+   "catatan": "Tarif kawasan Pantai 3 in 1 Bantur, yang mencakup Banyu Meneng.",
+   "sumber": "https://timesindonesia.co.id/wisata/583204/tak-hanya-balekambang-dan-pesisir-jls-wisatawan-bisa-singgahi-pantai-3-in-1-malang",
+   "tanggal": "2026-03-24"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Ada camping ground, tarif tidak disebut.",
+   "sumber": "https://www.hipwee.com/travel/rekomendasi-wisata-pantai-di-malang/",
+   "tanggal": "2026-07-03"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://www.hipwee.com/travel/rekomendasi-wisata-pantai-di-malang/",
+  "deskripsi": "Pantai berpasir putih dengan air jernih kehijauan yang lebih tenang karena terlindung teluk dan perbukitan.",
+  "deskripsi_sumber": "https://www.hipwee.com/travel/rekomendasi-wisata-pantai-di-malang/",
+  "catatan_riset": "TIMES Indonesia menyebut ada penginapan di kawasan 3 in 1, tetapi tidak jelas di pantai mana.",
+  "kec_status": null,
+  "fasilitas_tanggal": "2026-07-03",
+  "peringatan": null
+ },
+ {
+  "no": 7,
+  "nama": "Pantai Baruna",
+  "kec": "Donomulyo",
+  "desa": "",
+  "lat": -8.3952057,
+  "lon": 112.480699,
+  "km": 49.1,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.395206,112.480699",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "Menurut sumber, pantai ini tidak dibuka untuk wisata umum.",
+   "sumber": "https://kumparan.com/seputar-malang/pantai-baruna-malang-dengan-keindahan-yang-memesona-24OYXeisKIB",
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": "Pantai berombak besar yang dipakai untuk latihan Marinir dan tidak dibuka untuk wisata masyarakat umum.",
+  "deskripsi_sumber": "https://kumparan.com/seputar-malang/pantai-baruna-malang-dengan-keindahan-yang-memesona-24OYXeisKIB",
+  "catatan_riset": "PENTING: tidak dibuka untuk umum menurut satu sumber (konten pengguna kumparan, tanpa tanggal); perlu konfirmasi. Sumber menempatkan pantai di Dusun Sumber Pucung, Tulungrejo, Kecamatan Donomulyo.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": null,
+  "peringatan": {
+   "kartu": "Tidak dibuka untuk umum",
+   "teks": "Dipakai untuk latihan Marinir dan tidak dibuka untuk wisata masyarakat umum, menurut satu sumber; perlu konfirmasi.",
+   "sumber": "https://kumparan.com/seputar-malang/pantai-baruna-malang-dengan-keindahan-yang-memesona-24OYXeisKIB"
+  }
+ },
+ {
+  "no": 8,
+  "nama": "Pantai Batu Bengkung",
+  "kec": "Gedangan",
+  "desa": "Gajahrejo",
+  "lat": -8.4300642,
+  "lon": 112.6152544,
+  "km": 50.1,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "",
+  "gmaps": "https://www.google.com/maps?q=-8.430064,112.615254",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Orami (2024-11-06) menyebut 7.500; Traveloka (tanpa tanggal) menyebut 15.000.",
+   "sumber": "https://www.goodnewsfromindonesia.id/indonesiana/wisata/pantai-batu-bengkung-uniknya-kolam-alami-di-pesisir-selatan-malang",
+   "tanggal": "2025-07-28"
+  },
+  "parkir": {
+   "motor": 5000,
+   "mobil": 10000,
+   "catatan": "Rumah123 dan Traveloka menyebut angka yang sama.",
+   "sumber": "https://www.goodnewsfromindonesia.id/indonesiana/wisata/pantai-batu-bengkung-uniknya-kolam-alami-di-pesisir-selatan-malang",
+   "tanggal": "2025-07-28"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Pengunjung diizinkan camping, tarif tidak disebut. Hipwee (2016-09-10) menyebut camping tanpa pungutan, tetapi sudah lama. Persewaan tenda tersedia menurut GNFI (2025-07-28).",
+   "sumber": "https://www.rumah123.com/explore/kota-malang/pantai-batu-bengkung/",
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://www.goodnewsfromindonesia.id/indonesiana/wisata/pantai-batu-bengkung-uniknya-kolam-alami-di-pesisir-selatan-malang",
+  "deskripsi": "Pantai berbatu karang dengan ombak besar di Desa Gajahrejo yang memiliki kolam alami di balik karang saat air laut pasang.",
+  "deskripsi_sumber": "https://www.goodnewsfromindonesia.id/indonesiana/wisata/pantai-batu-bengkung-uniknya-kolam-alami-di-pesisir-selatan-malang",
+  "catatan_riset": "Fasilitas camp bersumber dari Rumah123; fasilitas lain dari GNFI.",
+  "kec_status": null,
+  "fasilitas_tanggal": "2025-07-28",
+  "peringatan": null
+ },
+ {
+  "no": 9,
+  "nama": "Pantai Bolu-bolu",
+  "kec": "Tirtoyudo",
+  "desa": "Purwodadi (Dusun Lenggoksono)",
+  "lat": null,
+  "lon": null,
+  "km": null,
+  "tipe": "tidak ada di OSM",
+  "sumber": "web: malangkab.com",
+  "catatan": "koordinat belum ditemukan; data dari web; dari malangkab.com, disebut bersama Teluk Kletekan; belum dipastikan apakah sama dengan Pantai Kletekan di OpenStreetMap",
+  "gmaps": null,
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Tiket Desa Wisata Bowele (Bolu-bolu, Wedi Awu, Lenggoksono), bukan tiket khusus Bolu-bolu. Belum termasuk perahu dari Pantai Lenggoksono, yang tarifnya tidak ditemukan.",
+   "sumber": "https://jatimtimes.com/baca/338226/20250528/172200/privacy",
+   "tanggal": "2025-05-28"
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": 100000,
+   "satuan": null,
+   "catatan": "Harga sewa tenda per hari di Desa Wisata Bowele, bukan tarif lahan camping khusus Bolu-bolu. Hipwee (2020-08-01) menyebut Bolu-bolu cocok untuk berkemah.",
+   "sumber": "https://jatimtimes.com/baca/338226/20250528/172200/privacy",
+   "tanggal": "2025-05-28"
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://www.hipwee.com/travel/pantai-bolu-bolu/",
+  "deskripsi": "Pantai berpasir putih dengan air jernih dan ombak relatif tenang, dikenal untuk snorkeling dan umumnya dicapai dengan perahu dari Pantai Lenggoksono.",
+  "deskripsi_sumber": "https://www.hipwee.com/travel/pantai-bolu-bolu/",
+  "catatan_riset": "Bisa juga dicapai lewat darat dengan medan berliku menurut Hipwee.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 10,
+  "nama": "Pantai Buncaran",
+  "kec": "Gedangan",
+  "desa": "Sidurejo",
+  "lat": -8.4165767,
+  "lon": 112.5956131,
+  "km": 48.7,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.416577,112.595613",
+  "tiket_masuk": {
+   "harga": 0,
+   "satuan": "per orang",
+   "catatan": "Gratis; menurut sumber tidak ada penjaga di kawasan pantai.",
+   "sumber": "https://kumparan.com/seputar-malang/pantai-buncaran-yang-memesona-namun-masih-sepi-24RR9NH2Ezj",
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "Kendaraan diparkir di desa dekat pantai, tarif tidak disebut.",
+   "sumber": "https://kumparan.com/seputar-malang/pantai-buncaran-yang-memesona-namun-masih-sepi-24RR9NH2Ezj",
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": "Pantai tenang yang jarang dikunjungi, dengan laut biru dan perbukitan karang, sekitar satu kilometer dari Pantai Ngudel.",
+  "deskripsi_sumber": "https://kumparan.com/seputar-malang/pantai-buncaran-yang-memesona-namun-masih-sepi-24RR9NH2Ezj",
+  "catatan_riset": "Hanya satu sumber (konten pengguna kumparan, tanpa tanggal). Sumber menempatkan pantai di Desa Sidurejo, Kecamatan Gedangan, dan menyebut penerangan minim.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 11,
+  "nama": "Pantai Clungup",
+  "kec": "Sumbermanjing Wetan",
+  "desa": "Sitiarjo",
+  "lat": -8.4372186,
+  "lon": 112.6685249,
+  "km": 51.1,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "",
+  "gmaps": "https://www.google.com/maps?q=-8.437219,112.668525",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Sekitar 10.000, belum termasuk parkir.",
+   "sumber": "https://www.rumah123.com/explore/kota-malang/pantai-clungup/",
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "Tarif khusus Clungup tidak ditemukan. Tarif kawasan CMC Tiga Warna pada 2020: motor 10.000, mobil 15.000. Mobil parkir di area CMC, motor bisa sampai dekat Pos 1.",
+   "sumber": "https://jatimtimes.com/baca/227315/20201028/112400/privacy",
+   "tanggal": "2020-10-28"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Harus izin pengelola; ada tarif per tenda tetapi angkanya tidak disebut. Tenda bisa disewa dengan harga nego.",
+   "sumber": "https://www.rumah123.com/explore/kota-malang/pantai-clungup/",
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": null,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://www.rumah123.com/explore/kota-malang/pantai-clungup/",
+  "deskripsi": "Pantai berpasir putih dengan ombak cukup tenang di dalam kawasan Clungup Mangrove Conservation.",
+  "deskripsi_sumber": "https://www.rumah123.com/explore/kota-malang/pantai-clungup/",
+  "catatan_riset": "Sumber utama (Rumah123) tidak mencantumkan tanggal terbit.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 12,
+  "nama": "Pantai Dali Putih",
+  "kec": "Bantur",
+  "desa": "Sumberbening",
+  "lat": -8.402439,
+  "lon": 112.5229547,
+  "km": 48.5,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.402439,112.522955",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "",
+   "sumber": "https://www.orami.co.id/magazine/pantai-kondang-merak",
+   "tanggal": "2024-07-10"
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": "Pantai berpasir putih lembut di Sumberbening, Bantur, yang dikelilingi tebing karang tinggi.",
+  "deskripsi_sumber": "https://www.orami.co.id/magazine/pantai-kondang-merak",
+  "catatan_riset": "Hanya disebut singkat dalam artikel tentang Kondang Merak.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 13,
+  "nama": "Pantai Gandul Alas",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4132758,
+  "lon": 112.5795317,
+  "km": 48.5,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.413276,112.579532",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan halaman web yang membahas pantai ini.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 14,
+  "nama": "Pantai Gatra",
+  "kec": "Sumbermanjing Wetan",
+  "desa": "Tambakrejo",
+  "lat": -8.4423657,
+  "lon": 112.6695259,
+  "km": 51.6,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "sumber web lain menyebut Desa Sitiarjo",
+  "gmaps": "https://www.google.com/maps?q=-8.442366,112.669526",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Ditambah donasi konservasi 5.000. Tutup setiap Kamis menurut sumber.",
+   "sumber": "https://www.goodnewsfromindonesia.id/2025/07/28/pantai-gatra-raja-ampat-nya-jawa-timur-yang-menyambut-wisatawan-dengan-tenang",
+   "tanggal": "2025-07-28"
+  },
+  "parkir": {
+   "motor": 5000,
+   "mobil": 10000,
+   "catatan": "Orami (2024-04-24) menyebut angka yang sama; Jawa Pos (2022-11-22) menyebut mobil 15.000.",
+   "sumber": "https://www.goodnewsfromindonesia.id/2025/07/28/pantai-gatra-raja-ampat-nya-jawa-timur-yang-menyambut-wisatawan-dengan-tenang",
+   "tanggal": "2025-07-28"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Tarif camping tidak disebut. Sewa perlengkapan camping atau kano 25.000-50.000.",
+   "sumber": "https://www.goodnewsfromindonesia.id/2025/07/28/pantai-gatra-raja-ampat-nya-jawa-timur-yang-menyambut-wisatawan-dengan-tenang",
+   "tanggal": "2025-07-28"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": true
+  },
+  "fasilitas_sumber": "https://tugujatim.id/chilling-out-at-gatra-beach-malang-a-private-beach-with-marvelous-views/",
+  "deskripsi": "Pantai berpasir putih dengan air tenang dan jernih karena ombaknya dipecah pulau-pulau karang kecil, bagian dari kawasan konservasi Clungup.",
+  "deskripsi_sumber": "https://www.goodnewsfromindonesia.id/2025/07/28/pantai-gatra-raja-ampat-nya-jawa-timur-yang-menyambut-wisatawan-dengan-tenang",
+  "catatan_riset": "Jam buka berbeda antarsumber: 07.00-17.00 (GNFI 2025) dan 24 jam (Tugu Jatim, sekitar 2024).",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 15,
+  "nama": "Pantai Geben",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4008988,
+  "lon": 112.4962053,
+  "km": 49.1,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.400899,112.496205",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan halaman web yang membahas pantai ini.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 16,
+  "nama": "Pantai Gladakan",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4210679,
+  "lon": 112.6104182,
+  "km": 49.1,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.421068,112.610418",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan halaman web yang membahas pantai ini.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 17,
+  "nama": "Pantai Goa Cina",
+  "kec": "Sumbermanjing Wetan",
+  "desa": "Sitiarjo",
+  "lat": -8.4473669,
+  "lon": 112.6507283,
+  "km": 52.1,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "",
+  "gmaps": "https://www.google.com/maps?q=-8.447367,112.650728",
+  "tiket_masuk": {
+   "harga": 15000,
+   "satuan": "per orang",
+   "catatan": "Sekitar 15.000, belum termasuk parkir. Orami (2024-12-09) menyebut 10.000; Popmama (2025-06-06) menyebut 10.000-15.000.",
+   "sumber": "https://www.hipwee.com/travel/rekomendasi-wisata-pantai-di-malang/",
+   "tanggal": "2026-07-03"
+  },
+  "parkir": {
+   "motor": 15000,
+   "mobil": 20000,
+   "catatan": "Katadata (2022) menyebut lebih rendah: motor 5.000, mobil 10.000.",
+   "sumber": "https://www.orami.co.id/magazine/pantai-goa-cina",
+   "tanggal": "2024-12-09"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": 0,
+   "satuan": null,
+   "catatan": "Berkemah gratis menurut sumber, di luar tiket masuk dan parkir. Sewa tenda mulai 100.000 menurut artikel Orami lain (2024-11-06).",
+   "sumber": "https://www.orami.co.id/magazine/pantai-goa-cina",
+   "tanggal": "2024-12-09"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://www.orami.co.id/magazine/pantai-goa-cina",
+  "deskripsi": "Pantai di Desa Sitiarjo yang dulu bernama Rowo Indah, memiliki goa dan dikenal untuk menikmati matahari terbit.",
+  "deskripsi_sumber": "https://www.orami.co.id/magazine/pantai-goa-cina",
+  "catatan_riset": "Popmama (2025-06-06) tidak menyarankan berenang karena ombak besar. Sumber sewa tenda: https://www.orami.co.id/magazine/pantai-di-malang",
+  "kec_status": null,
+  "fasilitas_tanggal": "2024-12-09",
+  "peringatan": {
+   "kartu": "Berenang dilarang oleh pengelola",
+   "teks": "Beritajatim: pusaran ombak yang kuat membuat pengelola melarang keras siapa pun untuk berenang.",
+   "sumber": "https://beritajatim.com/?p=1532479"
+  }
+ },
+ {
+  "no": 18,
+  "nama": "Pantai Gragalan",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4173167,
+  "lon": 112.5976865,
+  "km": 48.8,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.417317,112.597686",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan halaman web yang membahas pantai ini.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 19,
+  "nama": "Pantai Jago Kereng",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4009956,
+  "lon": 112.4986383,
+  "km": 49,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.400996,112.498638",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan halaman web yang membahas pantai ini.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 20,
+  "nama": "Pantai Jembatan Panjang",
+  "kec": "Bantur",
+  "desa": "",
+  "lat": -8.4021978,
+  "lon": 112.5302891,
+  "km": 48.3,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.402198,112.530289",
+  "tiket_masuk": {
+   "harga": 5000,
+   "satuan": "per orang",
+   "catatan": "",
+   "sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/ayo-ke-pantai-jembatan-panjang-malang",
+   "tanggal": "2024-11-01"
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "Area parkir tersedia, tarif tidak disebut.",
+   "sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/ayo-ke-pantai-jembatan-panjang-malang",
+   "tanggal": "2024-11-01"
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": null,
+   "parkir": true,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/ayo-ke-pantai-jembatan-panjang-malang",
+  "deskripsi": "Pantai berpasir putih yang dikelilingi hutan, dengan jembatan beton sekitar 100 meter menuju gugusan karang di lepas pantai.",
+  "deskripsi_sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/ayo-ke-pantai-jembatan-panjang-malang",
+  "catatan_riset": "Sumber menempatkan pantai di Sumberbening, Kecamatan Bantur, bersebelahan dengan Balekambang; 1,6 km jalan terakhir sulit dilalui setelah hujan.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": "2024-11-01",
+  "peringatan": null
+ },
+ {
+  "no": 21,
+  "nama": "Pantai Jolangkung",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4281232,
+  "lon": 112.629392,
+  "km": 49.9,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.428123,112.629392",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ada data tiket atau fasilitas. Cuplikan pencarian ensiklopedia Stekom menyebut Pantai Jelangkung sebagai pecahan dari Pantai Bajulmati; mungkin pantai yang sama, tetapi halamannya tidak bisa dibuka.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 22,
+  "nama": "Pantai Jonggring Saloko",
+  "kec": "Donomulyo",
+  "desa": "Mentaraman",
+  "lat": null,
+  "lon": null,
+  "km": null,
+  "tipe": "tidak ada di OSM",
+  "sumber": "web",
+  "catatan": "koordinat belum ditemukan; data dari web; hanya desa yang diketahui dari sumber web",
+  "gmaps": null,
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Hanya satu sumber yang menyebut harga.",
+   "sumber": "https://www.popmama.com/life/health/pantai-malang-terdekat-dengan-pemandangan-memukau-00-np6kv-n8njnl",
+   "tanggal": "2025-06-06"
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": "Pantai di Desa Mentaraman yang terkenal dengan Watu Ngebros, batu karang yang menyemburkan air saat dihantam ombak.",
+  "deskripsi_sumber": "https://mojok.co/terminal/pantai-malang-yang-sebaiknya-dihindari-wisatawan-pemula/",
+  "catatan_riset": "Mojok (2025-07-03) menyebut akses berbatu, sempit, dan rusak, serta tidak menganjurkan berenang.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": {
+   "kartu": "Berenang tidak dianjurkan",
+   "teks": "Mojok (2025-07-03) menyebut akses berbatu, sempit, dan rusak, serta tidak menganjurkan berenang.",
+   "sumber": "https://mojok.co/terminal/pantai-malang-yang-sebaiknya-dihindari-wisatawan-pemula/"
+  }
+ },
+ {
+  "no": 23,
+  "nama": "Pantai Kangen",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4294342,
+  "lon": 112.6325874,
+  "km": 50,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.429434,112.632587",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": "Salah satu pantai yang bisa ditemui saat menyusuri Jalur Lintas Selatan (JLS) Malang ke arah barat.",
+  "deskripsi_sumber": "https://news.detik.com/berita-jawa-timur/d-3832847/ini-pantai-indah-dan-menarik-di-jalur-malang-selatan",
+  "catatan_riset": "Hanya disebut namanya oleh detikNews (2018-01-25); tidak ada data tiket, parkir, camp, atau fasilitas.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 24,
+  "nama": "Pantai Kanjaran",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4305546,
+  "lon": 112.6205025,
+  "km": 50.2,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.430555,112.620503",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan halaman web yang membahas pantai ini.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 25,
+  "nama": "Pantai Karang",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4180756,
+  "lon": 112.6006558,
+  "km": 48.9,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.418076,112.600656",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan halaman web yang membahas pantai ini.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 26,
+  "nama": "Pantai Karang Bolong",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4203022,
+  "lon": 112.6075386,
+  "km": 49.1,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.420302,112.607539",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Yang ditemukan hanya Pantai Karang Bolong di Pacitan dan Banten, bukan di Malang.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 27,
+  "nama": "Pantai Kletekan",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4165526,
+  "lon": 112.5910028,
+  "km": 48.8,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "mungkin sama dengan Teluk Kletekan (malangkab.com); belum dipastikan; desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.416553,112.591003",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Yang ditemukan hanya Teluk Kletekan di Lenggoksono, Tirtoyudo. Lokasinya tidak cocok dengan koordinat pantai ini.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 28,
+  "nama": "Pantai Kondang Iwak",
+  "kec": "Donomulyo",
+  "desa": "Tulungrejo",
+  "lat": null,
+  "lon": null,
+  "km": null,
+  "tipe": "tidak ada di OSM",
+  "sumber": "web: malangkab.com",
+  "catatan": "koordinat belum ditemukan; data dari web; hanya dari malangkab.com; koordinat dan desa belum dicek di peta",
+  "gmaps": null,
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Tidak ada info area camping resmi. Blog 2014 menyebut banyak pengunjung memasang tenda pada akhir pekan sambil memancing.",
+   "sumber": "https://world-travel11.blogspot.com/2014/10/objek-wisata-pantai-kondang-iwak-malang.html",
+   "tanggal": "2014-10-29"
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": "Pantai lebih dari satu kilometer dengan pasir putih yang sebagian bercampur pasir besi hitam, berombak besar, dan menjadi lokasi memancing.",
+  "deskripsi_sumber": "https://world-travel11.blogspot.com/2014/10/objek-wisata-pantai-kondang-iwak-malang.html",
+  "catatan_riset": "Sumber utama blog lama (2014). Pinhome (2022-01-18) menyebut aksesnya berat dan tidak rata.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 29,
+  "nama": "Pantai Kondang Merak",
+  "kec": "Bantur",
+  "desa": "Sumberbening",
+  "lat": -8.3974449,
+  "lon": 112.5210888,
+  "km": 48,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "satu blog menyebut Lebakharjo (Ampelgading); malangkab.com dan sumber lain menyebut Bantur",
+  "gmaps": "https://www.google.com/maps?q=-8.397445,112.521089",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Sekitar 10.000. Sumber lebih lama: Orami (2024-07-10) 12.000; GNFI (2024-05-14) 15.000 termasuk parkir. TIMES Indonesia (2026-03-24): anak-anak 5.000.",
+   "sumber": "https://www.hipwee.com/travel/rekomendasi-wisata-pantai-di-malang/",
+   "tanggal": "2026-07-03"
+  },
+  "parkir": {
+   "motor": 10000,
+   "mobil": 15000,
+   "catatan": "Tarif kawasan Pantai 3 in 1 Bantur; bagian tiket artikel menyebut Kondang Merak termasuk di dalamnya.",
+   "sumber": "https://timesindonesia.co.id/wisata/583204/tak-hanya-balekambang-dan-pesisir-jls-wisatawan-bisa-singgahi-pantai-3-in-1-malang",
+   "tanggal": "2026-03-24"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Ada camping ground, tarif tidak disebut.",
+   "sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/wisata-seru-pantai-kondang-merak-cek-rute-hingga-hidden-gemnya",
+   "tanggal": "2024-05-14"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": true
+  },
+  "fasilitas_sumber": "https://www.hipwee.com/travel/rekomendasi-wisata-pantai-di-malang/",
+  "deskripsi": "Pantai luas berpasir cerah dengan karang yang menenangkan air di beberapa area sehingga populer untuk snorkeling.",
+  "deskripsi_sumber": "https://www.hipwee.com/travel/rekomendasi-wisata-pantai-di-malang/",
+  "catatan_riset": "Penginapan dari sumber lain: https://www.orami.co.id/magazine/pantai-kondang-merak (2024-07-10). Fasilitas camp dari GNFI.",
+  "kec_status": null,
+  "fasilitas_tanggal": "2026-07-03",
+  "peringatan": null
+ },
+ {
+  "no": 30,
+  "nama": "Pantai Kondang Sugu",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.3956383,
+  "lon": 112.510358,
+  "km": 48.1,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.395638,112.510358",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan halaman web yang membahas pantai ini.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 31,
+  "nama": "Pantai Krambilan",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4036148,
+  "lon": 112.5499103,
+  "km": 48,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.403615,112.549910",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan halaman web yang membahas pantai ini.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 32,
+  "nama": "Pantai Kuncaran",
+  "kec": "Gedangan",
+  "desa": "Sindurejo",
+  "lat": -8.4146131,
+  "lon": 112.5815484,
+  "km": 48.7,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.414613,112.581548",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Halaman tidak bertanggal. Sumber lama (amazingmalang.com, 2018-02-26) menyebut Rp7.000.",
+   "sumber": "https://camping-ground.com/reservasi/pantai-kuncaran",
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": 10000,
+   "mobil": 15000,
+   "catatan": "Tarif per hari. Sumber lama (amazingmalang.com, 2018-02-26) menyebut parkir Rp5.000 tanpa membedakan kendaraan.",
+   "sumber": "https://camping-ground.com/reservasi/pantai-kuncaran",
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Biaya camp tidak disebut. Sewa tenda Rp40.000 (2 orang) atau Rp50.000 (4 orang), matras Rp10.000.",
+   "sumber": "https://camping-ground.com/reservasi/pantai-kuncaran",
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": null,
+   "parkir": true,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://camping-ground.com/reservasi/pantai-kuncaran",
+  "deskripsi": "Pantai pasir putih halus dengan tepian yang didominasi karang putih, berombak besar, dan disukai untuk berfoto serta memancing.",
+  "deskripsi_sumber": "https://amazingmalang.com/blog/eksotisme-pantai-kuncaran-malang/",
+  "catatan_riset": "Lokasi menurut sumber: Desa Sindurejo, Kecamatan Gedangan; masuk lewat Pantai Ngudel.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 33,
+  "nama": "Pantai Lenggoksono",
+  "kec": "Tirtoyudo",
+  "desa": "Purwodadi",
+  "lat": -8.372366,
+  "lon": 112.83893,
+  "km": 49.3,
+  "tipe": "tidak ada di OSM",
+  "sumber": "web: dokumen wisata pihak ketiga (koordinat tunggal)",
+  "catatan": "data dari web; koordinat dari satu dokumen pihak ketiga",
+  "gmaps": "https://www.google.com/maps?q=-8.372366,112.838930",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Harga dewasa; anak-anak Rp5.000.",
+   "sumber": "https://24travel.id/pantai-lenggoksono-malang/",
+   "tanggal": "2026-01-16"
+  },
+  "parkir": {
+   "motor": 5000,
+   "mobil": 10000,
+   "catatan": "",
+   "sumber": "https://24travel.id/pantai-lenggoksono-malang/",
+   "tanggal": "2026-01-16"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Boleh berkemah, tidak ada sewa tenda, biaya tidak disebut. Tanggal adalah tanggal pembaruan halaman.",
+   "sumber": "https://travelspromo.com/htm-wisata/pantai-lenggoksono-malang/",
+   "tanggal": "2024-06-25"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://travelspromo.com/htm-wisata/pantai-lenggoksono-malang/",
+  "deskripsi": "Pantai yang masih alami di pesisir selatan Malang, berada di Desa Purwodadi, Kecamatan Tirtoyudo, dan menghadap Samudera Hindia.",
+  "deskripsi_sumber": "https://24travel.id/pantai-lenggoksono-malang/",
+  "catatan_riset": "",
+  "kec_status": null,
+  "fasilitas_tanggal": "2024-06-25",
+  "peringatan": null
+ },
+ {
+  "no": 34,
+  "nama": "Pantai Licin",
+  "kec": "Ampelgading",
+  "desa": "Lebakharjo",
+  "lat": null,
+  "lon": null,
+  "km": null,
+  "tipe": "tidak ada di OSM",
+  "sumber": "web",
+  "catatan": "koordinat belum ditemukan; data dari web; sumber web berbeda soal dusun (Licin vs Lebaksari)",
+  "gmaps": null,
+  "tiket_masuk": {
+   "harga": 0,
+   "satuan": "per orang",
+   "catatan": "Gratis menurut blok-a.com dan beberapa sumber lain. Berbeda: popmama.com (2025-06-06) menyebut mulai Rp10.000 per orang.",
+   "sumber": "https://www.blok-a.com/travel/rekomendasi-wisata-di-ampelgading-malang-lengkap-dengan-akses-tiket-masuk/",
+   "tanggal": "2025-03-13"
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "Mulai Rp5.000 per kendaraan, tidak dibedakan motor dan mobil. Kumparan menyebut Rp5.000 sampai Rp30.000 per kendaraan.",
+   "sumber": "https://www.blok-a.com/travel/rekomendasi-wisata-di-ampelgading-malang-lengkap-dengan-akses-tiket-masuk/",
+   "tanggal": "2025-03-13"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Biaya tidak disebut. Haluan menyebut perlengkapan harus dibawa sendiri, sedangkan Kumparan menyebut ada sewa tenda.",
+   "sumber": "https://lifestyle.haluan.co/2024/02/05/pantai-licin-keunikan-pasir-hitam-legam-di-malang/",
+   "tanggal": "2024-02-05"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://kumparan.com/seputar-malang/pantai-licin-surga-wisata-bahari-di-malang-23iSrTd0isp",
+  "deskripsi": "Pantai berpasir gelap pekat dengan perbukitan karang dan ombak yang relatif tenang.",
+  "deskripsi_sumber": "https://lifestyle.haluan.co/2024/02/05/pantai-licin-keunikan-pasir-hitam-legam-di-malang/",
+  "catatan_riset": "Sumber terbaru bertanggal (Popmama) menyebut tiket Rp10.000, tetapi mayoritas sumber menyebut gratis. Haluan juga menyebut ada penginapan.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 35,
+  "nama": "Pantai Malem",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4004319,
+  "lon": 112.4918539,
+  "km": 49.2,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.400432,112.491854",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan informasi. Namanya hanya muncul di daftar pantai whiempy.blogspot.com (2017) tanpa keterangan.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 36,
+  "nama": "Pantai Mbehi",
+  "kec": "Bantur",
+  "desa": "",
+  "lat": -8.402156,
+  "lon": 112.5045056,
+  "km": 49,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "",
+  "gmaps": "https://www.google.com/maps?q=-8.402156,112.504506",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Sumber lain berbeda: popmama.com (2025-06-06) Rp10.000 sampai Rp15.000; radarbatu.jawapos.com (2024-05-24) gratis; kumparan.com Rp100.000 per rombongan maksimal 10 orang termasuk pemandu.",
+   "sumber": "https://paketoutboundmalang.com/teluk-bidadari/",
+   "tanggal": "2025-07-30"
+  },
+  "parkir": {
+   "motor": 5000,
+   "mobil": 10000,
+   "catatan": "Tarif ditulis mulai dari.",
+   "sumber": "https://paketoutboundmalang.com/teluk-bidadari/",
+   "tanggal": "2025-07-30"
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://paketoutboundmalang.com/teluk-bidadari/",
+  "deskripsi": "Pantai dengan karang bolong besar, berdekatan dengan kolam alami Teluk Bidadari yang ditempuh dengan trekking.",
+  "deskripsi_sumber": "https://www.popmama.com/life/health/pantai-malang-terdekat-dengan-pemandangan-memukau-00-np6kv-n8njnl",
+  "catatan_riset": "Sumber bertentangan soal warung: Popmama (2025-06-06) menulis belum ada warung, sumber lain menulis ada warung sederhana. Desa menurut Radar Batu: Bandungrejo, Bantur.",
+  "kec_status": null,
+  "fasilitas_tanggal": "2025-07-30",
+  "peringatan": null
+ },
+ {
+  "no": 37,
+  "nama": "Pantai Mini",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4441283,
+  "lon": 112.6715374,
+  "km": 51.9,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.444128,112.671537",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Tiket kawasan Clungup Mangrove Conservation (CMC). Menurut GNFI (2023-02-28) pemandu wajib Rp150.000 per rombongan 1-10 orang dan kunjungan harus reservasi.",
+   "sumber": "https://24travel.id/pantai-mini-malang/",
+   "tanggal": "2026-02-12"
+  },
+  "parkir": {
+   "motor": 10000,
+   "mobil": 15000,
+   "catatan": "Tarif parkir kawasan CMC.",
+   "sumber": "https://24travel.id/pantai-mini-malang/",
+   "tanggal": "2026-02-12"
+  },
+  "camp": {
+   "tersedia": false,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Dilarang camping karena kawasan dilindungi. Alternatifnya Pantai Gatra, Rp25.000 per tenda.",
+   "sumber": "https://24travel.id/pantai-mini-malang/",
+   "tanggal": "2026-02-12"
+  },
+  "fasilitas": {
+   "toilet": false,
+   "warung": false,
+   "mushola": false,
+   "parkir": null,
+   "camp": false,
+   "penginapan": false
+  },
+  "fasilitas_sumber": "https://24travel.id/pantai-mini-malang/",
+  "deskripsi": "Pantai kecil berbentuk teluk di balik tebing karang, berpasir putih dengan air bergradasi biru kehijauan.",
+  "deskripsi_sumber": "https://24travel.id/pantai-mini-malang/",
+  "catatan_riset": "Toilet dan musala hanya ada di Pantai Clungup. Lokasi menurut sumber: Desa Tambakrejo, kawasan CMC.",
+  "kec_status": null,
+  "fasilitas_tanggal": "2026-02-12",
+  "peringatan": null
+ },
+ {
+  "no": 38,
+  "nama": "Pantai Modangan",
+  "kec": "Donomulyo",
+  "desa": "Sumberoto (Dusun Kalitekuk)",
+  "lat": -8.3493651,
+  "lon": 112.3607364,
+  "km": 50.7,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "",
+  "gmaps": "https://www.google.com/maps?q=-8.349365,112.360736",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Belum termasuk parkir. Sumber lain: GNFI (2024-09-24) sekitar Rp15.000; popmama.com (2025-06-06) Rp5.000 sampai Rp10.000.",
+   "sumber": "https://radarkediri.jawapos.com/amp/wisata-kuliner/2603280013/pantai-modangan-malang-destinasi-pantai-selatan-dengan-paralayang-bukit-waung-yang-menantang-adrenalin",
+   "tanggal": "2026-03-28"
+  },
+  "parkir": {
+   "motor": 10000,
+   "mobil": 15000,
+   "catatan": "Beberapa situs lain di hasil pencarian menyebut Rp5.000 motor dan Rp10.000 mobil.",
+   "sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/bukit-waung-dan-pantai-modangan-2-suasana-di-1-lokasi-wisata",
+   "tanggal": "2024-09-24"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Perlu koordinasi dengan pengelola; biaya tidak disebut.",
+   "sumber": "https://radarkediri.jawapos.com/amp/wisata-kuliner/2603280013/pantai-modangan-malang-destinasi-pantai-selatan-dengan-paralayang-bukit-waung-yang-menantang-adrenalin",
+   "tanggal": "2026-03-28"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": false
+  },
+  "fasilitas_sumber": "https://radarkediri.jawapos.com/amp/wisata-kuliner/2603280013/pantai-modangan-malang-destinasi-pantai-selatan-dengan-paralayang-bukit-waung-yang-menantang-adrenalin",
+  "deskripsi": "Pantai berpasir putih lembut dengan ombak relatif tenang, menghadap ke barat, dan bersebelahan dengan lokasi paralayang Bukit Waung.",
+  "deskripsi_sumber": "https://radarkediri.jawapos.com/amp/wisata-kuliner/2603280013/pantai-modangan-malang-destinasi-pantai-selatan-dengan-paralayang-bukit-waung-yang-menantang-adrenalin",
+  "catatan_riset": "Penginapan resmi masih tahap pengembangan per 2026-03-28.",
+  "kec_status": null,
+  "fasilitas_tanggal": "2026-03-28",
+  "peringatan": null
+ },
+ {
+  "no": 39,
+  "nama": "Pantai Ngantep",
+  "kec": "Gedangan",
+  "desa": "Tumpakrejo",
+  "lat": -8.4087517,
+  "lon": 112.5754007,
+  "km": 48.1,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "sumber web lain menyebut Desa Kedungsalam; koordinat OpenStreetMap tidak cocok dengan Kedungsalam",
+  "gmaps": "https://www.google.com/maps?q=-8.408752,112.575401",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Untuk remaja dan dewasa. Tanggal adalah tanggal pembaruan halaman.",
+   "sumber": "https://travelspromo.com/htm-wisata/pantai-ngantep-malang/",
+   "tanggal": "2026-05-27"
+  },
+  "parkir": {
+   "motor": 10000,
+   "mobil": 15000,
+   "catatan": "Situs lain di hasil pencarian menyebut Rp5.000 motor dan Rp10.000 mobil.",
+   "sumber": "https://travelspromo.com/htm-wisata/pantai-ngantep-malang/",
+   "tanggal": "2026-05-27"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Biaya camp tidak disebut. Sewa tenda Rp150.000; boleh membawa tenda sendiri.",
+   "sumber": "https://travelspromo.com/htm-wisata/pantai-ngantep-malang/",
+   "tanggal": "2026-05-27"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://travelspromo.com/htm-wisata/pantai-ngantep-malang/",
+  "deskripsi": "Pantai pasir putih dengan ombak cukup besar yang dikenal cocok untuk berselancar, tetapi tidak untuk berenang.",
+  "deskripsi_sumber": "https://travelspromo.com/htm-wisata/pantai-ngantep-malang/",
+  "catatan_riset": "Juga ditulis Pantai Nganteb.",
+  "kec_status": null,
+  "fasilitas_tanggal": "2026-05-27",
+  "peringatan": {
+   "kartu": "Tidak cocok untuk berenang",
+   "teks": "Ombaknya cukup besar; dikenal cocok untuk berselancar, tetapi tidak untuk berenang.",
+   "sumber": "https://travelspromo.com/htm-wisata/pantai-ngantep-malang/"
+  }
+ },
+ {
+  "no": 40,
+  "nama": "Pantai Ngentup",
+  "kec": "Bantur",
+  "desa": "Sumberbening",
+  "lat": -8.3956368,
+  "lon": 112.5172624,
+  "km": 47.9,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.395637,112.517262",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Harga dewasa, anak-anak Rp5.000; satu tiket untuk Ngentup, Banyu Meneng, dan Selok. Berbeda: trenggaleknjenggelek.jawapos.com (2026-01-31) menyebut Rp15.000 per orang. Tanggal diambil dari tanggal wawancara di artikel.",
+   "sumber": "https://timesindonesia.co.id/wisata/583204/tak-hanya-balekambang-dan-pesisir-jls-wisatawan-bisa-singgahi-pantai-3-in-1-malang",
+   "tanggal": "2026-03-24"
+  },
+  "parkir": {
+   "motor": 10000,
+   "mobil": 15000,
+   "catatan": "Berbeda: trenggaleknjenggelek.jawapos.com (2026-01-31) menyebut Rp5.000 motor dan Rp10.000 mobil.",
+   "sumber": "https://timesindonesia.co.id/wisata/583204/tak-hanya-balekambang-dan-pesisir-jls-wisatawan-bisa-singgahi-pantai-3-in-1-malang",
+   "tanggal": "2026-03-24"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": 0,
+   "satuan": null,
+   "catatan": "Mendirikan tenda tidak dikenai biaya tambahan di luar tiket. Tersedia persewaan tenda.",
+   "sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/wisata-seru-pantai-kondang-merak-cek-rute-hingga-hidden-gemnya",
+   "tanggal": "2024-05-14"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": true
+  },
+  "fasilitas_sumber": "https://timesindonesia.co.id/wisata/583204/tak-hanya-balekambang-dan-pesisir-jls-wisatawan-bisa-singgahi-pantai-3-in-1-malang",
+  "deskripsi": "Pantai berpasir putih lembut dengan ombak relatif tenang dan batu karang di tengah laut, populer untuk berkemah.",
+  "deskripsi_sumber": "https://timesindonesia.co.id/wisata/583204/tak-hanya-balekambang-dan-pesisir-jls-wisatawan-bisa-singgahi-pantai-3-in-1-malang",
+  "catatan_riset": "Lokasi menurut sumber: Kondangmerak, Desa Sumberbening, Kecamatan Bantur. Artikel malang.disway.id berjudul tiket Rp15 ribu terlihat di hasil pencarian, tetapi halamannya tidak bisa dibuka.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": "2026-03-24",
+  "peringatan": null
+ },
+ {
+  "no": 41,
+  "nama": "Pantai Ngliyep",
+  "kec": "Donomulyo",
+  "desa": "Kedungsalam",
+  "lat": -8.38358,
+  "lon": 112.42419,
+  "km": 50.3,
+  "tipe": "tidak ada di OSM",
+  "sumber": "web: aroundus.com (koordinat tunggal) + OSM",
+  "catatan": "data dari web",
+  "gmaps": "https://www.google.com/maps?q=-8.383580,112.424190",
+  "tiket_masuk": {
+   "harga": 7500,
+   "satuan": "per orang",
+   "catatan": "Banyak situs lain masih menyebut Rp15.000, misalnya 24travel.id (2026-02-09) dan GNFI (2024-11-15).",
+   "sumber": "https://jatimtimes.com/baca/3331344392/20260527/131600/privacy",
+   "tanggal": "2026-05-27"
+  },
+  "parkir": {
+   "motor": 5000,
+   "mobil": 10000,
+   "catatan": "",
+   "sumber": "https://24travel.id/pantai-ngliyep-malang/",
+   "tanggal": "2026-02-09"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Biaya camp tidak disebut. Sewa tenda Rp150.000; perlu izin pengelola.",
+   "sumber": "https://24travel.id/pantai-ngliyep-malang/",
+   "tanggal": "2026-02-09"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/eksplorasi-pantai-ngliyep-malang-harga-tiket-lokasi-dan-daya-tariknya",
+  "deskripsi": "Pantai berpasir putih halus dengan laut biru dan ombak relatif tenang karena diapit tebing.",
+  "deskripsi_sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/eksplorasi-pantai-ngliyep-malang-harga-tiket-lokasi-dan-daya-tariknya",
+  "catatan_riset": "Liputan6 (2016-08-27) menyebut ada penginapan: https://www.liputan6.com/citizen6/read/2587098/pantai-ngliyep-satu-dari-eksotisme-malang-selatan",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 42,
+  "nama": "Pantai Ngopet",
+  "kec": "Gedangan",
+  "desa": "Gajahrejo",
+  "lat": -8.4257289,
+  "lon": 112.6146608,
+  "km": 49.6,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "",
+  "gmaps": "https://www.google.com/maps?q=-8.425729,112.614661",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Dibayar di gerbang Pantai Batu Bengkung, belum termasuk parkir, dan berlaku untuk beberapa pantai sekaligus.",
+   "sumber": "https://malangraya.pikiran-rakyat.com/kabupaten/pr-3628629241/mau-liburan-tenang-di-malang-pantai-ngopet-jawabannya-tetangga-batu-bengkung-yang-tak-kalah-indah?page=all",
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "Sumber menyebut parkir dibayar terpisah tanpa nominal.",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Wisatawan mendirikan tenda di pasir pada akhir pekan; biaya tidak disebut.",
+   "sumber": "https://women.okezone.com/read/2020/03/03/406/2177735/pesona-pantai-ngopet-di-malang-sepi-menakjubkan",
+   "tanggal": "2020-03-03"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": null,
+   "parkir": null,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://malangraya.pikiran-rakyat.com/kabupaten/pr-3628629241/mau-liburan-tenang-di-malang-pantai-ngopet-jawabannya-tetangga-batu-bengkung-yang-tak-kalah-indah?page=all",
+  "deskripsi": "Pantai sepi berair biru jernih dengan perbukitan dan batu karang di sepanjang tepinya; berenang tidak disarankan.",
+  "deskripsi_sumber": "https://women.okezone.com/read/2020/03/03/406/2177735/pesona-pantai-ngopet-di-malang-sepi-menakjubkan",
+  "catatan_riset": "Tiket, toilet, dan warung hanya dibaca dari ringkasan hasil pencarian karena halaman Pikiran Rakyat menolak dibuka.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": {
+   "kartu": "Berenang tidak disarankan",
+   "teks": "Berenang tidak disarankan di pantai ini.",
+   "sumber": "https://women.okezone.com/read/2020/03/03/406/2177735/pesona-pantai-ngopet-di-malang-sepi-menakjubkan"
+  }
+ },
+ {
+  "no": 43,
+  "nama": "Pantai Ngudel",
+  "kec": "Gedangan",
+  "desa": "Sindurejo",
+  "lat": -8.4159162,
+  "lon": 112.584752,
+  "km": 48.8,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "",
+  "gmaps": "https://www.google.com/maps?q=-8.415916,112.584752",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Kumparan (tanpa tanggal) menyebut Rp15.000.",
+   "sumber": "https://trenggaleknjenggelek.jawapos.com/amp/wisata/2607030071/pantai-ngudel-malang-punya-bukit-baru-view-laut-dan-sunset-makin-memukau-tiket-masuk-cuma-rp10-ribu",
+   "tanggal": "2026-07-03"
+  },
+  "parkir": {
+   "motor": 10000,
+   "mobil": 15000,
+   "catatan": "",
+   "sumber": "https://trenggaleknjenggelek.jawapos.com/amp/wisata/2607030071/pantai-ngudel-malang-punya-bukit-baru-view-laut-dan-sunset-makin-memukau-tiket-masuk-cuma-rp10-ribu",
+   "tanggal": "2026-07-03"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Biaya camp tidak disebut. Sewa tenda sederhana sekitar Rp70.000; paket lengkap mulai sekitar Rp300.000.",
+   "sumber": "https://trenggaleknjenggelek.jawapos.com/amp/wisata/2607030071/pantai-ngudel-malang-punya-bukit-baru-view-laut-dan-sunset-makin-memukau-tiket-masuk-cuma-rp10-ribu",
+   "tanggal": "2026-07-03"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://trenggaleknjenggelek.jawapos.com/amp/wisata/2607030071/pantai-ngudel-malang-punya-bukit-baru-view-laut-dan-sunset-makin-memukau-tiket-masuk-cuma-rp10-ribu",
+  "deskripsi": "Pantai alami yang rindang dan relatif tenang, kini punya bukit wisata untuk melihat panorama laut dari ketinggian.",
+  "deskripsi_sumber": "https://trenggaleknjenggelek.jawapos.com/amp/wisata/2607030071/pantai-ngudel-malang-punya-bukit-baru-view-laut-dan-sunset-makin-memukau-tiket-masuk-cuma-rp10-ribu",
+  "catatan_riset": "",
+  "kec_status": null,
+  "fasilitas_tanggal": "2026-07-03",
+  "peringatan": null
+ },
+ {
+  "no": 44,
+  "nama": "Pantai Paramasegara Selatan",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4228114,
+  "lon": 112.6125984,
+  "km": 49.3,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.422811,112.612598",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan sumber apa pun dengan nama ini.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 45,
+  "nama": "Pantai Parang Dowo",
+  "kec": "Gedangan",
+  "desa": "Gajahrejo",
+  "lat": -8.4279431,
+  "lon": 112.6263283,
+  "km": 49.9,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.427943,112.626328",
+  "tiket_masuk": {
+   "harga": 15000,
+   "satuan": "per orang",
+   "catatan": "Sumber lain: popmama.com (2025-06-06) mulai Rp10.000; rumah123.com Rp10.000 sampai Rp15.000.",
+   "sumber": "https://nahwatravel.co.id/pantai-parang-dowo",
+   "tanggal": "2025-10-03"
+  },
+  "parkir": {
+   "motor": 5000,
+   "mobil": 10000,
+   "catatan": "Halaman tidak bertanggal.",
+   "sumber": "https://www.rumah123.com/explore/kota-malang/pantai-parang-dowo/",
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Boleh mendirikan tenda sendiri; tidak ada sewa tenda dan biaya tidak disebut.",
+   "sumber": "https://nahwatravel.co.id/pantai-parang-dowo",
+   "tanggal": "2025-10-03"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": true
+  },
+  "fasilitas_sumber": "https://www.rumah123.com/explore/kota-malang/pantai-parang-dowo/",
+  "deskripsi": "Pantai dengan karang panjang sejajar garis pantai yang memecah ombak besar dan membentuk kolam alami berair tenang.",
+  "deskripsi_sumber": "https://haimalang.com/2026/06/22/pantai-parang-dowo-malang-pantai-unik-dengan-kolam-alami-yang-cocok-untuk-bermain-bersama-keluarga/",
+  "catatan_riset": "Lokasi menurut sumber: Desa Gajahrejo, Kecamatan Gedangan.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 46,
+  "nama": "Pantai Pasang",
+  "kec": "Gedangan",
+  "desa": "Gajahrejo",
+  "lat": -8.424121,
+  "lon": 112.6137373,
+  "km": 49.5,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.424121,112.613737",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": "Pantai di sebelah barat Pantai Ngopet, satu kawasan dengan Batu Bengkung dan Wedi Klopo.",
+  "deskripsi_sumber": "https://liburmulu.com/pantai-di-malang/",
+  "catatan_riset": "Harga dan fasilitas tidak ditemukan. Lokasi menurut sumber: Desa Gajahrejo, Kecamatan Gedangan. Artikel khusus di malangraya.pikiran-rakyat.com tidak bisa dibuka.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 47,
+  "nama": "Pantai Pasir Panjang",
+  "kec": "Donomulyo",
+  "desa": "Kedungsalam",
+  "lat": null,
+  "lon": null,
+  "km": null,
+  "tipe": "tidak ada di OSM",
+  "sumber": "web",
+  "catatan": "koordinat belum ditemukan; data dari web; tidak ada di daftar malangkab.com",
+  "gmaps": null,
+  "tiket_masuk": {
+   "harga": 7500,
+   "satuan": "per orang",
+   "catatan": "Berbeda: 24travel.id (2026-02-13) menyebut Rp15.000 hari kerja dan Rp20.000 akhir pekan atau libur.",
+   "sumber": "https://jatimtimes.com/baca/3331344392/20260527/131600/privacy",
+   "tanggal": "2026-05-27"
+  },
+  "parkir": {
+   "motor": 5000,
+   "mobil": 10000,
+   "catatan": "",
+   "sumber": "https://24travel.id/pantai-pasir-panjang-malang/",
+   "tanggal": "2026-02-13"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Biaya camp tidak disebut. Sewa tenda Rp150.000 sampai Rp200.000 per malam; boleh membawa tenda sendiri.",
+   "sumber": "https://24travel.id/pantai-pasir-panjang-malang/",
+   "tanggal": "2026-02-13"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://sidita.disbudpar.jatimprov.go.id/destinasi/detail/8475ce2f3fa155ea9f03aedc01728952f617010f51cdc07f6f0267de6d17fb532881d60e2f96ea5457823631a47ddc5320e122a2bc958916623d93fcc9386c10",
+  "deskripsi": "Pantai dengan hamparan pasir putih sekitar 700 meter.",
+  "deskripsi_sumber": "https://sidita.disbudpar.jatimprov.go.id/destinasi/detail/8475ce2f3fa155ea9f03aedc01728952f617010f51cdc07f6f0267de6d17fb532881d60e2f96ea5457823631a47ddc5320e122a2bc958916623d93fcc9386c10",
+  "catatan_riset": "Fasilitas dan deskripsi dari SIDITA Disbudpar Jawa Timur (tanpa tanggal).",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 48,
+  "nama": "Pantai Penantian",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4050469,
+  "lon": 112.5476687,
+  "km": 48.2,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.405047,112.547669",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan informasi. Hasil pencarian hanya menyebut namanya sebagai pantai di dekat Balekambang dan Regent.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 49,
+  "nama": "Pantai Pesanggrahan",
+  "kec": "Gedangan",
+  "desa": "",
+  "lat": -8.4024398,
+  "lon": 112.5558044,
+  "km": 47.7,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.402440,112.555804",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": "Pantai alami tempat aliran sungai bertemu laut, dikelilingi pepohonan dan bebatuan; ombaknya besar sehingga tidak dianjurkan berenang.",
+  "deskripsi_sumber": "https://kumparan.com/seputar-malang/pantai-pesanggrahan-pantai-di-malang-dengan-pemandangan-yang-masih-alami-24NU339dPwo",
+  "catatan_riset": "Harga dan fasilitas tidak ditemukan. Klaim belum dibuka untuk umum (malang.jatimnetwork.com, 2024-04-06) belum dapat dikonfirmasi ulang. Kecamatan Gedangan; nama desa berbeda antarsumber, jadi desa belum dicantumkan.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": null,
+  "peringatan": {
+   "kartu": "Ombak besar, tidak dianjurkan berenang",
+   "teks": "Artikel Kumparan menyebut ombaknya besar sehingga tidak dianjurkan berenang.",
+   "sumber": "https://kumparan.com/seputar-malang/pantai-pesanggrahan-pantai-di-malang-dengan-pemandangan-yang-masih-alami-24NU339dPwo"
+  }
+ },
+ {
+  "no": 50,
+  "nama": "Pantai Pondok Urang",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.3989,
+  "lon": 112.4855685,
+  "km": 49.3,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.398900,112.485568",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": "Pantai di Desa Bandungrejo, Kecamatan Bantur, Kabupaten Malang.",
+  "deskripsi_sumber": "https://www.wearemania.net/ngalam/destinasi/daftar-objek-wisata-di-kecamatan-bantur-kabupaten-malang/12906",
+  "catatan_riset": "Harga dan fasilitas tidak ditemukan. Lokasi berbeda antarsumber: whiempy.blogspot.com (2016) menulis Desa Tulungrejo, Donomulyo; venusrentcar.com menulis kawasan Sendang Biru.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 51,
+  "nama": "Pantai Pring Jowo",
+  "kec": "Bantur",
+  "desa": "Bandungrejo",
+  "lat": -8.3998784,
+  "lon": 112.4936802,
+  "km": 49.1,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.399878,112.493680",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": "Pantai di Desa Bandungrejo, Kecamatan Bantur, sekitar 70 km dari Malang lewat Balekambang dan Jalur Lintas Selatan ke arah Kondang Merak.",
+  "deskripsi_sumber": "https://liburmulu.com/pantai-di-malang/",
+  "catatan_riset": "Harga dan fasilitas tidak ditemukan. Desa Bandungrejo, Bantur juga ditulis wearemania.net (2021-06-03).",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 52,
+  "nama": "Pantai Pulo Doro",
+  "kec": "Donomulyo",
+  "desa": "Banjarejo",
+  "lat": null,
+  "lon": null,
+  "km": null,
+  "tipe": "tidak ada di OSM",
+  "sumber": "web: malangkab.com",
+  "catatan": "koordinat belum ditemukan; data dari web; hanya dari malangkab.com; koordinat belum ditemukan",
+  "gmaps": null,
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Satuan tidak ditulis eksplisit di sumber. Tanggal adalah tanggal pembaruan halaman.",
+   "sumber": "https://erctrans.com/pantai-pulodoro/",
+   "tanggal": "2024-03-17"
+  },
+  "parkir": {
+   "motor": 5000,
+   "mobil": 10000,
+   "catatan": "Tanggal adalah tanggal pembaruan halaman.",
+   "sumber": "https://erctrans.com/pantai-pulodoro/",
+   "tanggal": "2024-03-17"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Boleh berkemah dengan tenda; biaya tidak disebut.",
+   "sumber": "https://sidita.disbudpar.jatimprov.go.id/destinasi/detail/ada7eaa9605dbf4422c5ea7de3c551cadb423d2ebac0ff2be81d6b1fcb5383330a90fd64cc0b3f307737ad4b634c0826bf4d9df0729b4f18f74b38cd65654770-2",
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": false,
+   "warung": false,
+   "mushola": false,
+   "parkir": null,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://erctrans.com/pantai-pulodoro/",
+  "deskripsi": "Pantai berpasir putih luas yang tersembunyi di balik pepohonan dan dicapai dengan berjalan kaki lewat Pantai Bantol dan Kedung Celeng.",
+  "deskripsi_sumber": "https://erctrans.com/pantai-pulodoro/",
+  "catatan_riset": "Umumnya ditulis Pantai Pulodoro. Toilet, warung, dan musala hanya ada di Pantai Bantol. SIDITA menyebut belum ada penginapan dan menulis desanya Kedungsalam, sedangkan sumber lain menulis Banjarejo.",
+  "kec_status": null,
+  "fasilitas_tanggal": "2024-03-17",
+  "peringatan": null
+ },
+ {
+  "no": 53,
+  "nama": "Pantai Regent",
+  "kec": "Bantur",
+  "desa": "Srigonco",
+  "lat": -8.4033191,
+  "lon": 112.5445459,
+  "km": 48.1,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.403319,112.544546",
+  "tiket_masuk": {
+   "harga": 20000,
+   "satuan": "per orang",
+   "catatan": "Sudah termasuk masuk Pantai Balekambang; harga sama di hari kerja dan akhir pekan. Berbeda: 24travel.id (2026-01-08) menyebut Rp10.000 sampai Rp15.000.",
+   "sumber": "https://radarmalang.jawapos.com/wisata-kuliner/2606240042/asri-dan-damai-sensasi-bersantai-di-pantai-regent-malang",
+   "tanggal": "2026-06-24"
+  },
+  "parkir": {
+   "motor": 5000,
+   "mobil": 10000,
+   "catatan": "",
+   "sumber": "https://radarmalang.jawapos.com/wisata-kuliner/2606240042/asri-dan-damai-sensasi-bersantai-di-pantai-regent-malang",
+   "tanggal": "2026-06-24"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Camping ground menampung hingga 50 tenda; biaya tidak disebut.",
+   "sumber": "https://radarmalang.jawapos.com/wisata-kuliner/2606240042/asri-dan-damai-sensasi-bersantai-di-pantai-regent-malang",
+   "tanggal": "2026-06-24"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": null,
+   "parkir": true,
+   "camp": true,
+   "penginapan": false
+  },
+  "fasilitas_sumber": "https://24travel.id/pantai-regent-malang/",
+  "deskripsi": "Pantai yang lebih sunyi dan lapang daripada wisata di sekitarnya, dengan muara tenang, dangkal, dan jernih yang cocok untuk anak-anak.",
+  "deskripsi_sumber": "https://radarmalang.jawapos.com/wisata-kuliner/2606240042/asri-dan-damai-sensasi-bersantai-di-pantai-regent-malang",
+  "catatan_riset": "Lokasi menurut travelingyuk.com: Desa Srigonco, Kecamatan Bantur. Nama lain: Pantai Cembirit.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 54,
+  "nama": "Pantai Rowo Gebang",
+  "kec": "Bantur",
+  "desa": "Sumberbening",
+  "lat": -8.4034162,
+  "lon": 112.525654,
+  "km": 48.5,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.403416,112.525654",
+  "tiket_masuk": {
+   "harga": 5000,
+   "satuan": "per orang",
+   "catatan": "Harga sama dengan wearemania.net (2021-03-23).",
+   "sumber": "https://radarbatu.jawapos.com/wisata-kuliner/2405240004/pantai-hidden-gems-di-kecamatan-bantur-malang-tawarkan-pesona-laut-dengan-pasir-putih",
+   "tanggal": "2024-05-24"
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "Rp3.000 untuk kendaraan bermotor, tidak dibedakan motor dan mobil.",
+   "sumber": "https://www.wearemania.net/ngalam/destinasi/pantai-rowo-gebang-pesona-yang-belum-terjamah-di-kecamatan-bantur/12009",
+   "tanggal": "2021-03-23"
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": true,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://www.wearemania.net/ngalam/destinasi/pantai-rowo-gebang-pesona-yang-belum-terjamah-di-kecamatan-bantur/12009",
+  "deskripsi": "Pantai berpasir putih dengan deretan batu karang dan ombak yang tidak terlalu besar.",
+  "deskripsi_sumber": "https://www.wearemania.net/ngalam/destinasi/pantai-rowo-gebang-pesona-yang-belum-terjamah-di-kecamatan-bantur/12009",
+  "catatan_riset": "Lokasi menurut Radar Batu: Desa Sumberbening, Kecamatan Bantur, di sebelah barat Pantai Jembatan Panjang.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": "2021-03-23",
+  "peringatan": null
+ },
+ {
+  "no": 55,
+  "nama": "Pantai Segara Anakan",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4554822,
+  "lon": 112.6894443,
+  "km": 53.3,
+  "tipe": "nama saja",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.455482,112.689444",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "Berada di Cagar Alam Pulau Sempu: kunjungan wisata dilarang dan setiap kunjungan perlu izin khusus (SIMAKSI) untuk penelitian atau pendidikan. Popbela (2025-06-15) masih menulis tarif Pulau Sempu Rp20.000.",
+   "sumber": "https://www.detik.com/jatim/wisata/d-8279844/mengintip-keindahan-pulau-sempu-surga-tersembunyi-yang-dilindungi",
+   "tanggal": "2025-12-28"
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Sumber tidak menyebut camping secara khusus, tetapi menulis segala bentuk kunjungan wisata dilarang.",
+   "sumber": "https://www.detik.com/jatim/wisata/d-8279844/mengintip-keindahan-pulau-sempu-surga-tersembunyi-yang-dilindungi",
+   "tanggal": "2025-12-28"
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": false,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://www.detik.com/jatim/wisata/d-8279844/mengintip-keindahan-pulau-sempu-surga-tersembunyi-yang-dilindungi",
+  "deskripsi": "Laguna tersembunyi di Pulau Sempu dengan air laut dangkal kehijauan, pasir putih, dan dinding tebing tinggi.",
+  "deskripsi_sumber": "https://www.detik.com/jatim/wisata/d-8279844/mengintip-keindahan-pulau-sempu-surga-tersembunyi-yang-dilindungi",
+  "catatan_riset": "PENTING: terlarang untuk wisata. Larangan juga ditegaskan BBKSDA Jatim di Mongabay (2019-01-13): https://mongabay.co.id/2019/01/13/bksda-tegaskan-cagar-alam-pulau-sempu-bukan-tempat-wisata/ Lokasi berada di Cagar Alam Pulau Sempu; wisata di kawasan ini dilarang (detik 2025-12-28; Mongabay 2019).",
+  "kec_status": null,
+  "fasilitas_tanggal": "2025-12-28",
+  "peringatan": {
+   "kartu": "Terlarang untuk wisata",
+   "teks": "Lokasi berada di Cagar Alam Pulau Sempu; wisata di kawasan ini dilarang.",
+   "sumber": "https://www.detik.com/jatim/wisata/d-8279844/mengintip-keindahan-pulau-sempu-surga-tersembunyi-yang-dilindungi"
+  }
+ },
+ {
+  "no": 56,
+  "nama": "Pantai Selok",
+  "kec": "Bantur",
+  "desa": "Sumberbening",
+  "lat": -8.3970938,
+  "lon": 112.5136243,
+  "km": 48.2,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.397094,112.513624",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Harga dewasa, anak-anak Rp5.000; satu tiket untuk Ngentup, Banyu Meneng, dan Selok. Berbeda: trenggaleknjenggelek.jawapos.com (2026-01-31) Rp15.000; 24travel.id (2026-01-12) Rp12.000. Tanggal diambil dari tanggal wawancara di artikel.",
+   "sumber": "https://timesindonesia.co.id/wisata/583204/tak-hanya-balekambang-dan-pesisir-jls-wisatawan-bisa-singgahi-pantai-3-in-1-malang",
+   "tanggal": "2026-03-24"
+  },
+  "parkir": {
+   "motor": 10000,
+   "mobil": 15000,
+   "catatan": "Berbeda: trenggaleknjenggelek.jawapos.com (2026-01-31) dan 24travel.id (2026-01-12) menyebut Rp5.000 motor dan Rp10.000 mobil.",
+   "sumber": "https://timesindonesia.co.id/wisata/583204/tak-hanya-balekambang-dan-pesisir-jls-wisatawan-bisa-singgahi-pantai-3-in-1-malang",
+   "tanggal": "2026-03-24"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": 25000,
+   "satuan": null,
+   "catatan": "Rp25.000 sampai Rp50.000 per tenda jika bermalam.",
+   "sumber": "https://24travel.id/pantai-selok-malang/",
+   "tanggal": "2026-01-12"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": false
+  },
+  "fasilitas_sumber": "https://24travel.id/pantai-selok-malang/",
+  "deskripsi": "Pantai berpasir hitam keabu-abuan dengan formasi karang besar dan ombak kuat, sehingga tidak disarankan berenang.",
+  "deskripsi_sumber": "https://24travel.id/pantai-selok-malang/",
+  "catatan_riset": "Lokasi menurut sumber: Desa Sumberbening, Kecamatan Bantur.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": "2026-01-12",
+  "peringatan": {
+   "kartu": "Berenang tidak disarankan, ombak kuat",
+   "teks": "Ombaknya kuat, sehingga tidak disarankan berenang.",
+   "sumber": "https://24travel.id/pantai-selok-malang/"
+  }
+ },
+ {
+  "no": 57,
+  "nama": "Pantai Sendangbiru",
+  "kec": "Sumbermanjing Wetan",
+  "desa": "Tambakrejo",
+  "lat": -8.4314059,
+  "lon": 112.6864872,
+  "km": 50.6,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "sumber web lain menyebut Desa Sumber Agung",
+  "gmaps": "https://www.google.com/maps?q=-8.431406,112.686487",
+  "tiket_masuk": {
+   "harga": 12000,
+   "satuan": "per orang",
+   "catatan": "Sama dengan orami.co.id (2024-08-08). hargacampur.com menyebut Rp10.000.",
+   "sumber": "https://24travel.id/pantai-sendang-biru-malang/",
+   "tanggal": "2026-01-13"
+  },
+  "parkir": {
+   "motor": 3000,
+   "mobil": 5000,
+   "catatan": "Sama dengan orami.co.id (2024-08-08). hargacampur.com menyebut Rp5.000 motor dan Rp15.000 mobil.",
+   "sumber": "https://24travel.id/pantai-sendang-biru-malang/",
+   "tanggal": "2026-01-13"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Pengunjung dapat mendirikan tenda di pinggir pantai; biaya tidak disebut.",
+   "sumber": "https://www.liputan6.com/regional/read/5916632/pantai-sendang-biru-berwisata-alam-sambil-menyantap-ikan-segar-di-malang",
+   "tanggal": "2025-02-12"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": true
+  },
+  "fasilitas_sumber": "https://24travel.id/pantai-sendang-biru-malang/",
+  "deskripsi": "Pantai berombak relatif tenang karena terlindung Pulau Sempu, sekaligus pelabuhan nelayan tradisional.",
+  "deskripsi_sumber": "https://24travel.id/pantai-sendang-biru-malang/",
+  "catatan_riset": "Penginapan atau homestay mulai Rp200.000 per malam menurut 24travel.id.",
+  "kec_status": null,
+  "fasilitas_tanggal": "2026-01-13",
+  "peringatan": null
+ },
+ {
+  "no": 58,
+  "nama": "Pantai Sendiki",
+  "kec": "Sumbermanjing Wetan",
+  "desa": "Tambakrejo",
+  "lat": -8.4169967,
+  "lon": 112.7248475,
+  "km": 49.7,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "",
+  "gmaps": "https://www.google.com/maps?q=-8.416997,112.724847",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Rentang Rp10.000 sampai Rp15.000. Sumber lain: orami.co.id (2024-08-20) Rp5.000; jawapos.com (2022-11-22) Rp15.000.",
+   "sumber": "https://www.popmama.com/life/health/pantai-malang-terdekat-dengan-pemandangan-memukau-00-np6kv-n8njnl",
+   "tanggal": "2025-06-06"
+  },
+  "parkir": {
+   "motor": 5000,
+   "mobil": 15000,
+   "catatan": "Motor Rp5.000 sampai Rp10.000. Tercantum di tabel harga tanpa label parkir. Terbit 2024-01-19, diperbarui 2026-12-27. orami.co.id (2024-08-20) menyebut Rp5.000 sampai Rp10.000 per kendaraan.",
+   "sumber": "https://hargacampur.com/harga-tiket-masuk-pantai-sendiki/",
+   "tanggal": "2024-01-19"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": 20000,
+   "satuan": null,
+   "catatan": "Sewa camping ground Rp20.000, satuan tidak disebut; sewa tenda Rp75.000. Terbit 2024-01-19, diperbarui 2026-12-27. Kumparan (tanpa tanggal) menyebut biaya berkemah mulai sekitar Rp30.000.",
+   "sumber": "https://hargacampur.com/harga-tiket-masuk-pantai-sendiki/",
+   "tanggal": "2024-01-19"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://hargacampur.com/harga-tiket-masuk-pantai-sendiki/",
+  "deskripsi": "Pantai alami berpasir putih dan berair jernih yang dikelilingi pepohonan rindang.",
+  "deskripsi_sumber": "https://www.orami.co.id/magazine/pantai-sendiki",
+  "catatan_riset": "",
+  "kec_status": null,
+  "fasilitas_tanggal": "2024-01-19",
+  "peringatan": null
+ },
+ {
+  "no": 59,
+  "nama": "Pantai Singit",
+  "kec": "Gedangan",
+  "desa": "Gajahrejo",
+  "lat": -8.4192169,
+  "lon": 112.6048842,
+  "km": 49,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.419217,112.604884",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": "Pantai tersembunyi di Desa Gajahrejo, Kecamatan Gedangan, di sebelah barat Pawonan.",
+  "deskripsi_sumber": "http://wikimapia.org/34430849/Pantai-Singit",
+  "catatan_riset": "Harga dan fasilitas tidak ditemukan. Artikel khusus di malangraya.pikiran-rakyat.com hanya terbaca dari hasil pencarian: akses disebut hanya bisa dengan sepeda motor.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 60,
+  "nama": "Pantai Sipelot",
+  "kec": "Tirtoyudo",
+  "desa": "Pujiharjo",
+  "lat": -8.38139,
+  "lon": 112.89667,
+  "km": 53.4,
+  "tipe": "tidak ada di OSM",
+  "sumber": "web: direktori peta pihak ketiga (koordinat tunggal)",
+  "catatan": "data dari web; koordinat dari satu direktori pihak ketiga",
+  "gmaps": "https://www.google.com/maps?q=-8.381390,112.896670",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "",
+   "sumber": "https://24travel.id/pantai-sipelot-malang/",
+   "tanggal": "2026-02-09"
+  },
+  "parkir": {
+   "motor": 5000,
+   "mobil": 10000,
+   "catatan": "Rentang motor Rp5.000 sampai Rp10.000, mobil Rp10.000 sampai Rp15.000. misteraladin.com (2021-03-10) menyebut Rp10.000 motor dan Rp15.000 mobil.",
+   "sumber": "https://24travel.id/pantai-sipelot-malang/",
+   "tanggal": "2026-02-09"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": 20000,
+   "satuan": null,
+   "catatan": "Biaya izin Rp20.000 sampai Rp30.000 per tenda, tidak termasuk peralatan.",
+   "sumber": "https://24travel.id/pantai-sipelot-malang/",
+   "tanggal": "2026-02-09"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": false
+  },
+  "fasilitas_sumber": "https://24travel.id/pantai-sipelot-malang/",
+  "deskripsi": "Pantai berpasir kecokelatan lembut dengan air terjun yang mengalir langsung ke laut.",
+  "deskripsi_sumber": "https://24travel.id/pantai-sipelot-malang/",
+  "catatan_riset": "",
+  "kec_status": null,
+  "fasilitas_tanggal": "2026-02-09",
+  "peringatan": null
+ },
+ {
+  "no": 61,
+  "nama": "Pantai Songndek",
+  "kec": "Bantur",
+  "desa": "Bandungrejo",
+  "lat": -8.3996541,
+  "lon": 112.4896126,
+  "km": 49.2,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.399654,112.489613",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": "Pantai sepi di sebelah barat Rante Wulung yang dicapai lewat jalan setapak hutan sekitar 30 menit.",
+  "deskripsi_sumber": "https://islahagus.blogspot.com/2015/05/",
+  "catatan_riset": "Harga dan fasilitas tidak ditemukan. Sumber menulis namanya Pantai Sondek (2015-05-16), Desa Bandungrejo, Kecamatan Bantur.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 62,
+  "nama": "Pantai Sumber Agung",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.3993066,
+  "lon": 112.487782,
+  "km": 49.2,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.399307,112.487782",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan pantai dengan nama ini. Hasil pencarian hanya merujuk ke Desa Sumberagung di Sumbermanjing Wetan, yang berbeda lokasi.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 63,
+  "nama": "Pantai Sumenggung",
+  "kec": "Sumbermanjing Wetan",
+  "desa": "",
+  "lat": -8.4450587,
+  "lon": 112.6596496,
+  "km": 51.9,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.445059,112.659650",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": "Pantai Sumenggung berada dalam satu kawasan dengan Pantai Bangsong dan Teluk Asmara di Kecamatan Sumbermanjing Wetan, sekitar 2 jam dari pusat Kota Malang.",
+  "deskripsi_sumber": "https://jatimtimes.com/baca/264784/20220429/080000/privacy",
+  "catatan_riset": "Hanya lokasi yang ditemukan. JatimTimes (2022-04-29) menempatkannya di Kecamatan Sumbermanjing Wetan; tidak ada harga atau fasilitas.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 64,
+  "nama": "Pantai Tamban",
+  "kec": "Sumbermanjing Wetan",
+  "desa": "Tambakrejo",
+  "lat": -8.4172966,
+  "lon": 112.7100012,
+  "km": 49.5,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "",
+  "gmaps": "https://www.google.com/maps?q=-8.417297,112.710001",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "",
+   "sumber": "https://www.popmama.com/life/health/pantai-malang-terdekat-dengan-pemandangan-memukau-00-np6kv-n8njnl",
+   "tanggal": "2025-06-06"
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "Tarif tidak ditemukan.",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": null,
+   "mushola": null,
+   "parkir": true,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://direktoripariwisata.id/pdf/5728",
+  "deskripsi": "Di Pantai Tamban pengunjung bisa menyewa perahu ke pulau kecil dan memancing bersama nelayan.",
+  "deskripsi_sumber": "https://www.popmama.com/life/health/pantai-malang-terdekat-dengan-pemandangan-memukau-00-np6kv-n8njnl",
+  "catatan_riset": "Fasilitas (lahan parkir, toilet) dibaca dari ringkasan hasil pencarian; halaman direktorinya tidak bisa dibuka.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 65,
+  "nama": "Pantai Tanjung Penyu",
+  "kec": "Sumbermanjing Wetan",
+  "desa": "Sitiarjo",
+  "lat": -8.4419739,
+  "lon": 112.6428638,
+  "km": 51.4,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "",
+  "gmaps": "https://www.google.com/maps?q=-8.441974,112.642864",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "",
+   "sumber": "https://www.popbela.com/lifestyle/travel/wisata-di-pantai-tanjung-penyu-lokasi-harga-tiket-dan-fasilitas-00-rhrd4-021f4b",
+   "tanggal": "2025-06-14"
+  },
+  "parkir": {
+   "motor": 5000,
+   "mobil": 10000,
+   "catatan": "Bus Rp25.000. Malang Post, artikel yang lebih lama, menyebut motor Rp3.000 dan mobil Rp5.000.",
+   "sumber": "https://www.popbela.com/lifestyle/travel/wisata-di-pantai-tanjung-penyu-lokasi-harga-tiket-dan-fasilitas-00-rhrd4-021f4b",
+   "tanggal": "2025-06-14"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Bisa membawa tenda sendiri atau menyewa di lokasi; tarif tenda tidak disebut. Mobil yang parkir di area camping dikenai Rp10.000.",
+   "sumber": "https://www.popbela.com/lifestyle/travel/wisata-di-pantai-tanjung-penyu-lokasi-harga-tiket-dan-fasilitas-00-rhrd4-021f4b",
+   "tanggal": "2025-06-14"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": true
+  },
+  "fasilitas_sumber": "https://timesindonesia.co.id/wisata/541103/pantai-tanjung-penyu-surga-tersembunyi-di-malang-selatan-yang-tawarkan-nuansa-bali",
+  "deskripsi": "Pantai berpasir putih dengan ombak tenang dan air jernih ini dijuluki \"Bali-nya Malang Selatan\", dan namanya berasal dari masa ketika kawasan ini menjadi penangkaran penyu.",
+  "deskripsi_sumber": "https://timesindonesia.co.id/wisata/541103/pantai-tanjung-penyu-surga-tersembunyi-di-malang-selatan-yang-tawarkan-nuansa-bali",
+  "catatan_riset": "Penginapan berupa glamping dan warung berupa rumah makan tepi pantai (TIMES Indonesia). Fasilitas parkir bersumber dari Popbela.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 66,
+  "nama": "Pantai Telok",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4291768,
+  "lon": 112.6224888,
+  "km": 50,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.429177,112.622489",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan sumber yang menyebut nama ini.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 67,
+  "nama": "Pantai Teluk ampel",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.3998995,
+  "lon": 112.5231353,
+  "km": 48.2,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.399900,112.523135",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan sumber yang menyebut nama ini. Mongabay menyebut \"Pulau Ampel\" di Balekambang, tetapi tidak ada bukti bahwa itu tempat yang sama.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 68,
+  "nama": "Pantai Teluk Asmara",
+  "kec": "Sumbermanjing Wetan",
+  "desa": "Sitiarjo",
+  "lat": -8.4426379,
+  "lon": 112.6656886,
+  "km": 51.6,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "sumber web berbeda soal desa (Tambakrejo, Gajahrejo, Srigonco)",
+  "gmaps": "https://www.google.com/maps?q=-8.442638,112.665689",
+  "tiket_masuk": {
+   "harga": 15000,
+   "satuan": "per orang",
+   "catatan": "Naik ke Bukit Asmara tambah Rp5.000 per orang. Popbela (2025-06-10) menyebut tiket Rp10.000.",
+   "sumber": "https://www.detik.com/jatim/foto/d-8206940/menikmati-keindahan-pantai-teluk-asmara",
+   "tanggal": "2025-11-12"
+  },
+  "parkir": {
+   "motor": 5000,
+   "mobil": 20000,
+   "catatan": "Popbela (2025-06-10) menyebut motor Rp5.000 dan mobil Rp15.000; Jawa Pos (2022-11-22) menyebut motor Rp10.000 dan mobil Rp15.000.",
+   "sumber": "https://www.detik.com/jatim/foto/d-8206940/menikmati-keindahan-pantai-teluk-asmara",
+   "tanggal": "2025-11-12"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": 5000,
+   "satuan": "per orang",
+   "catatan": "Biaya tambahan camping per orang, belum termasuk tenda. Popbela (2025-06-10) menyebut sewa tenda mulai Rp35.000, tergantung jenis dan perlengkapan.",
+   "sumber": "https://www.jawapos.com/nasional/22/11/2022/5-private-beach-di-malang-dengan-informasi-tiket-daya-tarik-lokasi/",
+   "tanggal": "2022-11-22"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://www.popbela.com/lifestyle/travel/pantai-teluk-asmara-n3v01-00-m9g5t-0cmjc5",
+  "deskripsi": "Pantai ini memiliki air biru kehijauan yang tenang, pasir putih, dan gugusan pulau kecil yang mirip Raja Ampat, dengan teluk yang menyerupai bentuk hati bila dilihat dari atas.",
+  "deskripsi_sumber": "https://www.detik.com/jatim/foto/d-8206940/menikmati-keindahan-pantai-teluk-asmara",
+  "catatan_riset": "detikJatim dan Popbela menyebut lokasinya di Desa Tambakrejo, sedangkan sumber lain menulis Sitiarjo.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 69,
+  "nama": "Pantai Temu Wetan",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.3937097,
+  "lon": 112.4689084,
+  "km": 49.4,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.393710,112.468908",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan sumber yang menyebut nama ini.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 70,
+  "nama": "Pantai Tiga Warna",
+  "kec": "Sumbermanjing Wetan",
+  "desa": "Sitiarjo",
+  "lat": -8.4391247,
+  "lon": 112.6777342,
+  "km": 51.4,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "sumber web lain menyebut Desa Tambakrejo",
+  "gmaps": "https://www.google.com/maps?q=-8.439125,112.677734",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Belum termasuk pemandu wajib. Tarif pemandu berbeda antarsumber: Rp150.000 per rombongan (Tugu Jatim, 2024-07-08) dan Rp250.000 per rombongan maksimal 10 orang (Backindo, 2025-11-14). Kunjungan dibatasi dan perlu reservasi.",
+   "sumber": "https://www.cnnindonesia.com/gaya-hidup/20260320093155-269-1339817/daftar-tempat-wisata-favorit-di-malang-saat-libur-lebaran/2",
+   "tanggal": "2026-03-21"
+  },
+  "parkir": {
+   "motor": 10000,
+   "mobil": 15000,
+   "catatan": "",
+   "sumber": "https://tugujatim.id/?p=261003",
+   "tanggal": "2024-07-08"
+  },
+  "camp": {
+   "tersedia": false,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Orami (24 April 2024) menulis camping tidak diperbolehkan di Pantai Tiga Warna. CNN Indonesia (21 Maret 2026) menyebut camping sebagai aktivitas.",
+   "sumber": "https://www.orami.co.id/magazine/pantai-gatra",
+   "tanggal": "2024-04-24"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": null,
+   "parkir": true,
+   "camp": false,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://www.jawapos.com/nasional/22/11/2022/5-private-beach-di-malang-dengan-informasi-tiket-daya-tarik-lokasi/",
+  "deskripsi": "Pantai Tiga Warna dinamai dari lautnya yang tampak dalam tiga lapisan warna, yaitu bening kecokelatan, kehijauan, dan biru tua.",
+  "deskripsi_sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/kawasan-cmc-tiga-warna",
+  "catatan_riset": "Sumber berbeda pendapat soal camping. Sumber menyebut lokasinya di Desa Tambakrejo, sedangkan sumber lain menulis Sitiarjo. Jawa Pos (22 November 2022) mencatat sewa lahan tenda Rp 25.000, dan sumber itu juga dipakai untuk fasilitas toilet, warung, dan parkir.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 71,
+  "nama": "Pantai Tulungrejo",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.3931223,
+  "lon": 112.4724868,
+  "km": 49.2,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.393122,112.472487",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan sumber yang menyebut nama ini. Kumparan menyebut Pantai Baruna di Tulungrejo, Donomulyo, tetapi tidak ada bukti bahwa itu pantai yang sama.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 72,
+  "nama": "Pantai Tunggul Mbubuk",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4010358,
+  "lon": 112.5003133,
+  "km": 49,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.401036,112.500313",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan sumber yang menyebut nama ini.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 73,
+  "nama": "Pantai Ungapan",
+  "kec": "Gedangan",
+  "desa": "Gajahrejo",
+  "lat": -8.435571,
+  "lon": 112.6409948,
+  "km": 50.7,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "",
+  "gmaps": "https://www.google.com/maps?q=-8.435571,112.640995",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Good News From Indonesia (2024-07-03) menyebut Rp5.000.",
+   "sumber": "https://timesindonesia.co.id/english/593677/ungapan-beach-offers-a-rare-blend-of-tranquility-and-ocean-power",
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": 10000,
+   "mobil": 15000,
+   "catatan": "",
+   "sumber": "https://timesindonesia.co.id/english/593677/ungapan-beach-offers-a-rare-blend-of-tranquility-and-ocean-power",
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": 20000,
+   "satuan": null,
+   "catatan": "Biaya tambahan Rp20.000 per tenda.",
+   "sumber": "https://timesindonesia.co.id/english/593677/ungapan-beach-offers-a-rare-blend-of-tranquility-and-ocean-power",
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://timesindonesia.co.id/english/593677/ungapan-beach-offers-a-rare-blend-of-tranquility-and-ocean-power",
+  "deskripsi": "Pantai di Desa Gajahrejo ini menjadi pertemuan muara sungai yang tenang dengan ombak Samudra Hindia.",
+  "deskripsi_sumber": "https://timesindonesia.co.id/english/593677/ungapan-beach-offers-a-rare-blend-of-tranquility-and-ocean-power",
+  "catatan_riset": "Tanggal terbit TIMES Indonesia tidak tercantum. Tempat ibadah di sumber berupa masjid.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 74,
+  "nama": "Pantai Watu Lepek",
+  "kec": "Gedangan",
+  "desa": "Gajahrejo",
+  "lat": -8.4323162,
+  "lon": 112.6166936,
+  "km": 50.4,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.432316,112.616694",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Sudah termasuk parkir. Data tahun 2020.",
+   "sumber": "https://www.inews.id/travel/destinasi/wisata-petualangan-di-pantai-watu-malang-pasir-putih-halus-terlihat-indah/all",
+   "tanggal": "2020-03-02"
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "Parkir sudah termasuk tiket masuk; kendaraan diparkir di Pantai Batu Bengkung.",
+   "sumber": "https://www.inews.id/travel/destinasi/wisata-petualangan-di-pantai-watu-malang-pasir-putih-halus-terlihat-indah/all",
+   "tanggal": "2020-03-02"
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": "Pantai kecil berpasir putih ini tersembunyi di balik bukit dan dicapai dengan berjalan kaki dari Pantai Batu Bengkung.",
+  "deskripsi_sumber": "https://www.inews.id/travel/destinasi/wisata-petualangan-di-pantai-watu-malang-pasir-putih-halus-terlihat-indah/all",
+  "catatan_riset": "iNews menempatkannya di Desa Gajahrejo, Kecamatan Gedangan. Mojok (2025-07-03) memperingatkan jalur bukitnya curam dan licin serta ombaknya kuat.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": null,
+  "peringatan": {
+   "kartu": "Jalur curam dan licin, ombak kuat",
+   "teks": "Mojok (2025-07-03) menyebut Watu Lepek indah tapi berbahaya: jalur bukitnya curam dan licin, serta ombaknya kuat.",
+   "sumber": "https://mojok.co/terminal/pantai-malang-yang-sebaiknya-dihindari-wisatawan-pemula/"
+  }
+ },
+ {
+  "no": 75,
+  "nama": "Pantai Watu Leter",
+  "kec": "Sumbermanjing Wetan",
+  "desa": "Sitiarjo",
+  "lat": -8.4440873,
+  "lon": 112.6452056,
+  "km": 51.7,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "sumber web lain menyebut Desa Gajahrejo (Gedangan)",
+  "gmaps": "https://www.google.com/maps?q=-8.444087,112.645206",
+  "tiket_masuk": {
+   "harga": 15000,
+   "satuan": "per orang",
+   "catatan": "TIMES Indonesia (tanpa tanggal terbit) juga menyebut sekitar Rp15.000; Rumah123 (tanpa tanggal) menyebut Rp10.000.",
+   "sumber": "https://www.detik.com/jatim/wisata/d-7699250/pantai-watu-leter-malang-destinasi-menarik-untuk-liburan-nataru",
+   "tanggal": "2024-12-23"
+  },
+  "parkir": {
+   "motor": 10000,
+   "mobil": 20000,
+   "catatan": "Sumber ini merinci motor dan mobil. detikJatim (2024-12-23) dan TIMES Indonesia menyebut Rp15.000-20.000 tanpa merinci jenis kendaraan.",
+   "sumber": "https://www.jawapos.com/nasional/22/11/2022/5-private-beach-di-malang-dengan-informasi-tiket-daya-tarik-lokasi/",
+   "tanggal": "2022-11-22"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Ada biaya tambahan untuk area camping serta sewa tenda dan tikar, tetapi nominalnya tidak disebut.",
+   "sumber": "https://timesindonesia.co.id/english/593958/the-hidden-beauty-of-watu-leter-beachs-waves-and-mangroves",
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": true
+  },
+  "fasilitas_sumber": "https://timesindonesia.co.id/english/593958/the-hidden-beauty-of-watu-leter-beachs-waves-and-mangroves",
+  "deskripsi": "Pantai di Desa Sitiarjo ini dikenal dengan hutan mangrove yang masih asri dan ombak yang tenang.",
+  "deskripsi_sumber": "https://www.detik.com/jatim/wisata/d-7699250/pantai-watu-leter-malang-destinasi-menarik-untuk-liburan-nataru",
+  "catatan_riset": "Tanggal terbit TIMES Indonesia tidak tercantum. detikJatim mencatat ada papan larangan berenang.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": {
+   "kartu": "Ada papan larangan berenang",
+   "teks": "detikJatim mencatat ada papan larangan berenang.",
+   "sumber": "https://www.detik.com/jatim/wisata/d-7699250/pantai-watu-leter-malang-destinasi-menarik-untuk-liburan-nataru"
+  }
+ },
+ {
+  "no": 76,
+  "nama": "Pantai Watu Pecah",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4423329,
+  "lon": 112.6744722,
+  "km": 51.7,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.442333,112.674472",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "Mamikos (2024-04-05) hanya menyebut tiket \"terjangkau\". Tiket kawasan CMC Tiga Warna, yang mencakup Pantai Batu Pecah, tercatat Rp10.000 (Good News From Indonesia, 2023-02-28).",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "Ada area parkir luas, tarif tidak disebut.",
+   "sumber": "https://mamikos.com/info/pantai-di-malang-gnr/?halaman=all",
+   "tanggal": "2024-04-05"
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": true,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://mamikos.com/info/pantai-di-malang-gnr/?halaman=all",
+  "deskripsi": "Pantai di kawasan Tambakrejo ini dipenuhi batu karang yang terkikis ombak dan dimasuki melalui Pantai Clungup.",
+  "deskripsi_sumber": "https://www.gramedia.com/best-seller/pantai-di-malang",
+  "catatan_riset": "Kemungkinan sama dengan \"Pantai Batu Pecah\" di kawasan CMC Tiga Warna, tetapi belum dipastikan, sehingga harga kawasan tidak dicantumkan. Untuk Batu Pecah, sumber tidak menyarankan berenang karena ombak besar.",
+  "kec_status": null,
+  "fasilitas_tanggal": "2024-04-05",
+  "peringatan": {
+   "kartu": "Berenang tidak disarankan di Batu Pecah",
+   "teks": "Untuk Batu Pecah, sumber tidak menyarankan berenang karena ombak besar. Tautan sumber belum tercatat.",
+   "sumber": null
+  }
+ },
+ {
+  "no": 77,
+  "nama": "Pantai Wedi Awu",
+  "kec": "Tirtoyudo",
+  "desa": "Purwodadi (Dusun Balearjo)",
+  "lat": null,
+  "lon": null,
+  "km": null,
+  "tipe": "tidak ada di OSM",
+  "sumber": "web",
+  "catatan": "koordinat belum ditemukan; data dari web",
+  "gmaps": null,
+  "tiket_masuk": {
+   "harga": 0,
+   "satuan": "per orang",
+   "catatan": "Tidak ada tiket masuk, pengunjung hanya membayar parkir; Jawa Pos (2018-12-02) juga menyebut tanpa tiket. JatimTimes (2025-05-28) menyebut tiket Rp10.000 untuk kawasan Desa Wisata Bowele.",
+   "sumber": "https://kumparan.com/seputar-jatim/pantai-wedi-awu-malang-lokasi-htm-daya-tarik-dan-aktivitasnya-2509oxxYeAU",
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": 5000,
+   "mobil": 10000,
+   "catatan": "",
+   "sumber": "https://kumparan.com/seputar-jatim/pantai-wedi-awu-malang-lokasi-htm-daya-tarik-dan-aktivitasnya-2509oxxYeAU",
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": 50000,
+   "satuan": null,
+   "catatan": "Sewa lahan untuk tenda sendiri Rp50.000-100.000; sewa tenda dari pengelola sekitar Rp200.000. Satuan waktu tidak disebut.",
+   "sumber": "https://kumparan.com/seputar-jatim/pantai-wedi-awu-malang-lokasi-htm-daya-tarik-dan-aktivitasnya-2509oxxYeAU",
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": true
+  },
+  "fasilitas_sumber": "https://kumparan.com/seputar-jatim/pantai-wedi-awu-malang-lokasi-htm-daya-tarik-dan-aktivitasnya-2509oxxYeAU",
+  "deskripsi": "Pantai berpasir putih keabuan yang dikelilingi perbukitan ini populer untuk berselancar, terutama saat musim kemarau.",
+  "deskripsi_sumber": "https://kumparan.com/seputar-jatim/pantai-wedi-awu-malang-lokasi-htm-daya-tarik-dan-aktivitasnya-2509oxxYeAU",
+  "catatan_riset": "Sumber menyebut tidak ada tiket masuk. Tanggal terbit Kumparan tidak tercantum. Cottage sekitar Rp350.000-500.000 per kamar.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 78,
+  "nama": "Pantai Wedi Klopo",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4282062,
+  "lon": 112.6153926,
+  "km": 49.9,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.428206,112.615393",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan sumber yang menyebut nama ini.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 79,
+  "nama": "Pantai Wedi Putih",
+  "kec": "Tirtoyudo",
+  "desa": "",
+  "lat": null,
+  "lon": null,
+  "km": null,
+  "tipe": "tidak ada di OSM",
+  "sumber": "web",
+  "catatan": "koordinat belum ditemukan; data dari web; tidak ada di daftar malangkab.com",
+  "gmaps": null,
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": "Pantai di Kecamatan Tirtoyudo ini masih sepi dengan pasir putih yang bersih, tetapi jalan aksesnya sempit, berbatu, dan berisiko.",
+  "deskripsi_sumber": "https://mojok.co/terminal/pantai-malang-yang-sebaiknya-dihindari-wisatawan-pemula/",
+  "catatan_riset": "Hanya deskripsi dan akses yang ditemukan (Mojok, 2025-07-03); tidak ada harga atau fasilitas.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": {
+   "kartu": "Jalan akses berisiko",
+   "teks": "Jalan aksesnya sempit, berbatu, dan berisiko.",
+   "sumber": "https://mojok.co/terminal/pantai-malang-yang-sebaiknya-dihindari-wisatawan-pemula/"
+  }
+ },
+ {
+  "no": 80,
+  "nama": "Pantai Wonogoro",
+  "kec": "Gedangan",
+  "desa": "Tumpakrejo",
+  "lat": -8.4048261,
+  "lon": 112.565454,
+  "km": 47.8,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "",
+  "gmaps": "https://www.google.com/maps?q=-8.404826,112.565454",
+  "tiket_masuk": {
+   "harga": 15000,
+   "satuan": "per orang",
+   "catatan": "Sumber menulis \"Rp15.0000\", dibaca sebagai Rp15.000 (salah ketik). Satuan per orang tidak ditulis eksplisit.",
+   "sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/daya-tarik-pantai-wonogoro-jadi-destinasi-wisata-baru-di-malang",
+   "tanggal": "2024-03-15"
+  },
+  "parkir": {
+   "motor": 5000,
+   "mobil": 10000,
+   "catatan": "",
+   "sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/daya-tarik-pantai-wonogoro-jadi-destinasi-wisata-baru-di-malang",
+   "tanggal": "2024-03-15"
+  },
+  "camp": {
+   "tersedia": true,
+   "harga": null,
+   "satuan": null,
+   "catatan": "Pengunjung dapat berkemah dan BBQ di pesisir pantai; biaya tidak disebut.",
+   "sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/daya-tarik-pantai-wonogoro-jadi-destinasi-wisata-baru-di-malang",
+   "tanggal": "2024-03-15"
+  },
+  "fasilitas": {
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
+   "camp": true,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/daya-tarik-pantai-wonogoro-jadi-destinasi-wisata-baru-di-malang",
+  "deskripsi": "Pantai di Desa Tumpakrejo ini dikenal ramah anak karena muara sungainya berarus landai, meski ombak di laut terbuka tetap besar dan berbahaya.",
+  "deskripsi_sumber": "https://timesindonesia.co.id/wisata/589851/pantai-wonogoro-malang-wisata-ramah-anak-dengan-muara-tenang-di-jalur-pesisir-selatan",
+  "catatan_riset": "Halaman sumber harga terakhir diperbarui 2026-04-18. TIMES Indonesia mengonfirmasi parkir, warung, toilet, dan mushola.",
+  "kec_status": null,
+  "fasilitas_tanggal": "2024-03-15",
+  "peringatan": {
+   "kartu": "Ombak laut terbuka berbahaya",
+   "teks": "Muara sungainya landai, tetapi ombak di laut terbuka tetap besar dan berbahaya.",
+   "sumber": "https://timesindonesia.co.id/wisata/589851/pantai-wonogoro-malang-wisata-ramah-anak-dengan-muara-tenang-di-jalur-pesisir-selatan"
+  }
+ },
+ {
+  "no": 81,
+  "nama": "Pathukan Sirap",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4049068,
+  "lon": 112.5221987,
+  "km": 48.8,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.404907,112.522199",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan sumber yang menyebut nama ini. Metro TV News menyebut Pantai Tanjung Sirap di Desa Sumberbening, Bantur, tetapi tidak ada bukti bahwa itu tempat yang sama.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 82,
+  "nama": "Tanjung Sumberbening",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.4050902,
+  "lon": 112.5265123,
+  "km": 48.7,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.405090,112.526512",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "Tidak ditemukan sumber yang menyebut nama ini. Pantai lain di Desa Sumberbening muncul di hasil pencarian.",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 83,
+  "nama": "Teluk Bidadari",
+  "kec": "Bantur",
+  "desa": "Sumberbening",
+  "lat": -8.40343,
+  "lon": 112.50504,
+  "km": 49.1,
+  "tipe": "teluk (bay)",
+  "sumber": "OSM",
+  "catatan": "OpenStreetMap mencatat sebagai teluk; belum dipastikan sebagai area pantai; desa & kecamatan menurut sumber, belum dicek",
+  "gmaps": "https://www.google.com/maps?q=-8.403430,112.505040",
+  "tiket_masuk": {
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Rentang Rp10.000-15.000, ditulis untuk Pantai Mbehi & Teluk Bidadari sekaligus. Good News From Indonesia (2024-07-03) menyebut jasa pemandu ke Teluk Bidadari Rp100.000.",
+   "sumber": "https://www.popmama.com/life/health/pantai-malang-terdekat-dengan-pemandangan-memukau-00-np6kv-n8njnl",
+   "tanggal": "2025-06-06"
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": false,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": "https://www.popmama.com/life/health/pantai-malang-terdekat-dengan-pemandangan-memukau-00-np6kv-n8njnl",
+  "deskripsi": "Teluk Bidadari adalah ceruk batu karang berisi air jernih di kawasan Pantai Mbehi yang membentuk area seperti kolam renang alami.",
+  "deskripsi_sumber": "https://www.gramedia.com/best-seller/pantai-di-malang",
+  "catatan_riset": "detikJatim (2022-10-25) menempatkannya di Desa Sumberbening, Kecamatan Bantur, dan dicapai lewat hutan serta tebing. Popmama menyarankan membawa bekal karena belum ada warung.",
+  "kec_status": "menurut sumber, belum dicek",
+  "fasilitas_tanggal": "2025-06-06",
+  "peringatan": null
+ },
+ {
+  "no": 84,
+  "nama": "Pantai tanpa nama (OSM)",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.381851,
+  "lon": 112.4218554,
+  "km": 50.3,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "nama belum ada di OpenStreetMap; desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.381851,112.421855",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 85,
+  "nama": "Pantai tanpa nama (OSM)",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.381391,
+  "lon": 112.4195941,
+  "km": 50.3,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "nama belum ada di OpenStreetMap; desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.381391,112.419594",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 86,
+  "nama": "Pantai tanpa nama (OSM)",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.3967807,
+  "lon": 112.5118855,
+  "km": 48.2,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "nama belum ada di OpenStreetMap; desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.396781,112.511886",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 87,
+  "nama": "Pantai tanpa nama (OSM)",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.3959283,
+  "lon": 112.4571544,
+  "km": 50.1,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "nama belum ada di OpenStreetMap; desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.395928,112.457154",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 88,
+  "nama": "Pantai tanpa nama (OSM)",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.3957458,
+  "lon": 112.4587147,
+  "km": 50,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "nama belum ada di OpenStreetMap; desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.395746,112.458715",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 89,
+  "nama": "Pantai tanpa nama (OSM)",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.3728762,
+  "lon": 112.3731966,
+  "km": 52.1,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "nama belum ada di OpenStreetMap; desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.372876,112.373197",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 90,
+  "nama": "Pantai tanpa nama (OSM)",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.3788522,
+  "lon": 112.3989189,
+  "km": 51.2,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "nama belum ada di OpenStreetMap; desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.378852,112.398919",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 91,
+  "nama": "Pantai tanpa nama (OSM)",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.3794201,
+  "lon": 112.4118257,
+  "km": 50.5,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "nama belum ada di OpenStreetMap; desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.379420,112.411826",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ },
+ {
+  "no": 92,
+  "nama": "Pantai tanpa nama (OSM)",
+  "kec": "belum terverifikasi",
+  "desa": "",
+  "lat": -8.3755398,
+  "lon": 112.3801542,
+  "km": 51.9,
+  "tipe": "beach",
+  "sumber": "OSM",
+  "catatan": "nama belum ada di OpenStreetMap; belum dipastikan masuk Kabupaten Malang; desa & kecamatan belum terverifikasi",
+  "gmaps": "https://www.google.com/maps?q=-8.375540,112.380154",
+  "tiket_masuk": {
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "parkir": {
+   "motor": null,
+   "mobil": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "camp": {
+   "tersedia": null,
+   "harga": null,
+   "satuan": null,
+   "catatan": "",
+   "sumber": null,
+   "tanggal": null
+  },
+  "fasilitas": {
+   "toilet": null,
+   "warung": null,
+   "mushola": null,
+   "parkir": null,
+   "camp": null,
+   "penginapan": null
+  },
+  "fasilitas_sumber": null,
+  "deskripsi": null,
+  "deskripsi_sumber": null,
+  "catatan_riset": "",
+  "kec_status": null,
+  "fasilitas_tanggal": null,
+  "peringatan": null
+ }
+]

@@ -1,0 +1,17 @@
+# Data sensitif dan konfigurasi lokal
+.env
+.env.*
+*.key
+*secret*
+*.pem
+.impeccable/config.local.json
+
+# Hasil sementara: screenshot dan mock untuk review
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/live/
+
+# File sementara dan log
+*.log
+*.tmp
+node_modules/

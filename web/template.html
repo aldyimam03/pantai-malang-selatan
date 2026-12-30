@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiket Pantai Malang Selatan</title>
+<meta name="description" content="Bandingkan tiket masuk, parkir, camp, dan fasilitas pantai di Malang selatan, lengkap dengan sumber dan tanggalnya.">
+<meta name="theme-color" content="#fbfaf6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230c5366' d='M2 8h28v5a3 3 0 0 0 0 6v5H2v-5a3 3 0 0 0 0-6z'/%3E%3Cpath stroke='%23fff' stroke-width='2' stroke-dasharray='2 2' d='M20 9v14'/%3E%3C/svg%3E">
+<!--INLINE_LEAFLET_CSS-->
+<!--INLINE_FONT-->
+<style>
+:root{
+  --buih:#fbfaf6; --kertas:#ffffff; --pasir:#f4ead6; --mint:#d9ece7; --garis:#e4ddcf; --perforasi:#cbbfa8;
+  --tinta:#17303a; --tinta-2:#465a61; --laut:#0c5366; --karang:#e86f3c; --tinta-tombol:#0e2229;
+  --peta:#0f7fa3; --abu:#76858c;
+  --isi:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --judul:"Familjen Grotesk",var(--isi);
+  --keluar:cubic-bezier(.16,1,.3,1);
+  --tepi:clamp(16px,4vw,48px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--buih);color:var(--tinta);font:400 1rem/1.55 var(--isi);accent-color:var(--laut);-webkit-text-size-adjust:100%}
+html{scrollbar-width:none}
+html::-webkit-scrollbar{display:none}
+#filter,#detail,.gulung{scrollbar-width:thin;scrollbar-color:var(--tinta-2) var(--pasir)}
+html.lenis{height:auto}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure,fieldset{margin:0;padding:0}
+ul{list-style:none}
+fieldset{border:0;min-width:0}
+h2,.dalam h3{color:var(--laut)}
+h1,h2,h3{line-height:1.08;letter-spacing:-.022em;text-wrap:balance;font-weight:700}
+a{color:var(--laut);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+h1,h2,h3,button,.merek,.cta,.tombol-peta,.jumlah strong,.cadangan .kecil b,.catatan summary,.harga,.br dt,.atas span,#filter legend,.tabel th{font-family:var(--judul)}
+::selection{background:var(--tinta);color:#fff}
+:focus-visible{outline:3px solid var(--laut);outline-offset:2px;border-radius:4px;box-shadow:0 0 0 8px var(--mint)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.lompat{position:absolute;left:12px;top:-80px;z-index:2000;background:var(--tinta);color:#fff;padding:10px 16px;border-radius:6px}
+.lompat:focus{top:12px}
+.wadah{max-width:1328px;margin-inline:auto;padding-inline:var(--tepi)}
+
+.kepala{position:absolute;inset:0 0 auto;z-index:5}
+.kepala .wadah{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px}
+.merek{display:flex;align-items:center;gap:10px;font-size:1.12rem;font-weight:700;color:var(--tinta);text-decoration:none}
+.merek svg{width:30px;height:auto;flex:none}
+.kepala nav{display:flex;gap:clamp(14px,2.4vw,30px)}
+.kepala nav a{color:var(--tinta);font-weight:600;text-decoration:none;padding-block:10px}
+.kepala nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
+
+#hero{position:relative}
+.panggung{position:relative;height:100vh;height:100svh;min-height:600px;overflow:hidden;background:linear-gradient(#f4fafb,#d9eef4 62%,#cbe7ef)}
+#laut{position:absolute;inset:0;width:100%;height:100%;display:block}
+.babak1{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:24px;padding-bottom:13vh;pointer-events:none}
+.babak1>*{pointer-events:auto}
+h1{font-size:clamp(2.8rem,6.3vw,6rem);letter-spacing:-.035em;line-height:.96;max-width:7.2em}
+.sub{font-size:clamp(1.05rem,1.35vw,1.25rem);color:var(--tinta-2);max-width:36em}
+.cta{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 24px;background:var(--karang);color:var(--tinta-tombol);font-weight:700;font-size:1.08rem;text-decoration:none;border-radius:8px;transition:background .2s,transform .5s var(--keluar)}
+.cta:hover{background:#f08557;transform:translateY(-2px)}
+.cta:active{transform:none}
+.cta svg{width:18px;height:18px}
+.babak2{padding-block:72px}
+.babak2 h2{font-size:clamp(2.2rem,4.6vw,4.2rem);letter-spacing:-.035em;line-height:1}
+.babak2 p{margin-top:18px;font-size:clamp(1.02rem,1.3vw,1.2rem);max-width:30em;color:var(--tinta-2)}
+.contoh{display:grid;grid-template-columns:repeat(auto-fit,minmax(304px,1fr));gap:16px;margin-top:32px}
+.contoh li{background:#fff;padding:8px 24px;border:2px dashed var(--perforasi);border-radius:8px}
+.gerak #hero{height:100vh;height:100svh;min-height:600px}
+.gerak .babak2{position:absolute;inset:0;z-index:3;padding-block:0;visibility:hidden;pointer-events:none}
+.gerak .babak2 .wadah{height:100%;display:flex;flex-direction:column;justify-content:center;padding-bottom:13vh}
+.gerak .babak2 h2{max-width:6.5em}
+.gerak .babak2 p{max-width:23em}
+.gerak .contoh{display:none}
+.cadangan{display:none}
+.tanpa-webgl #laut{display:none}
+.tanpa-webgl .cadangan{display:block;position:absolute;inset:0}
+.cadangan .ombak{position:absolute;inset:auto 0 0;width:100%;height:34%}
+.cadangan .kecil{position:absolute;width:min(300px,56vw);aspect-ratio:2.2;background:#fff;padding:10px;display:flex;border-radius:6px;filter:drop-shadow(0 12px 16px rgba(14,34,41,.16));-webkit-mask:radial-gradient(circle 11px at 70% 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle 11px at 70% 100%,#0000 97%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle 11px at 70% 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle 11px at 70% 100%,#0000 97%,#000) bottom/100% 51% no-repeat}
+.cadangan .kecil svg{width:68%;height:100%}
+.cadangan .kecil span{flex:1;margin-left:10px;padding-left:10px;border-left:2px dashed var(--perforasi);font-size:.72rem;font-weight:700;display:grid;align-content:space-evenly}
+
+#cari{padding-block:clamp(48px,7vw,96px)}
+.judul-cari{display:grid;gap:16px;margin-bottom:32px}
+h2{font-size:clamp(2rem,3.6vw,3.25rem)}
+h2:focus,h1:focus{outline:0}
+.judul-cari p{max-width:44em;color:var(--tinta-2)}
+.dua{display:grid;grid-template-columns:288px minmax(0,1fr);gap:32px;align-items:start}
+.panel{position:sticky;top:16px;z-index:20}
+#bukaFilter{display:none}
+#filter{border:1px solid var(--garis);background:var(--kertas);border-radius:8px;padding:16px 24px 0;max-height:calc(100vh - 32px);overflow-y:auto;overscroll-behavior:contain}
+#filter fieldset+fieldset,#filter .rating{margin-top:12px;padding-top:12px;border-top:2px dashed var(--perforasi)}
+#filter legend{color:var(--laut);font-size:1.05rem;font-weight:700;line-height:24px;padding:0;margin-bottom:4px;float:left;width:100%}
+#filter legend+*{clear:both}
+.pil{display:grid}
+.pil[data-grup=fas]{grid-template-columns:8fr 9fr;column-gap:16px}
+.pil label{display:grid;grid-template-columns:16px minmax(0,1fr) auto;gap:8px;align-items:center;min-height:28px;font-size:.92rem;line-height:1.25;cursor:pointer}
+.pil input{width:16px;height:16px;margin:0;cursor:pointer}
+.pil label:hover span{text-decoration:underline;text-underline-offset:.2em}
+.pil label:has(:checked){background:var(--mint);box-shadow:0 0 0 4px var(--mint);border-radius:1px}
+.pil label:has(:checked) span{font-weight:700}
+.pil label:has(:checked) small{color:var(--tinta)}
+.pil small{font-size:.82rem;color:var(--tinta-2);font-variant-numeric:tabular-nums;text-align:right}
+.bersih{width:100%;min-height:40px;background:none;border:1.5px solid var(--tinta);border-radius:8px;font-weight:700}
+.kaki{position:sticky;bottom:0;display:grid;gap:8px;padding:12px 0 16px;background:#fff}
+.bersih:hover:not(:disabled){background:var(--mint)}
+.bersih:disabled{border-color:var(--garis);color:var(--tinta-2);cursor:default}
+.tampilkan{display:none}
+
+#hasil{scroll-margin-top:16px;min-width:0}
+#peta{height:328px;border-radius:8px;background:#cde8f0;isolation:isolate;font:inherit}
+.leaflet-container a{color:var(--laut)}
+.leaflet-container .leaflet-control-attribution{font-size:.75rem;background:rgba(255,255,255,.86)}
+.leaflet-bar a,.leaflet-touch .leaflet-bar a{color:var(--tinta);width:36px;height:36px;line-height:36px}
+.leaflet-tooltip{color:var(--tinta);font-weight:600;border:0;box-shadow:0 4px 12px rgba(14,34,41,.2)}
+.titik{display:grid;place-items:center}
+.titik i{width:15px;height:15px;border-radius:50%;background:var(--peta);border:2.5px solid #fff;box-shadow:0 2px 5px rgba(14,34,41,.4);transition:transform .35s var(--keluar)}
+.titik.abu i{background:var(--abu)}
+.titik.cincin i{background:#fff;border:4px solid var(--laut)}
+.titik:hover i,.titik:focus-visible i{transform:scale(1.45)}
+.label-peta span{position:absolute;transform:translate(-50%,-50%);width:max-content;text-align:center;font-family:var(--isi);line-height:1.15;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff}
+.label-peta.kecamatan span{top:-42px;max-width:104px;font-size:.82rem;font-weight:700;color:var(--tinta-2)}
+.label-peta.tinggi span{top:-76px}
+.label-peta.acuan span{top:22px;font-size:.78rem;font-weight:600;color:var(--tinta)}
+.ket-peta{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:8px;font-size:.88rem;line-height:24px;color:var(--tinta-2)}
+.ket-peta b{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;background:var(--peta);vertical-align:-1px}
+.ket-peta .abu b{background:var(--abu)}
+.ket-peta .cincin b{background:#fff;border:3px solid var(--laut)}
+.kepala-hasil{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin:32px 0 16px}
+.jumlah{display:grid;gap:4px}
+.jumlah strong{font-size:1.5rem;line-height:32px;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.jumlah span{color:var(--tinta-2);font-size:.94rem;line-height:24px}
+.tampilan{display:grid;grid-template-columns:1fr 1fr;border:1.5px solid var(--tinta);border-radius:8px;overflow:hidden}
+.tampilan button{min-height:40px;padding:0 16px;border:0;background:var(--pasir);font-weight:700}
+.tampilan button+button{border-left:1.5px solid var(--tinta)}
+.tampilan [aria-pressed=false]:hover{text-decoration:underline;text-underline-offset:.2em}
+.tampilan [aria-pressed=true]{background:var(--mint);box-shadow:inset 0 -4px var(--laut)}
+.tampilan button:focus-visible{outline-offset:-6px;box-shadow:none}
+
+.ikon{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#daftar{display:grid;gap:16px}
+#daftar[hidden]{display:none}
+.tiket{--n:12px;display:grid;grid-template-columns:minmax(0,1fr) 384px;filter:drop-shadow(0 1px 1px rgba(74,56,24,.16)) drop-shadow(0 6px 10px rgba(74,56,24,.1));transition:filter .3s}
+.tiket[hidden]{display:none}
+.tiket:hover{filter:drop-shadow(0 1px 1px rgba(74,56,24,.18)) drop-shadow(0 12px 18px rgba(74,56,24,.17))}
+.badan,.sobekan{background:var(--kertas)}
+.badan{display:grid;grid-template-columns:192px minmax(0,1fr);border-radius:8px 0 0 8px;-webkit-mask:radial-gradient(circle var(--n) at 100% 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle var(--n) at 100% 100%,#0000 97%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle var(--n) at 100% 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle var(--n) at 100% 100%,#0000 97%,#000) bottom/100% 51% no-repeat}
+.gambar{position:relative;margin:8px 0 8px 8px;border-radius:4px;overflow:hidden;min-height:176px;background:#cfeaf2}
+.gambar svg{position:absolute;inset:0;width:100%;height:100%}
+.gambar .tegak{display:none}
+@media (min-width:1241px){.badan .gambar .tegak{display:block}.badan .gambar svg:not(.tegak){display:none}}
+.ket{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.93);color:var(--tinta);font-size:.75rem;line-height:16px;padding:4px 8px;border-radius:4px}
+.isi{display:flex;flex-direction:column;align-items:flex-start;padding:16px 24px}
+.isi h3{font-size:1.4rem;line-height:28px;margin-bottom:4px;overflow-wrap:anywhere}
+.isi p{font-size:.92rem;line-height:24px;color:var(--tinta-2)}
+.isi .belum{margin-top:-2px;font-size:.82rem;line-height:20px}
+.tag{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.tag li{padding:0 8px;border-radius:4px;background:var(--pasir);font-size:.82rem;line-height:24px}
+.lihat{min-height:40px;margin-top:16px;padding:0 24px;background:var(--karang);color:var(--tinta-tombol);border:0;border-radius:8px;font-weight:700;transition:background .2s,transform .5s var(--keluar)}
+.lihat:hover{background:#f08557;transform:translateY(-1px)}
+.dorong{flex:1}
+.cerita{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:start;width:100%;margin-top:8px}
+.cerita p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;line-height:20px}
+.cerita .rujuk{grid-column:2}
+.sobekan{position:relative;padding:8px 24px;display:grid;align-content:start;--m1:radial-gradient(circle var(--n) at 0 0,#0000 97%,#000);--m2:radial-gradient(circle var(--n) at 0 100%,#0000 97%,#000);--m3:radial-gradient(circle 4px at 100% 50%,#0000 92%,#000) 0 0/100% 13px round;-webkit-mask:var(--m1),var(--m2),var(--m3);-webkit-mask-composite:source-in;mask:var(--m1),var(--m2),var(--m3);mask-composite:intersect}
+.sobekan::before{content:"";position:absolute;left:-1px;top:16px;bottom:16px;border-left:2px dashed var(--perforasi)}
+.grup{display:grid;gap:8px;padding-block:8px}
+.grup+.grup{border-top:1px solid var(--garis)}
+.br{display:grid;grid-template-columns:120px minmax(0,1fr);column-gap:16px}
+.br dt{display:grid;grid-template-columns:20px minmax(0,1fr);gap:6px;align-items:center;align-self:start;min-height:24px;font-size:.8rem;line-height:16px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:var(--tinta-2)}
+.br dt .ikon{color:var(--laut)}
+.br dd{display:grid;justify-items:start}
+.harga{font-weight:700;font-size:1.15rem;line-height:24px;font-variant-numeric:tabular-nums}
+.harga em{font-family:var(--isi);font-style:normal;font-weight:400;font-size:.92rem;color:var(--tinta-2);white-space:nowrap}
+.nihil{color:var(--tinta-2);font-size:.94rem;line-height:24px}
+.meta{display:flex;align-items:center;gap:8px;min-height:24px}
+.ket-nilai{font-size:.88rem;line-height:20px;color:var(--tinta-2)}
+.lencana{margin-top:2px;padding:0 7px;border:1.5px solid var(--karang);border-radius:4px;background:var(--pasir);font-size:.78rem;font-weight:600;line-height:18px}
+.terbit{white-space:nowrap;font-size:.8rem;line-height:20px;color:var(--tinta-2)}
+.rujuk{display:inline-grid;place-items:center;position:relative;min-width:24px;height:20px;padding:0 4px;border-radius:4px;background:var(--pasir);color:var(--tinta);font-size:.75rem;font-weight:600;line-height:1;font-variant-numeric:tabular-nums;text-decoration:none;vertical-align:2px}
+.rujuk::after{content:"";position:absolute;inset:-4px -2px}
+.rujuk:hover{background:var(--mint)}
+.rujuk+.rujuk{margin-left:4px}
+.isi .tanda{display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px;margin-top:8px;color:var(--tinta);font-weight:700}
+.tanda svg{width:20px;height:24px}
+.awas{display:grid;grid-template-columns:24px minmax(0,1fr);gap:16px;margin-top:16px;padding:16px;background:var(--pasir);border:2px solid var(--tinta);border-radius:8px}
+.awas svg{width:24px;height:24px}
+.awas p{overflow-wrap:anywhere}
+.kosong{background:var(--kertas);border:2px dashed var(--perforasi);border-radius:8px;padding:40px 24px}
+.kosong h3{font-size:1.4rem}
+.kosong p{margin-top:8px;max-width:38em;color:var(--tinta-2)}
+.kosong .bersih{width:auto;margin-top:16px;padding-inline:24px}
+
+.gulung{border:1px solid var(--garis);position:relative;overflow-x:auto;background:var(--kertas);border-radius:8px}
+.gulung[hidden]{display:none}
+.tabel{width:100%;border-collapse:collapse;font-size:.92rem;line-height:24px;font-variant-numeric:tabular-nums}
+.tabel th,.tabel td{padding:8px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--garis)}
+.tabel tr:last-child>*{border-bottom:0}
+.tabel thead th{background:var(--pasir);font-size:1rem;line-height:20px;vertical-align:bottom;border-bottom:0}
+.tabel td small{display:block;font-size:.82rem;line-height:16px;color:var(--tinta-2)}
+.tabel tbody th{font-weight:700}
+.tabel .kanan{text-align:right;white-space:nowrap}
+.rapat{white-space:nowrap}
+#lokasi table{min-width:880px}
+#lokasi tbody th{min-width:184px}
+@media (min-width:641px){#lokasi tbody tr:hover>*{background:var(--buih)}}
+#lokasi th button{padding:0;border:0;background:none;color:var(--laut);font:inherit;font-weight:700;text-align:left;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+
+#detail{border:0;padding:0;margin:0 0 0 auto;width:min(608px,100vw);max-width:none;height:100vh;height:100dvh;max-height:none;background:var(--buih);color:inherit;overscroll-behavior:contain}
+#detail::backdrop{background:rgba(14,34,41,.42)}
+html:has(#detail[open]){overflow:hidden}
+.atas{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--buih);padding:16px 24px}
+.atas span{font-size:1.1rem;font-weight:700}
+.tutup,.kembali{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;background:#fff;border:1.5px solid var(--tinta);border-radius:8px;font-weight:700}
+.tutup:hover,.kembali:hover{background:var(--mint)}
+.tutup svg,.kembali svg{width:14px;height:14px}
+.dalam{padding:0 24px 48px}
+.dalam .gambar{margin:0;height:216px;border-radius:8px}
+.dalam h2{font-size:2.25rem;line-height:40px;margin-top:24px}
+.dalam h2+p{color:var(--tinta-2)}
+.dalam h3{display:flex;align-items:center;gap:8px;font-size:1.35rem;line-height:24px;margin:40px 0 16px}
+.dalam h3 .ikon{width:24px;height:24px;color:var(--laut)}
+.lembar{display:grid;gap:8px}
+.lembar{filter:drop-shadow(0 1px 1px rgba(74,56,24,.16)) drop-shadow(0 4px 8px rgba(74,56,24,.08))}
+.lembar .sobekan{--n:8px}
+.lembar .sobekan::before{left:160px}
+.lembar .br{column-gap:40px}
+.dalam .fakta th{width:144px;color:var(--tinta-2)}
+.dalam .fakta :is(th,td){padding-inline:24px}
+.cuaca{margin-top:16px}
+.cuaca table{min-width:528px}
+.cuaca :is(th,td){padding-inline:12px}
+.cuaca :is(th,td):first-child{padding-left:24px}
+.cuaca :is(th,td):last-child{padding-right:24px}
+.langit{display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px}
+.langit .ikon{width:24px;height:24px;color:var(--laut)}
+.basi{margin-top:8px;font-weight:700}
+.logo-google{display:inline-block;width:66px;height:24px;background-position:center;background-size:contain;background-repeat:no-repeat}
+.atribusi{display:flex;align-items:center;gap:8px;min-height:24px;margin-top:8px;font-size:.88rem;color:var(--tinta-2)}
+.fasil{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px;margin-bottom:16px}
+.fasil li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:16px;line-height:24px}
+.fasil svg{width:24px;height:24px}
+.fasil small{display:block;color:var(--tinta-2);font-size:.82rem;line-height:20px}
+.fasil .rujuk{margin-left:4px;vertical-align:middle}
+.poin{list-style:disc;padding-left:16px}
+.tombol-peta{display:inline-flex;align-items:center;min-height:40px;margin-top:16px;padding:0 16px;background:none;color:var(--laut);border:1.5px solid var(--laut);border-radius:8px;font-weight:700;text-decoration:none}
+.tombol-peta:hover{background:var(--mint)}
+
+#tentang{position:relative;padding-top:clamp(40px,6vw,80px)}
+.tentang-isi{display:grid;gap:16px;justify-items:start}
+.tentang-isi p{max-width:66ch}
+.pesisir{position:relative;height:clamp(296px,42vw,600px);margin-top:clamp(24px,4vw,56px);overflow:hidden}
+.pesisir svg{position:absolute;left:-2%;bottom:0;width:104%;height:100%;will-change:transform}
+
+#halaman-sumber{display:none;padding-block:104px 96px}
+.di-sumber #halaman-sumber{display:block}
+.di-sumber #beranda{display:none}
+.kepala [aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}
+#halaman-sumber h1{font-size:clamp(2.5rem,5vw,4rem);max-width:none;margin-top:24px}
+#halaman-sumber h1~p{max-width:66ch;margin-top:16px}
+#halaman-sumber h2{font-size:clamp(1.75rem,2.6vw,2.4rem);margin:56px 0 16px}
+.loncat{display:flex;flex-wrap:wrap;gap:0 16px}
+#tabel-sumber td:first-child{font-weight:700}
+#tabel-sumber .tag{margin:0}
+tr.sorot>*,details.sorot{background:var(--mint)!important}
+.catatan{display:grid;gap:8px}
+.catatan details{border:1px solid var(--garis);background:var(--kertas);border-radius:8px}
+.catatan summary{padding:8px 24px;font-weight:700;line-height:32px;cursor:pointer}
+.catatan dl{display:grid;gap:16px;padding:8px 24px 24px}
+.catatan dl div{display:grid;grid-template-columns:128px minmax(0,1fr);gap:16px}
+.catatan dt{font-weight:700;color:var(--tinta-2)}
+.catatan dd{max-width:70ch;overflow-wrap:anywhere}
+.lisensi{max-width:76ch;display:grid;gap:8px}
+
+.ke-atas{position:fixed;right:24px;bottom:24px;z-index:30;display:grid;place-items:center;width:48px;height:48px;padding:0;background:var(--kertas);color:var(--tinta);border:1.5px solid var(--tinta);border-radius:8px;box-shadow:0 8px 24px rgba(14,34,41,.28);opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .25s,visibility .25s,transform .5s var(--keluar)}
+.ke-atas.tampak{opacity:1;visibility:visible;transform:none}
+.ke-atas:hover{background:var(--mint)}
+.ke-atas svg{width:20px;height:20px}
+body:has(#filter.buka) .ke-atas{visibility:hidden}
+
+@media (prefers-reduced-motion:no-preference){
+  #detail[open]{animation:geser .5s var(--keluar)}
+  #detail[open]::backdrop{animation:pudar .3s}
+  @keyframes geser{from{transform:translateX(70px);clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+  @keyframes pudar{from{opacity:0}}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+@media (max-width:1240px) and (min-width:861px){
+  .dua{grid-template-columns:264px minmax(0,1fr);gap:24px}
+  .pil[data-grup=fas]{grid-template-columns:1fr}
+  .tiket{grid-template-columns:minmax(0,1fr) 352px}
+  .tiket .sobekan{padding-inline:16px}
+  .tiket .br{column-gap:8px}
+  .meta{gap:6px}
+  .terbit{font-size:.78rem}
+  .badan{grid-template-columns:1fr;align-content:start}
+  .gambar{margin-right:8px;min-height:120px}
+}
+@media (max-width:860px){
+  .dua{display:block}
+  .panel{top:0;margin-inline:calc(var(--tepi)*-1);padding:8px var(--tepi);background:var(--buih)}
+  #bukaFilter{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:48px;padding:0 16px;background:var(--kertas);border:1.5px solid var(--tinta);border-radius:8px;font-weight:700}
+  #bukaFilter svg{width:16px;height:16px;transition:transform .3s}
+  #bukaFilter[aria-expanded=true] svg{transform:rotate(180deg)}
+  #filter{display:none;position:absolute;left:var(--tepi);right:var(--tepi);top:64px;padding-inline:16px;max-height:calc(100vh - 80px);max-height:calc(100dvh - 80px);box-shadow:0 16px 40px rgba(14,34,41,.25)}
+  #filter.buka{display:block}
+  .pil label{grid-template-columns:20px minmax(0,1fr) auto;gap:16px;min-height:44px;font-size:1rem}
+  .pil input{width:20px;height:20px}
+  .bersih,.tampilkan{min-height:48px}
+  .tampilkan{display:block;width:100%;background:var(--karang);color:var(--tinta-tombol);border:0;border-radius:8px;font-weight:700}
+  #hasil{scroll-margin-top:72px;margin-top:8px}
+  .kepala-hasil{scroll-margin-top:80px}
+  #peta{height:288px}
+}
+@media (max-width:640px){
+  .kepala nav a:first-child,.di-sumber .kepala nav a:last-child{display:none}
+  .di-sumber .kepala nav a:first-child{display:inline}
+  .babak1{justify-content:flex-start;padding-top:96px;gap:16px}
+  h1{font-size:clamp(2.6rem,12.4vw,3.6rem)}
+  .gerak .babak2 .wadah{justify-content:flex-start;padding-top:104px}
+  .tiket{grid-template-columns:1fr}
+  .badan{grid-template-columns:1fr;border-radius:8px 8px 0 0;-webkit-mask:radial-gradient(circle var(--n) at 0 100%,#0000 97%,#000) left/51% 100% no-repeat,radial-gradient(circle var(--n) at 100% 100%,#0000 97%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle var(--n) at 0 100%,#0000 97%,#000) left/51% 100% no-repeat,radial-gradient(circle var(--n) at 100% 100%,#0000 97%,#000) right/51% 100% no-repeat}
+  .badan .gambar{margin:8px 8px 0;min-height:136px}
+  .cerita{display:none}
+  .isi{padding:16px 16px 24px}
+  .lihat{min-height:48px;width:100%}
+  .tiket .sobekan{padding:16px 16px 24px;--m2:radial-gradient(circle var(--n) at 100% 0,#0000 97%,#000);--m3:radial-gradient(circle 4px at 50% 100%,#0000 92%,#000) 0 0/13px 100% round}
+  .tiket .sobekan::before{left:16px;right:16px;top:-1px;bottom:auto;border-left:0;border-top:2px dashed var(--perforasi)}
+  .kepala-hasil{display:grid;justify-content:stretch}
+  .atas,.dalam{padding-inline:16px}
+  .lembar .sobekan{padding-inline:12px}
+  .br{grid-template-columns:120px minmax(0,1fr);column-gap:8px}
+  .lembar .br{grid-template-columns:108px minmax(0,1fr);column-gap:26px}
+  .lembar .br dt{grid-template-columns:18px minmax(0,1fr);gap:4px;font-size:.75rem}
+  .lembar .br dt .ikon{width:18px;height:18px}
+  .meta{gap:6px}
+  .terbit{font-size:.78rem}
+  .lembar .sobekan::before{left:132px}
+  .dalam .fakta :is(th,td){padding-inline:16px}
+  .dalam .fakta th{width:112px}
+  .cuaca table{min-width:0;font-size:.82rem;line-height:20px}
+  .cuaca thead th{font-size:.75rem;line-height:16px}
+  .cuaca td small{font-size:.75rem}
+  .cuaca :is(th,td){padding-inline:6px}
+  .cuaca :is(th,td):first-child{padding-left:12px}
+  .cuaca :is(th,td):last-child{padding-right:12px}
+  .langit{grid-template-columns:20px minmax(0,1fr);gap:4px}
+  .langit .ikon{width:20px;height:20px}
+  #lokasi table{min-width:0}
+  #lokasi thead{display:none}
+  #lokasi tbody tr{display:block;padding:16px;border-bottom:1px solid var(--garis)}
+  #lokasi tbody tr[hidden]{display:none}
+  #lokasi tbody :is(th,td){display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 16px;padding:0;border:0;text-align:left;white-space:normal}
+  #lokasi tbody th{display:block;margin-bottom:8px;font-size:1.15rem}
+  #lokasi td::before{content:attr(data-label);color:var(--tinta-2);font-family:var(--judul);font-weight:700}
+  #lokasi td>*{grid-column:2;justify-self:start}
+  #halaman-sumber{padding-block:88px 96px}
+  #tabel-sumber thead{display:none}
+  #tabel-sumber tr{display:grid;grid-template-columns:40px minmax(0,1fr);padding:16px;border-bottom:1px solid var(--garis)}
+  #tabel-sumber td{padding:0;border:0;grid-column:2}
+  #tabel-sumber td:first-child{grid-column:1;grid-row:1}
+  #tabel-sumber .tag{margin:4px 0}
+  .catatan summary,.catatan dl{padding-inline:16px}
+  .catatan dl div{grid-template-columns:1fr;gap:4px}
+  .ke-atas{right:16px;bottom:16px}
+}
+@media (max-width:420px){.merek{font-size:1rem}}
+@media (max-width:380px){
+  .br,.lembar .br{grid-template-columns:1fr}
+  .lembar .sobekan::before{display:none}
+}
+</style>
+</head>
+<body>
+<a class="lompat" href="#cari" data-gulir>Langsung ke pencarian pantai</a>
+<header class="kepala">
+  <div class="wadah">
+    <a class="merek" href="#hero" data-gulir>
+      <svg viewBox="0 0 32 18" aria-hidden="true"><path fill="#0c5366" d="M1 0h30v6a3 3 0 0 0 0 6v6H1v-6a3 3 0 0 0 0-6z"/><path stroke="#fff" stroke-width="2" stroke-dasharray="2 2" d="M21 2v14"/></svg>
+      Tiket Pantai Malang Selatan
+    </a>
+    <nav aria-label="Navigasi utama"><a href="#cari" data-gulir>Cari pantai</a><a href="#sumber">Sumber</a></nav>
+  </div>
+</header>
+
+<main>
+<div id="beranda">
+<section id="hero">
+  <div class="panggung">
+    <canvas id="laut" aria-hidden="true"></canvas>
+    <div class="cadangan" aria-hidden="true"></div>
+    <div class="wadah babak1">
+      <h1>Pilih pantai seperti memilih tiket</h1>
+      <p class="sub">Harga masuk, parkir, camp, dan fasilitas <span data-angka="total"></span> pantai di Malang selatan.</p>
+      <a class="cta" href="#cari" data-gulir>Cari pantai
+        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 2v13M3.5 9.5L9 15l5.5-5.5"/></svg></a>
+    </div>
+  </div>
+  <div class="babak2">
+    <div class="wadah">
+      <h2>Satu pantai, tiga tiket</h2>
+      <p>Tiket masuk, parkir, dan camp ditulis terpisah. Semua harga adalah perkiraan dari artikel, lengkap dengan sumber dan tanggalnya.</p>
+      <p class="sr" id="harga-contoh"></p>
+      <ul class="contoh"></ul>
+    </div>
+  </div>
+</section>
+
+<section id="cari">
+  <div class="wadah">
+    <div class="judul-cari">
+      <h2 tabindex="-1">Cari pantai</h2>
+      <p>Pilih kecamatan, fasilitas, atau kisaran harga. Peta dan daftar tiket langsung menyesuaikan.</p>
+    </div>
+    <div class="dua">
+      <div class="panel">
+        <button type="button" id="bukaFilter" aria-expanded="false" aria-controls="filter"><span>Filter pantai<span id="aktif"></span></span>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M2.5 5.5L8 11l5.5-5.5"/></svg></button>
+        <form id="filter" data-lenis-prevent aria-label="Filter pantai">
+          <fieldset><legend>Kecamatan</legend><div class="pil" data-grup="kec"></div></fieldset>
+          <fieldset><legend>Tipe pantai</legend><div class="pil" data-grup="tipe"></div></fieldset>
+          <fieldset><legend>Fasilitas yang tercatat ada</legend><div class="pil" data-grup="fas"></div></fieldset>
+          <fieldset><legend>Harga tiket masuk</legend><div class="pil" data-grup="harga"></div></fieldset>
+          <p class="rating"><strong>Rating:</strong> belum tersedia</p>
+          <div class="kaki"><button type="reset" class="bersih" disabled>Hapus semua filter</button><button type="button" class="tampilkan"></button></div>
+        </form>
+      </div>
+      <div id="hasil">
+        <a class="sr" href="#daftar">Lewati peta, langsung ke daftar tiket</a>
+        <div id="peta" role="region" aria-label="Peta sebaran pantai"></div>
+        <div class="ket-peta">
+          <span><b></b>Kecamatan dari sumber web</span><span class="cincin"><b></b>Menurut sumber, belum dicek</span><span class="abu"><b></b>Belum terverifikasi</span>
+          <span>Untuk rute, buka detail pantai lalu pilih “Google Maps”.</span>
+        </div>
+        <div class="kepala-hasil">
+          <div class="jumlah" role="status"><strong id="n"></strong><span id="n-ket"></span></div>
+          <div class="tampilan" role="group" aria-label="Tampilan hasil"><button type="button" data-tampil="daftar" aria-pressed="true">Tiket</button><button type="button" data-tampil="lokasi" aria-pressed="false">Tabel lokasi</button></div>
+        </div>
+        <ul id="daftar"></ul>
+        <div class="gulung" id="lokasi" role="region" aria-label="Tabel lokasi pantai" tabindex="0" hidden></div>
+        <div class="kosong" hidden><h3>Tidak ada pantai yang cocok</h3><p id="saran"></p><button type="button" class="bersih">Hapus semua filter</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tentang">
+  <div class="wadah tentang-isi">
+    <h2>Dari mana datanya</h2>
+    <p>Harga dan fasilitas diambil dari artikel, yang isinya bisa berbeda satu sama lain. Anggap sebagai perkiraan, lalu tanyakan lagi ke pengelola pantai sebelum berangkat.</p>
+    <p>Angka kecil di setiap tiket adalah nomor sumbernya. Media, tanggal terbit, tautan, dan catatan lengkapnya ada di halaman Sumber.</p>
+    <a class="tombol-peta" href="#sumber">Buka halaman Sumber</a>
+  </div>
+  <div class="pesisir" aria-hidden="true">
+    <svg data-laju="26" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice"><circle cx="1050" cy="190" r="66" fill="#fff6dc"/><path fill="#fff" d="M190 150a34 34 0 0 1 62-16 26 26 0 0 1 44 14 18 18 0 0 1 4 36H184a18 18 0 0 1 6-34zM690 96a24 24 0 0 1 45-12 19 19 0 0 1 32 10 13 13 0 0 1 3 26h-84a13 13 0 0 1 4-24z"/></svg>
+    <svg data-laju="18" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice"><path fill="#b4d9df" d="M0 560V262q50-44 104-18 40-50 100-20 56-34 96 22 50-14 80 34 40 0 60 30h1000v250zM1440 560V250q-60-52-120-10-50-44-104 6-46-8-70 34-40-4-66 30h-90v250z"/></svg>
+    <svg data-laju="11" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice"><path fill="#7cc4d6" d="M0 560V318q60-12 120 0t120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0v242z"/><path fill="#5f9f92" d="M850 330c8-46 40-62 66-60 14-26 54-26 66 2 30-2 48 24 54 58z"/><path fill="#4aa8c1" d="M0 560V372q80-16 160 0t160 0 160 0 160 0 160 0 160 0 160 0 160 0 160 0v188z"/></svg>
+    <svg data-laju="5" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice"><path fill="#fff" d="M0 560V432q90-18 180 0t180 0 180 0 180 0 180 0 180 0 180 0 180 0v128z"/><path fill="#1c8bae" d="M0 560V441q90-18 180 0t180 0 180 0 180 0 180 0 180 0 180 0 180 0v119z"/></svg>
+    <svg data-laju="0" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice"><path fill="#fff" d="M0 474c240-34 420 34 700 22s460-60 740-34v98H0z"/><path fill="#f3e2bd" d="M0 488c240-34 420 34 700 22s460-60 740-34v84H0z"/><g id="palem-akhir"></g></svg>
+  </div>
+</section>
+</div>
+
+<section id="halaman-sumber" aria-labelledby="judul-sumber">
+  <div class="wadah">
+    <button type="button" class="kembali"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M8.5 1.5L3 7l5.5 5.5"/></svg>Kembali ke daftar pantai</button>
+    <h1 id="judul-sumber" tabindex="-1">Sumber</h1>
+    <p>Nomor di tabel ini sama dengan angka kecil di kartu dan detail pantai. Semua harga adalah perkiraan dari artikel, bukan harga resmi.</p>
+    <p>Kecamatan <span data-angka="kec"></span> pantai berasal dari sumber web, <span data-angka="kecSumber"></span> pantai menurut sumber tetapi belum dicek, dan <span data-angka="kecTak"></span> pantai belum terverifikasi. Jarak dihitung garis lurus dari pusat Kota Malang, jadi jarak tempuh di jalan lebih jauh.</p>
+    <div class="loncat"><button type="button" class="tombol-peta" data-ke="#daftar-sumber">Daftar sumber</button><button type="button" class="tombol-peta" data-ke="#catatan-pantai">Catatan per pantai</button><button type="button" class="tombol-peta" data-ke="#lisensi">Lisensi dan merek</button></div>
+    <h2 id="daftar-sumber">Daftar sumber</h2>
+    <div class="gulung" id="tabel-sumber"></div>
+    <h2 id="catatan-pantai">Catatan per pantai</h2>
+    <div class="catatan"></div>
+    <h2 id="lisensi">Lisensi dan merek</h2>
+    <ul class="poin lisensi">
+      <li>Data peta: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap, ODbL</a>.</li>
+      <li>Prakiraan cuaca: <a href="https://data.bmkg.go.id/prakiraan-cuaca/" target="_blank" rel="noopener">BMKG</a>, data terbuka per desa. Halaman ini mengambilnya langsung dari bmkg.go.id saat dibuka, paling sering sekali per desa tiap 30 menit, dan memakai data cadangan bila gagal. Nama BMKG ditulis tanpa logo.</li>
+      <li>Logo Google adalah merek dagang Google LLC, dipakai hanya sebagai penanda asal rating. Berkas: <a href="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" target="_blank" rel="noopener">googlelogo_color_272x92dp.png</a>. Halaman ini tidak berafiliasi dengan Google atau BMKG.</li>
+      <li>Huruf judul: <a href="https://fonts.google.com/specimen/Familjen+Grotesk" target="_blank" rel="noopener">Familjen Grotesk</a>, hak cipta 2021 The Familjen Grotesk Project Authors, <a href="https://openfontlicense.org" target="_blank" rel="noopener">SIL Open Font License 1.1</a>.</li>
+      <li>Pustaka: Leaflet (BSD-2-Clause), three.js (MIT), Lenis (MIT, hak cipta 2024 darkroom.engineering), dan GSAP (lisensi standar GSAP).</li>
+      <li>Ikon dan gambar pantai adalah ilustrasi buatan sendiri, bukan foto.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<button type="button" class="ke-atas" aria-label="Kembali ke atas" title="Kembali ke atas"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M8 14V2M2.5 7.5L8 2l5.5 5.5"/></svg></button>
+
+<dialog id="detail" data-lenis-prevent aria-labelledby="judul-detail"></dialog>
+
+<!--INLINE_LEAFLET_JS-->
+<!--INLINE_GSAP-->
+<!--INLINE_LENIS-->
+<!--INLINE_THREE-->
+<!--INLINE_DATA-->
+<!--INLINE_BMKG-->
+
+<script id="logika">
+const FAS={toilet:'Toilet',warung:'Warung',mushola:'Mushola',parkir:'Parkir',camp:'Camp',penginapan:'Penginapan'};
+const TIPE={beach:'Pantai',beach_resort:'Resor pantai','teluk (bay)':'Teluk','nama saja':'Tipe belum diketahui','tidak ada di OSM':'Tipe belum diketahui'};
+const namaTipe=p=>TIPE[p.tipe]||p.tipe;
+const HARGA={gratis:'Gratis',bawah:'Di bawah Rp\u00a010.000',tengah:'Rp\u00a010.000 sampai Rp\u00a020.000',atas:'Di atas Rp\u00a020.000',nihil:'Belum diketahui'};
+const TAK_TAHU='belum terverifikasi';
+
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const rupiah=n=>'Rp\u00a0'+Math.round(n).toLocaleString('id-ID');
+
+/* Harga bisa berupa angka atau teks seperti "Rp 10.000 - 15.000"; hasilnya [min, maks] atau null. */
+function rentang(h){
+  if(h==null||h==='') return null;
+  if(typeof h==='number') return [h,h];
+  const t=String(h).toLowerCase(), ribu=/\d\s*(rb|ribu|k)\b/.test(t);
+  const a=(t.match(/\d[\d.]*/g)||[]).map(x=>+x.replace(/\./g,'')).map(x=>ribu&&x<1000?x*1000:x);
+  if(!a.length) return /gratis/.test(t)?[0,0]:null;
+  return [Math.min(...a),Math.max(...a)];
+}
+function tulisHarga(h){
+  const r=rentang(h);
+  if(!r) return h?esc(h):null;
+  if(r[1]===0) return 'Gratis';
+  return r[0]===r[1]?rupiah(r[0]):rupiah(r[0])+'–'+r[1].toLocaleString('id-ID');
+}
+function kelasHarga(h){
+  const r=rentang(h);
+  if(!r) return ['nihil'];
+  const [a,b]=r, k=[];
+  if(a===0) k.push('gratis');
+  if(b>0&&a<10000) k.push('bawah');
+  if(b>=10000&&a<=20000) k.push('tengah');
+  if(b>20000) k.push('atas');
+  return k;
+}
+/* Dalam satu grup cukup salah satu cocok, kecuali fasilitas: semua yang dipilih harus ada. */
+function cocok(p,f){
+  return (!f.kec.length||f.kec.includes(p.kec))
+    &&(!f.tipe.length||f.tipe.includes(namaTipe(p)))
+    &&f.fas.every(k=>p.fasilitas?.[k]===true)
+    &&(!f.harga.length||kelasHarga(p.tiket_masuk?.harga).some(k=>f.harga.includes(k)));
+}
+function tanggal(t){
+  if(!t) return 'Tanggal tidak diketahui';
+  const m=/^(\d{4})-(\d\d)(?:-(\d\d))?/.exec(t);
+  if(!m) return esc(t);
+  return new Date(Date.UTC(+m[1],m[2]-1,+(m[3]||1))).toLocaleDateString('id-ID',{timeZone:'UTC',year:'numeric',month:'long',...(m[3]&&{day:'numeric'})});
+}
+const MEDIA={'kumparan.com':'Kumparan','hipwee.com':'Hipwee','rri.co.id':'RRI','jatimtimes.com':'JatimTIMES','orami.co.id':'Orami','goodnewsfromindonesia.id':'Good News From Indonesia','ceritakawan.goodnewsfromindonesia.id':'Good News From Indonesia','timesindonesia.co.id':'TIMES Indonesia','rumah123.com':'Rumah123','tugujatim.id':'Tugu Jatim','beritajatim.com':'Berita Jatim','popmama.com':'Popmama','mojok.co':'Mojok','news.detik.com':'detikcom','detik.com':'detikcom','travelspromo.com':'Travelspromo','blok-a.com':'Blok-A','lifestyle.haluan.co':'Haluan','radarkediri.jawapos.com':'Radar Kediri','radarmalang.jawapos.com':'Radar Malang','radarbatu.jawapos.com':'Radar Batu','jawapos.com':'Jawa Pos','malangraya.pikiran-rakyat.com':'Pikiran Rakyat','women.okezone.com':'Okezone','sidita.disbudpar.jatimprov.go.id':'SIDITA Disbudpar Jawa Timur','wearemania.net':'Wearemania','liputan6.com':'Liputan6','wikimapia.org':'Wikimapia','popbela.com':'Popbela','cnnindonesia.com':'CNN Indonesia','inews.id':'iNews','mamikos.com':'Mamikos','gramedia.com':'Gramedia','mongabay.co.id':'Mongabay'};
+const POLA_URL=/https?:\/\/[^\s<>()"]*[^\s<>().,;:"]/g;
+const inang=u=>u.replace(/^https?:\/\/(www\.)?/,'').split(/[/?#]/)[0];
+/* Memecah isi field sumber menjadi entri. Sumber tanpa alamat tetap dicatat namanya, alamatnya tidak ditebak. */
+function pecahSumber(s){
+  const t=String(s??'').trim(), url=t.match(POLA_URL);
+  if(!t) return [];
+  if(url) return [...new Set(url)].map(u=>({kunci:u,nama:MEDIA[inang(u)]||inang(u),url:u}));
+  return t.split(' + ').map(x=>x.replace(/^web:\s*/,'').replace(/\s*\(koordinat tunggal\)/,'')).map(x=>
+    x==='OSM'?{kunci:x,nama:'OpenStreetMap',url:'https://www.openstreetmap.org/copyright'}
+    :x==='BMKG'?{kunci:x,nama:'BMKG, prakiraan cuaca',url:'https://data.bmkg.go.id/prakiraan-cuaca/'}
+    :x==='web'?{kunci:x,nama:'Artikel web'}
+    :/^[a-z0-9.-]+\.(com|id|net|org)$/.test(x)?{kunci:x,nama:x,url:'https://'+x}
+    :{kunci:x,nama:x[0].toUpperCase()+x.slice(1)});
+}
+/* Semua sumber, urut nama media lalu tanggal; nomor urutnya dipakai di kartu dan detail. */
+function kumpulkanSumber(data,rinci,cuaca){
+  const m=new Map();
+  const catat=(p,s,t)=>pecahSumber(s).forEach(k=>{const e=m.get(k.kunci)||{...k,tanggal:null,pantai:new Set()};e.tanggal??=t||null;e.pantai.add(p.no);m.set(k.kunci,e)});
+  data.forEach(p=>{
+    [p.tiket_masuk,p.parkir,p.camp].forEach(o=>catat(p,o?.sumber,o?.tanggal));
+    const b=rinci[p.no]; catat(p,b?.sewa_sumber,b?.sewa_tanggal);
+    catat(p,p.fasilitas_sumber,p.fasilitas_tanggal); catat(p,p.deskripsi_sumber); catat(p,p.peringatan?.sumber); catat(p,p.sumber);
+    if(cuaca.pantai[p.nama]) catat(p,'BMKG',cuaca.diambil.slice(0,10));
+    [p.catatan_riset,p.tiket_masuk?.catatan,p.parkir?.catatan,p.camp?.catatan].forEach(t=>(t?.match(POLA_URL)||[]).forEach(u=>
+      catat(p,u,/\((\d{4}-\d\d-\d\d)\)[^()]*$/.exec(t.slice(0,t.indexOf(u)))?.[1])));
+  });
+  return [...m.values()].sort((a,b)=>a.nama.localeCompare(b.nama,'id')||(a.tanggal||'9').localeCompare(b.tanggal||'9')||a.kunci.localeCompare(b.kunci)).map((e,i)=>({...e,no:i+1}));
+}
+let NOMOR=new Map(), TERBIT=new Map();
+const nomori=l=>{NOMOR=new Map(l.map(e=>[e.kunci,e.no]));TERBIT=new Map(l.map(e=>[e.kunci,e.tanggal]));return l};
+/* Artikel yang sama bisa bertanggal di satu field dan kosong di field lain. */
+const tglAsal=o=>o.tanggal||pecahSumber(o.sumber).map(k=>TERBIT.get(k.kunci)).find(Boolean);
+const rujuk=s=>pecahSumber(s).filter(k=>NOMOR.has(k.kunci)).map(k=>`<a class="rujuk" href="#sumber-${NOMOR.get(k.kunci)}"><span class="sr">Sumber </span>${NOMOR.get(k.kunci)}</a>`).join('');
+const terbit=t=>t?'Diterbitkan '+tanggal(t):'Tanggal tidak diketahui';
+const bertaut=t=>esc(t).replace(/https?:\/\/[^\s<>()]*[^\s<>().,;:]|\b\d{4}-\d\d-\d\d\b/g,u=>u[0]!=='h'?tanggal(u):`<a href="${u}" target="_blank" rel="noopener noreferrer">${MEDIA[inang(u)]||inang(u)}</a>`);
+
+const AWAN='M7 17.5h10a3.5 3.5 0 0 0 .7-6.93A5.5 5.5 0 0 0 7.2 9.52 4 4 0 0 0 7 17.5z', AWAN_ATAS='M7 14h10a3.3 3.3 0 0 0 .6-6.55A5.3 5.3 0 0 0 7.4 6.6 3.7 3.7 0 0 0 7 14z';
+const JALUR={
+  tiket:'M3 6.5h18v3.7a1.8 1.8 0 0 0 0 3.6v3.7H3v-3.7a1.8 1.8 0 0 0 0-3.6zM14.5 9v1.4M14.5 13.6V15',
+  motor:'M5.5 19a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18.5 19a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM5.5 16h6.8l3.4-5.2H9.2L7 9H4.5M18.5 16l-3.6-9H12',
+  mobil:'M5 16.5H3v-4.3l2.2-1L7.4 7h7.8l3.2 4.2 2.6.9v4.4h-2M9.2 16.5h5.6M5.4 11.2h13M7.1 18.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM16.9 18.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4z',
+  tenda:'M2.5 19.5h19M12 5.5L4 19.5M12 5.5l8 14M12 5.5l-1.3-2M12 5.5l1.3-2M12 11.5l-3.6 8M12 11.5l3.6 8',
+  ombak:'M2 8.5q2.5-3 5 0t5 0 5 0 5 0M2 13.5q2.5-3 5 0t5 0 5 0 5 0M2 18.5q2.5-3 5 0t5 0 5 0 5 0',
+  toko:'M4 10v9.5h16V10M3 10l1.8-5.5h14.4L21 10a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM10 19.5v-5h4v5',
+  pin:'M12 21.5s7-6.4 7-11.7a7 7 0 0 0-14 0c0 5.300 7 11.700 7 11.700zM12 12.300a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z',
+  bintang:'M12 3.500l2.600 5.400 5.900.8-4.300 4.100 1 5.900L12 16.900l-5.200 2.800 1-5.900L3.500 9.700l5.900-.8z',
+  cerah:'M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400',
+  cerahBerawan:'M8 18.500h9.500a3 3 0 0 0 .5-5.960 4.700 4.700 0 0 0-9-.9A3.450 3.450 0 0 0 8 18.500zM5.600 12.300a4 4 0 1 1 6.900-4M8.700 2v1.300M2.700 8.700H4M4.400 4.400l.9.9M13 4.400l-.9.9',
+  berawan:AWAN, hujan:AWAN_ATAS+'M8.500 17l-1 3M12.500 17l-1 3M16.500 17l-1 3', petir:AWAN_ATAS+'M12.800 14l-2.300 3.600h3L11.200 21.500', kabut:AWAN_ATAS+'M4.500 17.500h15M7 21h10'};
+const ikon=n=>`<svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="${JALUR[n]}"/></svg>`;
+const ikonCuaca=c=>/petir/i.test(c)?'petir':/hujan/i.test(c)?'hujan':/kabut|kabur|asap/i.test(c)?'kabut':/cerah berawan/i.test(c)?'cerahBerawan':/cerah/i.test(c)?'cerah':'berawan';
+const IKON_BARIS={Masuk:'tiket','Parkir motor':'motor','Parkir mobil':'mobil',Parkir:'mobil',Berkemah:'tenda','Biaya camp':'tiket','Sewa tenda':'tenda'};
+const ARAH={N:'Utara',NE:'Timur Laut',E:'Timur',SE:'Tenggara',S:'Selatan',SW:'Barat Daya',W:'Barat',NW:'Barat Laut'};
+/* Waktu di data BMKG berbentuk "2026-12-30 12:00 WIB". */
+const waktuCuaca=w=>new Date(w.slice(0,10)+'T'+w.slice(11,16)+'+07:00');
+/* Mengubah jawaban BMKG ke bentuk data/bmkg.json. Data yang tidak lengkap ditolak supaya halaman memakai cadangan. */
+function ubahBmkg(j,adm4){
+  const d=j?.data?.[0];
+  if(d?.lokasi?.adm4!==adm4) throw new Error('wilayah tidak cocok');
+  const ramalan=d.cuaca.flat().map(x=>({waktu:String(x.local_datetime).slice(0,16)+' WIB',suhu:Number(x.t),cuaca:String(x.weather_desc),anginKmJam:Number(x.ws),arahAngin:String(x.wd),kelembapan:Number(x.hu)}))
+    .filter(x=>!isNaN(waktuCuaca(x.waktu))&&[x.suhu,x.anginKmJam,x.kelembapan].every(Number.isFinite)).sort((a,b)=>a.waktu<b.waktu?-1:1);
+  if(!ramalan.length) throw new Error('prakiraan kosong');
+  return ramalan;
+}
+/* c: wilayah dan prakiraan cadangan. langsung: {ambil, ramalan} dari BMKG, bila ada. */
+function tabelCuaca(c,diambil,kini,langsung){
+  if(!c) return '<p>Prakiraan belum tersedia, desanya belum dipastikan.</p>';
+  const fmt=(d,o)=>d.toLocaleString('id-ID',{timeZone:'Asia/Jakarta',...o}), hari=d=>fmt(d,{weekday:'short',day:'numeric',month:'short'});
+  const ambil=new Date(langsung?.ambil??diambil), tgl=fmt(ambil,{day:'numeric',month:'long',year:'numeric'}), jam=fmt(ambil,{hour:'2-digit',minute:'2-digit'}).replace(':','.');
+  const hariIni=tgl===fmt(kini,{day:'numeric',month:'long',year:'numeric'});
+  const sisa=(langsung?.ramalan??c.ramalan).filter(x=>waktuCuaca(x.waktu)>=kini).slice(0,8);
+  return `<p>Prakiraan untuk desa ${esc(c.desa)}, Kecamatan ${esc(c.kecamatan)}. Bukan titik pantai.</p>
+  <p class="meta">${rujuk('BMKG')}<span class="terbit">${langsung?`Diambil langsung dari BMKG, ${hariIni?'':tgl+' '}pukul ${jam} WIB`:`Data cadangan, diambil ${tgl}`}</span></p>
+  ${sisa.length?`<div class="gulung cuaca" role="region" aria-label="Tabel prakiraan cuaca" tabindex="0"><table class="tabel"><thead><tr><th scope="col">Waktu</th><th scope="col">Cuaca</th><th scope="col" class="kanan">Suhu<br>(°C)</th><th scope="col">Angin<br>(km/jam)</th><th scope="col" class="kanan">Kelembapan<br>(%)</th></tr></thead><tbody>${sisa.map(x=>`<tr>
+    <td class="rapat">${x.waktu.slice(11,16).replace(':','.')} WIB<small>${hari(waktuCuaca(x.waktu))}</small></td><td><span class="langit">${ikon(ikonCuaca(x.cuaca))}<span>${esc(x.cuaca).replace('/','/<wbr>')}</span></span></td>
+    <td class="kanan">${+x.suhu}</td><td class="rapat">${(+x.anginKmJam).toLocaleString('id-ID')}<small>${ARAH[x.arahAngin]||esc(x.arahAngin)}</small></td><td class="kanan">${+x.kelembapan}</td></tr>`).join('')}</tbody></table></div>`
+  :'<p class="basi">Prakiraan ini sudah lewat. Buka lagi halaman ini saat tersambung ke internet, atau cek situs BMKG.</p>'}
+  <p class="atribusi">Cuaca: <strong>BMKG</strong></p>`;
+}
+
+const nihil='<span class="nihil">Belum diketahui</span>';
+const nilai=(h,s)=>`<span class="harga">${h}${s&&h!=='Gratis'?` <em>/ ${esc(s.replace(/^per\s+/,''))}</em>`:''}</span>`;
+/* "Ada, harga nego" menjadi "Ada" dengan keterangan kecil di bawahnya. */
+const nilaiTeks=t=>{const [a,b]=t.split(', ');return nilai(esc(a).replace(/Rp /g,'Rp\u00a0').replace(/ (\/ .+)$/,' <em>$1</em>'))+(b?`<small class="ket-nilai">${esc(b[0].toUpperCase()+b.slice(1))}</small>`:'')};
+/* Nomor sumber selalu di awal baris tanggal, supaya posisinya sama di semua baris. */
+const meta=(o,harga)=>`${harga?'<span class="lencana">Perkiraan</span>':''}<span class="meta">${rujuk(o.sumber)}<span class="terbit">${terbit(tglAsal(o))}</span></span>`;
+/* Baris: [label, isi, asal data, ada angka harga]. Keterangan asal cukup sekali, di baris terakhir dari sumber yang sama. */
+const susun=b=>`<dl class="grup">${b.map(([l,h,o,angka],i)=>`<div class="br"><dt>${ikon(IKON_BARIS[l])}${l}</dt><dd>${h}${o&&(o.sumber||angka)&&!b.slice(i+1).some(x=>x[2]===o)?meta(o,b.some(x=>x[2]===o&&x[3])):''}</dd></div>`).join('')}</dl>`;
+function isiMasuk(o,lengkap){
+  const h=tulisHarga(o?.harga);
+  return susun([['Masuk',h?nilai(h,o.satuan):nihil,(h||lengkap)&&o,!!h]]);
+}
+function isiParkir(o,lengkap){
+  const m=tulisHarga(o?.motor), b=tulisHarga(o?.mobil);
+  if(!m&&!b) return susun([['Parkir',nihil,lengkap&&o]]);
+  return susun([['Parkir motor',m],['Parkir mobil',b]].filter(x=>x[1]||lengkap).map(([l,h])=>[l,h?nilai(h):nihil,h&&o,!!h]));
+}
+/* camp.harga bisa berarti biaya berkemah atau sewa tenda; bedanya dicatat di data/berkemah.json. */
+function isiCamp(o,r={},lengkap){
+  const h=tulisHarga(r.harga??o?.harga), s=r.satuan??o?.satuan, tenda=r.jenis==='tenda';
+  const status=r.status||(o?.tersedia===true?'Boleh':o?.tersedia===false?'Tidak boleh':'');
+  const b=[['Berkemah',status?nilai(status):nihil,(status||lengkap)&&o]];
+  if(h&&!tenda||lengkap) b.push(['Biaya camp',h&&!tenda?nilai(h,s):nihil,h&&!tenda&&o,!!h&&!tenda]);
+  const sewa=tenda&&h?nilai(h,s):r.sewa?nilaiTeks(r.sewa):'';
+  if(sewa||lengkap) b.push(['Sewa tenda',sewa||nihil,sewa&&(r.sewa_sumber?{sumber:r.sewa_sumber,tanggal:r.sewa_tanggal}:o),/\d/.test(sewa)]);
+  return susun(b);
+}
+
+function acak(teks){
+  let h=2166136261; for(const c of teks) h=Math.imul(h^c.codePointAt(0),16777619);
+  return ()=>{h=h+0x6D2B79F5|0;let t=Math.imul(h^h>>>15,1|h);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+}
+const palem=(x,y,s,arah)=>{
+  const daun=[-38,-8,24,62].flatMap(r=>[`rotate(${r})`,`scale(-1 1) rotate(${r})`]).map(t=>`<path transform="${t}" d="M0 0Q20-17 46 3Q22-5 0 0z"/>`).join('');
+  return `<g transform="translate(${x} ${y}) scale(${s*arah} ${s})"><path d="M0 0C3-34 8-58 25-84" fill="none" stroke="#7a5a3c" stroke-width="5" stroke-linecap="round"/><g transform="translate(25 -84)" fill="#1f6a5c">${daun}</g></g>`;
+};
+const WARNA=[
+    ['#cfeaf2','#fff6dc','#8fcfdd','#55afc6','#1f8dae','#f6e6c4','#9cc9c4'],
+    ['#fdeedb','#ffd48f','#a7d5d8','#6db8c4','#3597ae','#f3dcb2','#c9c7ad'],
+    ['#bfe4f0','#ffffff','#7cc8dc','#3fa3c0','#0f7fa3','#fbf0d8','#7fb7a8'],
+    ['#fbe0d2','#ffc4a0','#a9cbd8','#74afc4','#3e8eab','#efd8b4','#bcb2b4'],
+    ['#dff3ec','#fff1c2','#98d8cb','#59b9b0','#2a9396','#f5e8cc','#86bda0']];
+const gbAwan=(x,y,k)=>`<path fill="#fff" opacity=".85" transform="translate(${x} ${y}) scale(${k})" d="M0 0a13 13 0 0 1 24-7 11 11 0 0 1 19 7 7 7 0 0 1 1 14H-2a7 7 0 0 1 2-14z"/>`;
+const gbPerahu=(x,y)=>`<g transform="translate(${x} ${y})"><path fill="#fff" d="M2-4V-34L24-4zM-2-4V-26L-14-4z"/><path fill="#0b2a36" d="M-18-2h46l-8 9h-30z"/></g>`;
+const adaBatu=nm=>/batu|watu|karang|parang|goa|bolong|kereng/.test(nm);
+const gbBatu=(nm,x,y)=>/bolong|goa|karang/.test(nm)
+  ?`<path fill="#4d6b6a" fill-rule="evenodd" d="M${x-46} ${y}c4-50 22-64 46-62 26-6 44 18 50 62zM${x-14} ${y}c0-22 8-32 17-32s17 12 17 32z"/>`
+  :`<path fill="#4d6b6a" d="M${x-36} ${y}l8-26 16-12 14 10 8-6 16 34z"/><path fill="#6d8a86" d="M${x-28} ${y-26}l16-12 14 10-6 28-14-14z"/>`;
+const gbPohon=(x,y,i)=>`<path fill="#7a5a3c" d="M${x-3} ${y}h6v-34h-6z"/><path fill="${i%2?'#2f7d68':'#1f6a5c'}" d="M${x-28} ${y-28}c-6-18 8-28 18-26 4-18 30-16 30 0 14 0 18 18 8 26z"/>`;
+function ilustrasi(p,ukuran=''){
+  const r=acak(p.nama+p.no), n=(a,b)=>+(a+r()*(b-a)).toFixed(1), pilih=a=>a[Math.floor(r()*a.length)], nm=p.nama.toLowerCase();
+  const [langit,surya,l1,l2,l3,pasir,bukit]=pilih(WARNA);
+  const hz=n(88,116), kiri=r()<.5, y1=n(178,206), y2=n(178,206);
+  const ombak=(y,a,w,c)=>`<path fill="${c}" d="M${-n(0,w*2)} ${y}q${w/2} ${-a} ${w} 0${`t${w} 0`.repeat(Math.ceil(400/w)+2)}V240H-200z"/>`;
+  const cermin=b=>b?' transform="matrix(-1 0 0 1 400 0)"':'';
+  let s=`<path fill="${langit}" d="M0 0h400v240H0z"/><circle cx="${kiri?n(230,350):n(50,170)}" cy="${n(36,66)}" r="${n(15,27)}" fill="${surya}"/>`;
+  for(let i=0,k=1+Math.floor(r()*2);i<k;i++) s+=gbAwan(n(20,320),n(24,58),n(.5,.95));
+  s+=`<path fill="${bukit}"${cermin(!kiri)} d="M-2 ${hz+4}V${hz-n(26,50)}q${n(24,40)}-26 ${n(56,72)} 4q26-14 46 ${n(12,20)}q22 0 34 ${n(14,20)}L${n(170,240)} ${hz+4}z"/>`;
+  if(/teluk|telok|pulo|anakan|asmara|bidadari/.test(nm)||r()<.35){
+    for(let i=0,k=1+Math.floor(r()*3),x=n(150,190);i<k;i++,x+=n(50,74)) s+=`<path fill="#4f9484" d="M${x} ${hz+6}c3-${n(20,32)} 16-${n(24,34)} 24-22 12-6 20 6 22 22z"/>`;
+  }
+  s+=`<path fill="${l1}" d="M0 ${hz}h400v140H0z"/>`+ombak(hz+22,5,44,l2);
+  if(r()<.4){const x=kiri?n(130,195):n(205,270); s+=gbPerahu(x,hz+24);}
+  s+=ombak(hz+n(46,56),6,58,l3);
+  if(adaBatu(nm)||r()<.25){
+    const x=kiri?n(230,290):n(60,110), y=hz+66;
+    s+=gbBatu(nm,x,y);
+  }
+  const tepi=d=>`M-2 ${y1+d}C${n(110,140)} ${y1+d-n(14,30)} ${n(250,280)} ${y2+d+n(8,24)} 402 ${y2+d}V242H-2z`;
+  s+=`<path fill="#fff" opacity=".9" d="${tepi(-7)}"/><path fill="${pasir}" d="${tepi(2)}"/>`;
+  const jum=1+Math.floor(r()*3), sisi=kiri?1:-1;
+  if(r()<.74) for(let i=0;i<jum;i++) s+=palem(kiri?n(16,40)+i*30:384-i*30-n(0,24),n(214,234),n(.85,1.35),sisi);
+  else for(let i=0;i<jum+1;i++){const x=kiri?20+i*38:380-i*38,y=n(208,224); s+=gbPohon(x,y,i);}
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" ${ukuran} aria-hidden="true">${s}</svg>`;
+}
+/* Komposisi tegak untuk kolom sempit di kartu desktop. Isi pentingnya berada di tengah (y 70 sampai 250), jadi tetap utuh saat kartu pendek. */
+function ilustrasiTegak(p){
+  const r=acak(p.nama+p.no), n=(a,b)=>+(a+r()*(b-a)).toFixed(1), nm=p.nama.toLowerCase();
+  const [langit,surya,l1,l2,l3,pasir,bukit]=WARNA[Math.floor(r()*WARNA.length)], hz=n(150,170), kiri=r()<.5, sisi=kiri?1:-1, x=v=>kiri?v:200-v;
+  const ombak=(y,a,w,c)=>`<path fill="${c}" d="M${-n(0,w*2)} ${y}q${w/2} ${-a} ${w} 0${`t${w} 0`.repeat(9)}V320H-200z"/>`;
+  const batu=adaBatu(nm)||r()<.2, y=n(228,240);
+  let s=`<path fill="${langit}" d="M0 0h200v320H0z"/><circle cx="${x(n(126,146))}" cy="${n(92,106)}" r="${n(17,22)}" fill="${surya}"/>`
+    +gbAwan(kiri?n(24,50):n(110,130),n(74,86),n(.55,.75))+gbAwan(n(40,110),n(24,44),n(.6,.8))
+    +`<path fill="${bukit}" transform="matrix(${.62*sisi} 0 0 .62 ${kiri?0:200} ${hz})" d="M-2 4V-${n(34,54)}q30-26 62 4q26-14 46 16q22 0 34 17L${n(170,240)} 6z"/>`
+    +`<path fill="${l1}" d="M0 ${hz}h200v170H0z"/>`+ombak(hz+20,4,34,l2);
+  if(!batu) s+=gbPerahu(kiri?n(122,142):n(48,68),hz+28);
+  s+=ombak(hz+n(44,52),5,46,l3);
+  if(batu) s+=gbBatu(nm,x(142),hz+70);
+  const tepi=d=>`M-2 ${y+d}C60 ${y+d-14} 130 ${y+d+16} 202 ${y+d-2}V322H-2z`;
+  s+=`<path fill="#fff" opacity=".9" d="${tepi(-6)}"/><path fill="${pasir}" d="${tepi(2)}"/>`;
+  if(r()<.74){s+=palem(x(26),n(262,272),n(1.1,1.3),sisi);if(r()<.6) s+=palem(x(56),n(276,284),n(.8,.95),sisi)}
+  else for(let i=0;i<2;i++) s+=gbPohon(x(38+i*40),n(252,262),i);
+  return `<svg class="tegak" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${s}</svg>`;
+}
+</script>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const mqTenang=matchMedia('(prefers-reduced-motion: reduce)'), tenang=mqTenang.matches;
+mqTenang.onchange=()=>location.reload();
+const adaWebGL=(()=>{try{const g=document.createElement('canvas').getContext('webgl2');g?.getExtension('WEBGL_lose_context')?.loseContext();return !!g}catch{return false}})();
+const akar=document.documentElement;
+akar.classList.toggle('gerak',adaWebGL&&!tenang);
+gsap.registerPlugin(ScrollTrigger); gsap.config({nullTargetWarn:false});
+ScrollTrigger.config({ignoreMobileResize:true});
+/* Gulir halus. Lenis digerakkan ticker GSAP supaya ScrollTrigger dan halaman memakai waktu yang sama. */
+const lenis=tenang?null:new Lenis({autoRaf:false});
+if(lenis){lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
+function gulirKe(t,halus){
+  const y=typeof t==='number'?t:t.getBoundingClientRect().top+scrollY-parseFloat(getComputedStyle(t).scrollMarginTop);
+  if(!lenis) return scrollTo(0,y);
+  lenis.resize(); lenis.scrollTo(y,{immediate:!halus,force:true,duration:1.2});
+}
+
+/* Pantai yang harganya sudah diketahui tampil lebih dulu. */
+const tahu=p=>(rentang(p.tiket_masuk?.harga)?4:0)+(p.parkir?.motor!=null||p.parkir?.mobil!=null?2:0)+(p.camp?.harga!=null||p.camp?.tersedia!=null?1:0);
+const semua=PANTAI.map(p=>({...p,judul:/tanpa nama/i.test(p.nama)?`${p.nama}, no. ${p.no}`:p.nama})).sort((a,b)=>tahu(b)-tahu(a)||a.no-b.no);
+const perNo=new Map(semua.map(p=>[p.no,p]));
+const punyaTitik=semua.filter(p=>p.lat!=null&&p.lon!=null);
+const angka={total:semua.length,kec:semua.filter(p=>p.kec!==TAK_TAHU&&!p.kec_status).length,kecSumber:semua.filter(p=>p.kec_status).length,kecTak:semua.filter(p=>p.kec===TAK_TAHU).length};
+$$('[data-angka]').forEach(e=>e.textContent=angka[e.dataset.angka]);
+
+const daftarSumber=nomori(kumpulkanSumber(PANTAI,BERKEMAH,BMKG));
+const ketKec=p=>p.kec_status?` (${esc(p.kec_status)})`:'';
+const namaKec=p=>p.kec===TAK_TAHU?'Kecamatan belum terverifikasi':'Kecamatan '+esc(p.kec)+ketKec(p);
+const km=p=>p.km==null?null:p.km.toLocaleString('id-ID')+' km';
+const AWAS='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5L23 21.5H1z" fill="#17303a" stroke="#17303a" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 9.5v5.5M12 17v2" stroke="#fff" stroke-width="2.2"/></svg>';
+const gambar=(p,tegak='')=>`<div class="gambar">${ilustrasi(p)}${tegak}<span class="ket">Ilustrasi, bukan foto</span></div>`;
+const petaLink=p=>p.gmaps?`<a href="${esc(p.gmaps)}" target="_blank" rel="noopener noreferrer">Google Maps<span class="sr"> untuk ${esc(p.judul)}</span></a>`:'Belum ada';
+/* Isi data/rating.json: {"Pantai X": {"rating": 4.5, "jumlah": 1234}}. Tanpa file itu RATING kosong. */
+const isiRating=p=>{const x=RATING[p.nama];return x?.rating!=null?`<p><span class="harga">${x.rating.toLocaleString('id-ID')}</span> dari ${(x.jumlah??0).toLocaleString('id-ID')} ulasan</p>`:'<p class="nihil">Rating belum tersedia</p>'};
+
+$('#daftar').innerHTML=semua.map(p=>{
+  const ada=Object.keys(FAS).filter(k=>p.fasilitas?.[k]===true).map(k=>`<li>${FAS[k]}</li>`);
+  return `<li class="tiket" data-no="${p.no}">
+  <div class="badan">${gambar(p,ilustrasiTegak(p))}<div class="isi"><h3>${esc(p.judul)}</h3>
+    <p>${p.kec===TAK_TAHU?'Kecamatan belum terverifikasi':'Kecamatan '+esc(p.kec)}</p>
+    ${p.kec_status?`<p class="belum">Kecamatan ${esc(p.kec_status)}</p>`:''}<p>${p.desa?'Desa '+esc(p.desa):'Desa belum diketahui'}</p>
+    <p>${km(p)?km(p)+' dari pusat Kota Malang':'Koordinat belum ditemukan'}</p>
+    ${p.peringatan?`<p class="tanda">${AWAS}${esc(p.peringatan.kartu)}</p>`:''}${ada.length?`<ul class="tag" aria-label="Fasilitas">${ada.join('')}</ul>`:''}
+    ${p.deskripsi?`<div class="cerita"><p>${bertaut(p.deskripsi)}</p>${rujuk(p.deskripsi_sumber)}</div>`:''}<span class="dorong"></span>
+    <button type="button" class="lihat">Lihat<span class="sr"> tiket ${esc(p.judul)}</span></button></div></div>
+  <div class="sobekan">${isiMasuk(p.tiket_masuk)}${isiParkir(p.parkir)}${isiCamp(p.camp,BERKEMAH[p.no])}</div></li>`;
+}).join('');
+$('#lokasi').innerHTML=`<table class="tabel"><thead><tr><th scope="col">Pantai</th><th scope="col">Kecamatan</th><th scope="col">Desa</th><th scope="col">Koordinat</th><th scope="col" class="kanan">Jarak dari pusat<br>Kota Malang</th><th scope="col">Peta</th></tr></thead><tbody>${semua.map(p=>`<tr data-no="${p.no}">
+  <th scope="row"><button type="button">${esc(p.judul)}</button></th><td data-label="Kecamatan"><span>${p.kec===TAK_TAHU?'Belum terverifikasi':esc(p.kec)}</span>${p.kec_status?`<small>${esc(p.kec_status)}</small>`:''}</td><td data-label="Desa">${esc(p.desa)||'Belum diketahui'}</td>
+  <td class="rapat" data-label="Koordinat">${p.lat!=null?`${p.lat.toFixed(5)}, ${p.lon.toFixed(5)}`:'Belum ditemukan'}</td><td class="kanan" data-label="Jarak">${km(p)||'Belum diketahui'}</td><td class="rapat" data-label="Peta">${petaLink(p)}</td></tr>`).join('')}</tbody></table>`;
+const kartu=$$('.tiket, #lokasi tbody tr');
+$('#lokasi').addEventListener('click',e=>{const b=e.target.closest('button');if(b) buka(+b.closest('tr').dataset.no)});
+$$('[data-tampil]').forEach(b=>b.onclick=()=>{
+  $$('[data-tampil]').forEach(x=>{x.setAttribute('aria-pressed',x===b);$('#'+x.dataset.tampil).hidden=x!==b});
+  ScrollTrigger.refresh();
+});
+$('#daftar').addEventListener('click',e=>{const b=e.target.closest('.lihat');if(b) buka(+b.closest('.tiket').dataset.no)});
+
+/* Halaman Sumber */
+const kalimat=t=>(t||'').split(/(?<=[.!])\s+(?=[A-Z])/).filter(Boolean);
+const catatanPantai=p=>[
+  ['Tiket masuk',kalimat(p.tiket_masuk?.catatan)],['Parkir',kalimat(p.parkir?.catatan)],['Berkemah',kalimat(p.camp?.catatan)],['Umum',kalimat(p.catatan_riset)],
+  ['Lokasi',(p.catatan||'').split(/;\s*/).filter(c=>c&&c!=='desa & kecamatan belum terverifikasi').map(c=>c[0].toUpperCase()+c.slice(1))]].filter(x=>x[1].length);
+const namaPendek=no=>esc(perNo.get(no).judul.replace(/^Pantai /,''));
+$('#tabel-sumber').innerHTML=`<table class="tabel"><thead><tr><th scope="col">No.</th><th scope="col">Media</th><th scope="col">Tanggal terbit</th><th scope="col">Dipakai untuk pantai</th><th scope="col">Tautan</th></tr></thead><tbody>${daftarSumber.map(e=>`<tr id="s-${e.no}" tabindex="-1">
+  <td>${e.no}</td><td>${esc(e.nama)}</td><td>${e.kunci==='OSM'?'Data peta, tanpa tanggal terbit':e.kunci==='BMKG'?'Diambil langsung, cadangan '+tanggal(e.tanggal):tanggal(e.tanggal)}</td><td>${e.pantai.size>8?e.pantai.size+' pantai':`<ul class="tag">${[...e.pantai].map(no=>`<li>${namaPendek(no)}</li>`).join('')}</ul>`}</td>
+  <td class="rapat">${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">Buka sumber<span class="sr"> nomor ${e.no}, ${esc(e.nama)}</span></a>`:'Alamat tidak tercatat'}</td></tr>`).join('')}</tbody></table>`;
+$('.catatan').innerHTML=[...semua].sort((a,b)=>a.judul.localeCompare(b.judul,'id',{numeric:true})).map(p=>[p,catatanPantai(p)]).filter(x=>x[1].length).map(([p,c])=>
+  `<details id="c-${p.no}" tabindex="-1"><summary>${esc(p.judul)}</summary><dl>${c.map(([l,k])=>`<div><dt>${l}</dt><dd><ul class="poin">${k.map(x=>`<li>${bertaut(x)}</li>`).join('')}</ul></dd></div>`).join('')}</dl></details>`).join('');
+$$('[data-ke]').forEach(b=>b.onclick=()=>gulirKe($(b.dataset.ke),true));
+
+/* Dua tampilan dalam satu file: beranda dan #sumber. Posisi gulir dan detail yang terbuka dipulihkan saat kembali. */
+let posisi=null, detailLagi=null, tuju=null;
+const fokusJudul=t=>{const j=t.querySelector('h1,h2');j.tabIndex=-1;j.focus({preventScroll:true})};
+function rute(awal){
+  const m=/^#sumber(?:-(catatan-)?(\d+))?$/.exec(location.hash), di=akar.classList.contains('di-sumber'), menu=$('.kepala a[href="#sumber"]');
+  m?menu.setAttribute('aria-current','page'):menu.removeAttribute('aria-current');
+  if(m){
+    if(!di){posisi=awal?null:scrollY;detailLagi=dlg.open?+dlg.dataset.no:null;if(dlg.open) dlg.close();panel(false);akar.classList.add('di-sumber')}
+    $$('.sorot').forEach(x=>x.classList.remove('sorot'));
+    const t=m[2]&&$(`#${m[1]?'c':'s'}-${m[2]}`);
+    if(t){if(m[1]) t.open=true;t.classList.add('sorot');gulirKe(Math.max(0,t.getBoundingClientRect().top+scrollY-innerHeight/4));t.focus({preventScroll:true})}
+    else{gulirKe(0);$('#judul-sumber').focus({preventScroll:true})}
+  }else if(di){
+    const bagian=tuju&&$(tuju), lagi=detailLagi; tuju=detailLagi=null;
+    akar.classList.remove('di-sumber'); ScrollTrigger.refresh();
+    gulirKe(bagian||(posisi??0)); if(bagian) fokusJudul(bagian); else if(lagi) buka(lagi);
+  }
+}
+$('.kembali').onclick=()=>{if(posisi==null){tuju='#cari';location.hash='#cari'}else history.back()};
+
+/* Cuaca langsung: satu permintaan per desa tiap 30 menit, hasilnya disimpan di localStorage. Gagal berarti memakai data tertanam. */
+const UMUR_CUACA=30*60e3, KUNCI_CUACA='bmkg-langsung-1', cobaCuaca={};
+let langsung={}; try{langsung=JSON.parse(localStorage.getItem(KUNCI_CUACA))||{}}catch{}
+const isiCuaca=p=>{const c=BMKG.pantai[p.nama], l=langsung[c?.adm4]; return tabelCuaca(c,BMKG.diambil,new Date(),l?.ambil>Date.parse(BMKG.diambil)&&Array.isArray(l.ramalan)?l:undefined)};
+async function ambilCuaca(){
+  const antre=[...new Set(Object.values(BMKG.pantai).map(c=>c.adm4))].filter(a=>Date.now()-Math.max(langsung[a]?.ambil||0,cobaCuaca[a]||0)>=UMUR_CUACA);
+  const pekerja=async()=>{for(let a;a=antre.shift();){
+    cobaCuaca[a]=Date.now();
+    try{
+      const j=await fetch('https://www.bmkg.go.id/publik/cuaca/'+a,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(12000)});
+      if(!j.ok) throw new Error('status '+j.status);
+      langsung[a]={ramalan:ubahBmkg(await j.json(),a),ambil:Date.now()};
+      try{localStorage.setItem(KUNCI_CUACA,JSON.stringify(langsung))}catch{}
+      const p=dlg.open&&perNo.get(+dlg.dataset.no);
+      if(p&&BMKG.pantai[p.nama]?.adm4===a) $('#cuaca-detail').innerHTML=isiCuaca(p);
+    }catch(e){console.info('Cuaca BMKG '+a+' memakai data yang tersimpan:',e.message)}
+  }};
+  await Promise.all([pekerja(),pekerja(),pekerja(),pekerja()]);
+}
+
+/* Detail */
+const dlg=$('#detail');
+const IKON={
+  true:['Ada','<circle cx="12" cy="12" r="11" fill="#0c5366"/><path d="M7 12.5l3.5 3.5L17 8.5" fill="none" stroke="#fff" stroke-width="2.4"/>'],
+  false:['Tidak ada','<circle cx="12" cy="12" r="11" fill="#fff" stroke="#17303a" stroke-width="1.6"/><path d="M8 8l8 8M16 8l-8 8" fill="none" stroke="#17303a" stroke-width="2.4"/>'],
+  null:['Belum diketahui','<circle cx="12" cy="12" r="10.5" fill="none" stroke="#76858c" stroke-width="1.8" stroke-dasharray="3 3"/>']};
+function buka(no){
+  const p=perNo.get(no), f=p.fasilitas||{};
+  /* Camp punya sumber sendiri: status dan nomornya sama dengan baris Berkemah, bukan dari sumber fasilitas. */
+  const itemFasil=k=>{
+    const camp=k==='camp', v=(camp?p.camp?.tersedia:f[k])??null, [t,g]=IKON[v];
+    return `<li><svg viewBox="0 0 24 24" aria-hidden="true">${g}</svg><span>${FAS[k]}<small>${camp&&v!==null?(v?'Boleh ':'Tidak boleh ')+rujuk(p.camp.sumber):t}</small></span></li>`;
+  };
+  const w=p.peringatan, lembar=i=>`<div class="sobekan">${i}</div>`;
+  const lokasi=[['Kecamatan',p.kec===TAK_TAHU?'Belum terverifikasi':esc(p.kec)+(p.kec_status?`<small>${esc(p.kec_status)}</small>`:'')],['Desa',esc(p.desa)||'Belum diketahui'],['Tipe',esc(namaTipe(p).replace('Tipe belum','Belum'))],
+    ['Koordinat',p.lat!=null?`${p.lat}, ${p.lon}`:'Belum ditemukan'],['Jarak',km(p)?km(p)+'<small>garis lurus dari pusat Kota Malang</small>':'Belum diketahui'],['Peta',petaLink(p)],['Sumber',rujuk(p.sumber)||'Belum tercatat']];
+  dlg.innerHTML=`<div class="atas"><span>Tiket no. ${p.no}</span><button type="button" class="tutup" autofocus>Tutup
+    <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12"/></svg></button></div>
+  <div class="dalam">${gambar(p)}
+    <h2 id="judul-detail">${esc(p.judul)}</h2><p>${namaKec(p)}</p>
+    ${w?`<div class="awas" role="note">${AWAS}<div><strong>${esc(w.kartu)}</strong><p>${bertaut(w.teks)} ${rujuk(w.sumber)}</p></div></div>`:''}
+    <h3>${ikon('tiket')}Harga tiket</h3><div class="lembar">${lembar(isiMasuk(p.tiket_masuk,true))}${lembar(isiParkir(p.parkir,true))}${lembar(isiCamp(p.camp,BERKEMAH[no],true))}</div>
+    <h3>${ikon('toko')}Fasilitas</h3><ul class="fasil">${Object.keys(FAS).map(itemFasil).join('')}</ul>
+    ${p.fasilitas_sumber?meta({sumber:p.fasilitas_sumber,tanggal:p.fasilitas_tanggal}):'<span class="terbit">Sumber belum tercatat</span>'}
+    <h3>${ikon('pin')}Lokasi</h3><div class="gulung"><table class="tabel fakta"><tbody>${lokasi.map(([l,i])=>`<tr><th scope="row">${l}</th><td>${i}</td></tr>`).join('')}</tbody></table></div>
+    <h3>${ikon('cerahBerawan')}Cuaca (BMKG)</h3><div id="cuaca-detail">${isiCuaca(p)}</div>
+    <h3>${ikon('ombak')}Tentang pantai ini</h3>${p.deskripsi?`<p>${bertaut(p.deskripsi)} ${rujuk(p.deskripsi_sumber)}</p>`:'<p class="nihil">Deskripsi belum tersedia</p>'}
+    ${catatanPantai(p).length?`<a class="tombol-peta" href="#sumber-catatan-${p.no}">Baca catatan lengkap</a>`:''}
+    <h3>${ikon('bintang')}Rating</h3>${isiRating(p)}
+    <p class="atribusi">Rating: <span class="logo-google" role="img" aria-label="Google"></span></p>
+  </div>`;
+  dlg.dataset.no=no; lenis?.stop();
+  dlg.showModal(); dlg.scrollTop=0;
+}
+dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.closest('.tutup')) dlg.close()});
+dlg.addEventListener('close',()=>lenis?.start());
+
+/* Peta */
+const peta=L.map('peta',{scrollWheelZoom:false,zoomControl:false,maxZoom:18,zoomSnap:.5,maxBounds:[[-8.95,112.15],[-7.85,113.29]],maxBoundsViscosity:1});
+L.control.zoom({position:'bottomleft',zoomInTitle:'Perbesar',zoomOutTitle:'Perkecil'}).addTo(peta);
+peta.attributionControl.setPrefix(false).addAttribution('© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Kontributor OpenStreetMap</a>');
+peta.createPane('dasar').style.zIndex=100;
+const garis={pane:'dasar',color:'#fff',weight:2,interactive:false}, darat={...garis,stroke:false,fill:true,fillColor:'#f4ead6',fillOpacity:1};
+L.polygon(GARIS.darat,darat).addTo(peta); L.polyline(GARIS.darat.slice(0,-2),garis).addTo(peta);
+L.polygon(GARIS.pulau.map(x=>[x]),{...darat,stroke:true}).addTo(peta);
+/* Server tile OSM menolak permintaan tanpa Referer, dan file:// tidak pernah mengirimnya. */
+if(location.protocol!=='file:') L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19}).addTo(peta);
+/* Label kecamatan diletakkan di darat, di atas rata-rata posisi pantainya; bukan batas wilayah. */
+peta.createPane('label').style.cssText='z-index:450;pointer-events:none';
+const label=(lat,lon,kelas,teks)=>L.marker([lat,lon],{pane:'label',interactive:false,keyboard:false,icon:L.divIcon({className:'label-peta '+kelas,html:`<span>${esc(teks)}</span>`,iconSize:[0,0]})}).addTo(peta);
+[...new Set(punyaTitik.filter(p=>p.kec!==TAK_TAHU).map(p=>p.kec))].map(k=>{
+  const g=punyaTitik.filter(p=>p.kec===k&&!p.kec_status); return [k,g.reduce((a,p)=>a+p.lon,0)/g.length,Math.max(...g.map(p=>p.lat))];
+}).sort((a,b)=>a[1]-b[1]).forEach(([k,lon,lat],i)=>label(lat,lon,'kecamatan'+(i%2?' tinggi':''),k));
+['Ngliyep','Balekambang','Goa Cina','Sipelot'].forEach(n=>{const p=punyaTitik.find(x=>x.nama==='Pantai '+n);if(p) label(p.lat,p.lon,'acuan',n)});
+const batas=L.latLngBounds(punyaTitik.map(p=>[p.lat,p.lon]));
+peta.fitBounds(batas,{padding:[18,18]}); peta.setMinZoom(peta.getZoom());
+const titik=new Map(punyaTitik.map(p=>{
+  const m=L.marker([p.lat,p.lon],{icon:L.divIcon({className:'titik'+(p.kec===TAK_TAHU?' abu':p.kec_status?' cincin':''),html:'<i></i>',iconSize:[26,26]})});
+  m.bindTooltip(esc(p.judul),{direction:'top',offset:[0,-8]}).on('click',()=>buka(p.no))
+    .on('keydown',({originalEvent:e})=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();buka(p.no)}}).on('add',()=>m.getElement().setAttribute('aria-label',p.judul));
+  return [p.no,m];
+}));
+
+/* Filter */
+const form=$('#filter');
+const hitung=f=>semua.filter(p=>cocok(p,{kec:[],tipe:[],fas:[],harga:[],...f})).length;
+const kecUrut=[...new Set(semua.map(p=>p.kec))].sort((a,b)=>(a===TAK_TAHU)-(b===TAK_TAHU)||a.localeCompare(b,'id'));
+const tipeAda=[...new Set(semua.map(namaTipe))].sort((a,b)=>hitung({tipe:[b]})-hitung({tipe:[a]}));
+const pil=(g,l)=>$(`[data-grup=${g}]`).innerHTML=l.map(([v,t])=>`<label><input type="checkbox" name="${g}" value="${esc(v)}"><span>${esc(t)}</span><small>${hitung({[g]:[v]})}</small></label>`).join('');
+pil('kec',kecUrut.map(k=>[k,k===TAK_TAHU?'Belum terverifikasi':k]));
+pil('tipe',tipeAda.map(t=>[t,t]));
+pil('fas',Object.entries(FAS)); pil('harga',Object.entries(HARGA));
+
+function terapkan(gulir){
+  const d=new FormData(form), f={kec:d.getAll('kec'),tipe:d.getAll('tipe'),fas:d.getAll('fas'),harga:d.getAll('harga')};
+  const lolos=new Set(semua.filter(p=>cocok(p,f)).map(p=>p.no)), n=lolos.size, aktif=Object.values(f).flat().length;
+  kartu.forEach(k=>k.hidden=!lolos.has(+k.dataset.no));
+  titik.forEach((m,no)=>lolos.has(no)?m.addTo(peta):m.remove());
+  $('#n').textContent=n+' pantai'+(aktif?' cocok':'');
+  const letak=[...titik].filter(([no])=>lolos.has(no)).map(([,m])=>m.getLatLng());
+  peta.fitBounds(aktif&&letak.length?L.latLngBounds(letak):batas,{padding:aktif?[40,40]:[18,18],maxZoom:13,animate:!tenang});
+  const takFas=semua.filter(p=>f.fas.some(k=>p.fasilitas?.[k]==null)).length;
+  $('#n-ket').textContent=[
+    n>letak.length&&`${n-letak.length} dari ${n} tidak ada di peta.`,
+    f.fas.length?`${takFas} pantai lain belum punya data fasilitas ini.`:n&&'Pantai yang harganya diketahui tampil lebih dulu.'].filter(Boolean).join(' ');
+  $('.kosong').hidden=n>0;
+  $('#saran').textContent=f.fas.length&&takFas?`Kurangi pilihan filter. Data fasilitas ${takFas} pantai belum diketahui, jadi pantai itu tidak ikut muncul.`:'Kurangi pilihan filter untuk melihat lebih banyak pantai.';
+  $('#aktif').textContent=aktif?` (${aktif} aktif)`:'';
+  $('.tampilkan').textContent=n?`Tampilkan ${n} pantai`:'Tutup filter';
+  form.querySelector('.bersih').disabled=!aktif;
+  ScrollTrigger.refresh();
+  if(gulir&&$('#hasil').getBoundingClientRect().top<0) gulirKe($('#hasil'));
+}
+form.addEventListener('change',()=>terapkan(true));
+form.addEventListener('submit',e=>e.preventDefault());
+form.addEventListener('reset',()=>setTimeout(()=>terapkan(true)));
+$('.kosong .bersih').onclick=()=>form.reset();
+const tombolF=$('#bukaFilter');
+const panel=b=>{form.classList.toggle('buka',b);tombolF.setAttribute('aria-expanded',b)};
+tombolF.onclick=()=>panel(!form.classList.contains('buka'));
+$('.tampilkan').onclick=()=>{panel(false);tombolF.focus({preventScroll:true});gulirKe($('.kepala-hasil'))};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&form.classList.contains('buka')){panel(false);tombolF.focus()}});
+document.addEventListener('click',e=>{if(!e.target.closest('.panel')) panel(false)});
+
+$$('[data-gulir]').forEach(a=>a.onclick=e=>{
+  if(akar.classList.contains('di-sumber')){tuju=a.hash;return}
+  e.preventDefault(); const t=$(a.hash); gulirKe(t,true); fokusJudul(t);
+});
+const keAtas=$('.ke-atas');
+/* Di layar lebar tombol berada di luar kolom isi. Di layar yang lebih sempit tombol hanya muncul saat menggulir ke atas, supaya tidak menutupi isi. */
+let yLalu=0;
+addEventListener('scroll',()=>{
+  const y=scrollY, lebar=innerWidth>=1424;
+  if(!lebar&&Math.abs(y-yLalu)<4&&y>innerHeight) return;
+  keAtas.classList.toggle('tampak',y>innerHeight&&(lebar||y<yLalu)); yLalu=y;
+},{passive:true});
+keAtas.onclick=()=>{gulirKe(0,true);(akar.classList.contains('di-sumber')?$('#judul-sumber'):$('.merek')).focus({preventScroll:true})};
+
+$('#palem-akhir').innerHTML=palem(96,528,1.9,1)+palem(168,544,1.45,1)+palem(1330,520,1.7,-1);
+$('.cadangan').innerHTML=`<svg class="ombak" viewBox="0 0 1440 300" preserveAspectRatio="none"><path fill="#7cc4d6" d="M0 300V60q90-30 180 0t180 0 180 0 180 0 180 0 180 0 180 0 180 0v240z"/><path fill="#1c8bae" d="M0 300V140q120-34 240 0t240 0 240 0 240 0 240 0 240 0v160z"/><path fill="#fbfaf6" d="M0 300V236q180-34 360 0t360 0 360 0 360 0v64z"/></svg>`+
+  [[58,16,-9],[74,38,7],[52,54,5]].map(([x,y,r],i)=>`<div class="kecil" style="left:${x}%;top:${y}%;rotate:${r}deg">${ilustrasi(semua.filter(p=>p.camp?.tersedia===true)[i*3+3])}<span><b>Masuk</b><b>Parkir</b><b>Camp</b></span></div>`).join('');
+
+/* Satu contoh pantai dengan harga, dipakai di tiket utama, teks pembaca layar, dan versi tanpa gerak. */
+const contoh=semua.find(p=>p.nama==='Pantai Balekambang');
+const campContoh=BERKEMAH[contoh.no], per=s=>s?'/ '+s.replace(/^per\s+/,''):'';
+const sobekan=[
+  ['Masuk',[['',tulisHarga(contoh.tiket_masuk.harga),per(contoh.tiket_masuk.satuan)]],contoh.tiket_masuk],
+  ['Parkir',[['Motor',tulisHarga(contoh.parkir.motor),''],['Mobil',tulisHarga(contoh.parkir.mobil),'']],contoh.parkir],
+  ['Camp',[['',tulisHarga(contoh.camp.harga),per(campContoh.satuan)]],contoh.camp]];
+$('#harga-contoh').textContent=`Contoh ${contoh.nama}, harga perkiraan. `+sobekan.map(([l,h,o])=>`${l}: ${h.map(x=>[x[0],x[1]||'belum diketahui',x[2]].filter(Boolean).join(' ')).join(', ')}. ${terbit(o.tanggal)}, sumber nomor ${NOMOR.get(o.sumber)}.`).join(' ');
+$('.contoh').innerHTML=[isiMasuk(contoh.tiket_masuk),isiParkir(contoh.parkir),isiCamp(contoh.camp,campContoh)].map(i=>`<li>${i}</li>`).join('');
+
+/* Gerak saat menggulir */
+const adegan={sebar:0,depan:0,sobek:0};
+let pinHero;
+if(akar.classList.contains('gerak')){
+  /* Di layar sempit teks melintas di depan tiket, jadi tiket menyebar lebih cepat dan teks bergeser belakangan. */
+  const sempit=innerWidth<=860, geser=sempit?.2:.1;
+  pinHero=gsap.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:'#hero',start:'top top',end:'+=170%',pin:true,scrub:.6,anticipatePin:1}})
+    /* Judul dan teks kedua bergeser bersama sejauh 38% tinggi layar: tidak ada jeda kosong dan hurufnya tidak bertumpuk. */
+    .to('.babak1',{yPercent:-38,duration:.26,ease:'power2.inOut'},geser)
+    .fromTo('.babak2 .wadah',{yPercent:38},{yPercent:0,duration:.26,ease:'power2.inOut'},geser)
+    .to('.babak1',{autoAlpha:0,duration:.14},geser+.08)
+    .to(adegan,{sebar:1,duration:sempit?.38:.55},0)
+    .to(adegan,{depan:1,duration:.4,ease:'power2.inOut'},.12)
+    .to(adegan,{sobek:1,duration:.3,ease:'power2.out'},.5)
+    .fromTo('.babak2',{autoAlpha:0},{autoAlpha:1,duration:.14},geser+.07)
+    .to({},{duration:.2},.8);
+}
+terapkan();
+if(!tenang){
+  /* Hanya kartu yang benar-benar terlihat: tiket tersembunyi atau terlewati tidak ikut dianimasikan. */
+  const terlihat=x=>{const b=x.getBoundingClientRect();return b.height>0&&b.top<innerHeight&&b.bottom>0};
+  ScrollTrigger.batch('.tiket',{start:'top 96%',once:true,onEnter:k=>gsap.from(k.filter(terlihat).map(x=>x.querySelector('.sobekan')),innerWidth>640
+    ?{x:34,rotation:2.2,transformOrigin:'0 100%',duration:.9,ease:'expo.out',stagger:.07,clearProps:'transform'}
+    :{y:22,rotation:1.6,transformOrigin:'0 0',duration:.9,ease:'expo.out',stagger:.07,clearProps:'transform'})});
+  $$('.pesisir svg').forEach(s=>gsap.fromTo(s,{yPercent:+s.dataset.laju},{yPercent:0,ease:'none',scrollTrigger:{trigger:'.pesisir',start:'top bottom',end:'bottom bottom',scrub:true}}));
+}
+
+/* Panggung 3D */
+function tanpa3D(e){
+  console.warn('Hero 3D tidak dapat dimuat, memakai ilustrasi statis.',e??'');
+  pinHero?.scrollTrigger.kill(true); pinHero?.kill();
+  gsap.set('.babak1,.babak2,.babak2 .wadah',{clearProps:'all'});
+  akar.classList.remove('gerak'); akar.classList.add('tanpa-webgl'); ScrollTrigger.refresh();
+}
+async function panggung(){
+  if(!adaWebGL) throw new Error('WebGL tidak tersedia');
+  const url=URL.createObjectURL(new Blob([__THREE_SRC],{type:'text/javascript'}));
+  const T=await import(url); URL.revokeObjectURL(url);
+  const kanvas=$('#laut'), kotak=kanvas.parentElement;
+  const gl=new T.WebGLRenderer({canvas:kanvas,antialias:true,alpha:true});
+  gl.setPixelRatio(Math.min(devicePixelRatio,2));
+  const dunia=new T.Scene(), kam=new T.PerspectiveCamera(35,1,.1,60), JARAK=14;
+  dunia.add(new T.AmbientLight('#ffffff',1.75));
+  const cahaya=new T.DirectionalLight('#fffaf0',1.75); cahaya.position.set(-3,5,9); dunia.add(cahaya);
+  let hw=1,hh=1;
+  const TH=Math.tan(35*Math.PI/360), sW=z=>hw*(JARAK-z)/JARAK, sH=z=>hh*(JARAK-z)/JARAK;
+  const kecil=()=>kotak.clientWidth<=860;
+
+  const polos=c=>new T.MeshBasicMaterial({color:c});
+  const surya=new T.Mesh(new T.CircleGeometry(1.7,48),polos('#fffaea')); dunia.add(surya);
+  const bukit=[['#bcdfe5',-10,[[0,1.2],[1.6,2.3],[3.4,1.5],[5,2.6],[7,1.7],[9,2.9],[11.5,1.9],[14,2.4],[17,1.2]]],['#97ccd4',-9,[[3,.5],[5,1.3],[6.6,.8],[8.4,1.9],[10.6,1.1],[13,1.7],[17,.9]]]].map(([c,z,t])=>{
+    const s=new T.Shape(); s.moveTo(t[0][0]-2,-3); s.lineTo(t[0][0]-2,0);
+    let px=t[0][0]-2,py=0; for(const [x,y] of t){s.bezierCurveTo(px+(x-px)*.35,py,x-(x-px)*.6,y,x,y);px=x;py=y}
+    s.lineTo(px,-3); const m=new T.Mesh(new T.ShapeGeometry(s,16),polos(c)); m.position.z=z; dunia.add(m); return m;
+  });
+  const RUAS=110, warna=['#a5d8e4','#84c9da','#5fb5cc','#3a9fbd','#0f7fa3','#fbfaf6'];
+  const ombak=warna.map((c,i)=>{
+    const z=-7.5+i*2.1;
+    return [['#ffffff',.07,-.03],[c,0,0]].map(([w,naik,mundur])=>{
+      const g=new T.PlaneGeometry(1,5,RUAS,1).translate(0,-2.5,0), m=new T.Mesh(g,polos(w));
+      m.position.z=z+mundur; m.frustumCulled=false; dunia.add(m); return {m,naik,i,z};
+    });
+  }).flat();
+
+  /* Tekstur tiket */
+  const LT=1024, TT=460, POTONG=.7;
+  const bentuk=(c,k)=>{ c.globalCompositeOperation='destination-out';
+    for(const y of [0,TT]){c.beginPath();c.arc(LT*POTONG,y,30,0,7);c.fill()}
+    for(let y=TT/24;y<TT;y+=TT/12){c.beginPath();c.arc(LT,y,9,0,7);c.fill()}
+    c.globalCompositeOperation='source-over'; };
+  const kanvasTiket=k=>{const e=document.createElement('canvas');e.width=LT*k;e.height=TT*k;const c=e.getContext('2d');c.scale(k,k);c.fillStyle='#fff';c.beginPath();c.roundRect(0,0,LT,TT,20);c.fill();return [e,c]};
+  const tekstur=e=>{const t=new T.CanvasTexture(e);t.colorSpace=T.SRGBColorSpace;t.anisotropy=gl.capabilities.getMaxAnisotropy();return t};
+  const huruf='system-ui,-apple-system,"Segoe UI",sans-serif', hurufJudul='"Familjen Grotesk",'+huruf;
+  await document.fonts.load('700 56px '+hurufJudul);
+  async function muka(p,k){
+    const im=new Image(); im.src='data:image/svg+xml,'+encodeURIComponent(ilustrasi(p,'width="1352" height="608"')); await im.decode();
+    const [e,c]=kanvasTiket(k);
+    c.save();c.beginPath();c.roundRect(24,24,LT*POTONG-54,304,10);c.clip();c.drawImage(im,24,24,LT*POTONG-54,304);c.restore();
+    c.fillStyle='#17303a'; let u=56; do c.font=`700 ${u--}px ${hurufJudul}`; while(c.measureText(p.nama).width>LT*POTONG-70);
+    c.fillText(p.nama,26,388);
+    c.font=`400 28px ${huruf}`;c.fillStyle='#465a61';c.fillText(p.kec===TAK_TAHU?'Malang selatan':'Kecamatan '+p.kec,28,430);
+    c.strokeStyle='#cbbfa8';c.lineWidth=4;c.setLineDash([12,11]);c.beginPath();c.moveTo(LT*POTONG,40);c.lineTo(LT*POTONG,TT-36);
+    for(const i of [1,2]){c.moveTo(LT*POTONG+14,TT*i/3);c.lineTo(LT-22,TT*i/3)} c.stroke();
+    [['Masuk','Tiket pengunjung'],['Parkir','Motor dan mobil'],['Camp','Menginap di tenda']].forEach(([a,b],i)=>{
+      const y=TT*i/3+TT/6; c.fillStyle='#0c5366';c.font=`700 48px ${hurufJudul}`;c.fillText(a,LT*POTONG+34,y+4); c.fillStyle='#465a61';c.font=`400 25px ${huruf}`;c.fillText(b,LT*POTONG+35,y+38);});
+    bentuk(c); return tekstur(e);
+  }
+  /* Sisi belakang sobekan utama: harga, sumber, dan tanggal. Digambar 307 x 153 satuan, sama dengan ukuran sobekan di tiket. */
+  function mukaHarga(i){
+    const [nama,harga,o]=sobekan[i], W=LT*(1-POTONG), H=TT/3, e=document.createElement('canvas'), k=2.5; e.width=W*k; e.height=H*k;
+    const c=e.getContext('2d'), tulis=(t,x,y,f,w)=>{c.font=f;c.fillStyle=w;c.fillText(t,x,y);return x+c.measureText(t).width};
+    c.scale(k,k); c.fillStyle='#fff'; c.fillRect(0,0,W,H);
+    tulis(nama,36,37,`700 27px ${hurufJudul}`,'#0c5366');
+    const banyak=harga.length>1, no=NOMOR.get(o.sumber), kecilTebal=`600 17px ${huruf}`; c.font=kecilTebal;
+    if(no) tulis('Sumber '+no,W-24-c.measureText('Sumber '+no).width,36,kecilTebal,'#465a61');
+    const yb=banyak?92:88, lw=c.measureText('Perkiraan').width+16;
+    c.fillStyle='#f4ead6'; c.strokeStyle='#e86f3c'; c.lineWidth=1.8; c.beginPath(); c.roundRect(36,yb,lw,24,4); c.fill(); c.stroke(); tulis('Perkiraan',44,yb+18,kecilTebal,'#17303a');
+    harga.forEach(([l,h,s],j)=>{
+      const y=banyak?61+j*25:75, x=l?tulis(l,36,y,`400 18px ${huruf}`,'#465a61')+8:36;
+      const akhir=tulis(h||'belum diketahui',x,y,`700 ${banyak?24:35}px ${hurufJudul}`,'#17303a'); if(s) tulis(s,akhir+7,y,`400 17px ${huruf}`,'#465a61');});
+    tulis(terbit(o.tanggal),36,banyak?136:134,`400 17px ${huruf}`,'#465a61');
+    c.strokeStyle='#cbbfa8'; c.lineWidth=3; c.setLineDash([9,8]); c.beginPath(); c.moveTo(1,i?8:34); c.lineTo(1,i<2?H-8:H-34);
+    if(i){c.moveTo(10,1);c.lineTo(W-14,1)} if(i<2){c.moveTo(10,H-1);c.lineTo(W-14,H-1)} c.stroke();
+    c.globalCompositeOperation='destination-out'; const lubang=(x,y,r)=>{c.beginPath();c.arc(x,y,r,0,7);c.fill()};
+    if(!i) lubang(0,0,30); if(i===2) lubang(0,H,30); for(let y=TT/24;y<H;y+=TT/12) lubang(W,y,9);
+    return tekstur(e);
+  }
+  const punggung=(()=>{const [e,c]=kanvasTiket(.5);c.fillStyle='#f4ead6';c.fillRect(0,0,LT,TT);c.strokeStyle='#fff';c.lineWidth=7;
+    for(let y=30;y<TT+40;y+=46){c.beginPath();for(let x=0;x<=LT;x+=8)c.lineTo(x,y+Math.sin(x/38)*11);c.stroke()} bentuk(c);return tekstur(e)})();
+  const L0=3, T0=L0*TT/LT;
+  /* Satu potongan tiket; u0..v1 menunjuk bagian tekstur yang dipakai. */
+  function potongan(tex,u0,u1,v0,v1,balik){
+    const g=new T.PlaneGeometry(L0*(u1-u0),T0*(v1-v0),Math.max(6,Math.round(26*(u1-u0))),6), uv=g.attributes.uv, gb=new T.BufferGeometry();
+    /* Sisi belakang memakai titik yang sama, tetapi teksturnya dicerminkan supaya terbaca setelah tiket dibalik. */
+    gb.setIndex(g.index).setAttribute('position',g.attributes.position).setAttribute('normal',g.attributes.normal).setAttribute('uv',uv.clone());
+    for(let i=0;i<uv.count;i++) gb.attributes.uv.setX(i,1-uv.getX(i));
+    for(let i=0;i<uv.count;i++) uv.setXY(i,u0+uv.getX(i)*(u1-u0),v0+uv.getY(i)*(v1-v0));
+    const bahan=(map,side)=>new T.MeshLambertMaterial({map,side,alphaTest:.5,alphaToCoverage:true});
+    const o=new T.Group(); o.add(new T.Mesh(g,bahan(tex,T.FrontSide)),balik?new T.Mesh(gb,bahan(balik,T.BackSide)):new T.Mesh(g,bahan(punggung,T.BackSide)));
+    o.userData={g,cx:L0*((u0+u1)/2-.5),cy:T0*((v0+v1)/2-.5)}; o.position.set(o.userData.cx,o.userData.cy,0); return o;
+  }
+  function lengkung(o,t,a){
+    const {g,cx,cy}=o.userData, p=g.attributes.position;
+    for(let i=0;i<p.count;i++){const x=p.getX(i)+cx,y=p.getY(i)+cy;p.setZ(i,a*(Math.sin(x*1.7-t)+.45*Math.sin(x*3.1+y*1.4-t*1.6)))}
+    p.needsUpdate=true; g.computeVertexNormals();
+  }
+
+  /* Tiket di hero memuat label Camp, jadi hanya pantai yang boleh berkemah yang dipakai. */
+  const pilihan=['Balekambang','Gatra','Ngliyep','Goa Cina','Sendangbiru','Teluk Asmara','Bajulmati','Kondang Merak','Clungup','Sipelot'].map(n=>semua.find(p=>p.nama==='Pantai '+n)).filter(p=>p?.camp?.tersedia===true);
+  /* x dan y adalah pecahan dari setengah bidang pandang, lalu z, kemiringan, skala */
+  const LETAK={lebar:[[.5,.12,1.5,-.1,1.25],[.24,.6,-2.5,.14,1],[.8,.57,-1.5,-.15,1],[.52,.63,-5,.06,1],[.95,.2,-2.5,.12,1],[.1,.27,-5,-.1,1],[.27,-.22,-.5,.15,.9],[.84,-.13,0,-.08,.95],[.6,-.34,-2.5,.1,.9],[.67,.36,-8,.1,1]],
+    sempit:[[.04,-.2,1,-.09,.78],[-.62,-.02,-3,.16,.7],[.66,-.01,-3,-.14,.7],[-.62,-.42,-1,-.12,.55],[.64,-.44,-.5,.13,.55],[.1,-.5,-3,.08,.6]]};
+  const jumlah=kecil()?LETAK.sempit.length:LETAK.lebar.length;
+  const tiket=await Promise.all(pilihan.slice(0,jumlah).map(async(p,i)=>{
+    const tex=await muka(p,i?(kecil()?.6:.75):2), o=new T.Group(), r=acak(p.nama);
+    const bagian=i?[potongan(tex,0,1,0,1)]:[potongan(tex,0,POTONG,0,1),...[2,1,0].map(b=>potongan(tex,POTONG,1,b/3,(b+1)/3,mukaHarga(2-b)))];
+    bagian.forEach(b=>o.add(b)); dunia.add(o);
+    return {o,bagian,f:r()*6.28,put:[r()*5-2.5,r()*6-3,r()*4-2],arah:[-.9+r()*1.9,.35+r()*.9],tunda:r()*.35};
+  }));
+
+  const ukur=()=>{const w=kotak.clientWidth,h=kotak.clientHeight;gl.setSize(w,h,false);kam.aspect=w/h;kam.updateProjectionMatrix();hh=JARAK*TH;hw=hh*w/h;
+    const s=kecil(), cak=s?-.6:-.4;
+    surya.position.set(sW(-11)*(s?.45:.12),sH(-11)*(s?-.2:.02),-11);
+    bukit.forEach(m=>{m.position.y=sH(m.position.z)*cak-.2;m.position.x=s?-4:-1.5;m.scale.setScalar(s?.62:1)});
+    ombak.forEach(o=>{o.m.scale.x=sW(o.z)*2.5;o.y=sH(o.z)*(cak-(.93+cak)*o.i/(warna.length-1))});
+  };
+  const jarum={x:0,y:0,tx:0,ty:0};
+  const mix=T.MathUtils.lerp, jepit=T.MathUtils.clamp, masuk={v:tenang?1:0};
+  function lukis(t){
+    jarum.x+=(jarum.tx-jarum.x)*.05; jarum.y+=(jarum.ty-jarum.y)*.05;
+    kam.position.set(jarum.x*.55,jarum.y*.3,JARAK); kam.lookAt(jarum.x*.12,0,0);
+    for(const o of ombak){const p=o.m.geometry.attributes.position,l=o.m.scale.x,a=.075+o.i*.014,d=o.i%2?1:-1;
+      for(let i=0;i<=RUAS;i++){const x=p.getX(i)*l;p.setY(i,o.naik+a*Math.sin(x*1.5+t*.55*d+o.i*2)+a*.5*Math.sin(x*.7-t*.4+o.i))}
+      p.needsUpdate=true; o.m.position.y=o.y+Math.sin(t*.5+o.i*.9)*.06;}
+    const L1=kecil()?LETAK.sempit:LETAK.lebar;
+    tiket.forEach((k,i)=>{
+      const [fx,fy,z,rz,sk]=L1[i%L1.length], q=k.o;
+      let x=fx*sW(z), y=fy*sH(z)+Math.sin(t*.7+k.f)*.13-(1-masuk.v)*(5+i*.7), s=sk;
+      const gx=Math.sin(t*.5+k.f)*.1, gy=Math.sin(t*.42+k.f*2)*.17;
+      if(i){
+        const e=jepit((adegan.sebar*1.35-k.tunda),0,1), e2=e*e;
+        q.visible=e<1;
+        q.position.set(x+k.arah[0]*e2*sW(z)*2.4,y+k.arah[1]*e2*sH(z)*2.6,z+e2*3);
+        q.rotation.set(gx+k.put[0]*e2,gy+k.put[1]*e2,rz+k.put[2]*e2); q.scale.setScalar(s);
+        lengkung(k.bagian[0],t*1.5+k.f,.085+e*.12);
+      }else{
+        const d=adegan.depan, b=adegan.sobek, sempit=kecil();
+        const s2=sempit?Math.min(hw*1.78/3.9,hh*.24):Math.min(hw*.98/3.9,hh*1.25/2.7);
+        const x2=sempit?-.38*s2:hw*.91-2.36*s2, y2=sempit?-hh*.16:hh*.12;
+        q.position.set(mix(x,x2,d),mix(y,y2,d)+Math.sin(d*Math.PI)*.5,mix(z,0,d)+Math.sin(d*Math.PI)*1.2);
+        q.rotation.set(mix(gx,0,d),mix(gy,-.06,d)+Math.sin(d*Math.PI)*.5,mix(rz,0,d)); q.scale.setScalar(mix(s,s2,d));
+        k.bagian.forEach((g,j)=>{
+          const {cx,cy}=g.userData, v=Math.sin(t*.8+j*1.7)*b;
+          if(!j){g.position.set(sempit?mix(cx,-.86,b):cx-.3*b,cy+v*.02,0);g.rotation.z=.045*b;g.scale.setScalar(sempit?mix(1,.8,b):1);}
+          else{const n=j-2, putar=jepit(b*1.5-(j-1)*.25,0,1);
+            g.position.set(mix(cx,sempit?1.31:1.52,b),mix(cy,-n*(sempit?1.2:.92),b)+v*.03,b*(.35-Math.abs(n)*.1)+Math.sin(putar*Math.PI)*.5);
+            g.rotation.order='ZYX'; g.rotation.y=Math.PI*putar; g.rotation.z=(n?-n*(sempit?.03:.055):.02)*b+v*.01; g.scale.setScalar(mix(1,sempit?2.42:1.72,b));}
+          lengkung(g,t*1.5+k.f,mix(.09,.018,d));
+        });
+      }
+    });
+    gl.render(dunia,kam);
+  }
+  ukur(); new ResizeObserver(()=>{ukur();if(tenang)lukis(1)}).observe(kotak);
+  kanvas.addEventListener('webglcontextlost',()=>tanpa3D('konteks WebGL hilang'));
+  if(tenang) return lukis(1);
+  gsap.to(masuk,{v:1,duration:1.8,ease:'expo.out'});
+  if(matchMedia('(pointer:fine)').matches) addEventListener('pointermove',e=>{jarum.tx=e.clientX/innerWidth*2-1;jarum.ty=1-e.clientY/innerHeight*2},{passive:true});
+  let jalan=0; const putar=ms=>{lukis(ms/1000);jalan=requestAnimationFrame(putar)};
+  new IntersectionObserver(([e])=>{cancelAnimationFrame(jalan);if(e.isIntersecting)jalan=requestAnimationFrame(putar)}).observe(kotak);
+}
+panggung().catch(tanpa3D);
+addEventListener('hashchange',()=>rute()); rute(true);
+ambilCuaca(); setInterval(ambilCuaca,UMUR_CUACA);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden) ambilCuaca()});
+</script>
+</body>
+</html>

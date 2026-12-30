@@ -1,0 +1,81 @@
+{
+ "3": {
+  "sewa": "Bawa tenda sendiri"
+ },
+ "4": {
+  "jenis": "tenda",
+  "satuan": "tenda"
+ },
+ "8": {
+  "sewa": "Ada, harga belum diketahui"
+ },
+ "9": {
+  "jenis": "tenda",
+  "satuan": "hari"
+ },
+ "11": {
+  "sewa": "Ada, harga nego"
+ },
+ "17": {
+  "sewa": "Mulai Rp 100.000",
+  "sewa_sumber": "https://www.orami.co.id/magazine/pantai-di-malang",
+  "sewa_tanggal": "2024-11-06"
+ },
+ "32": {
+  "sewa": "Rp 40.000–50.000"
+ },
+ "33": {
+  "sewa": "Tidak ada"
+ },
+ "34": {
+  "sewa": "Berbeda antarsumber"
+ },
+ "39": {
+  "sewa": "Rp 150.000"
+ },
+ "40": {
+  "sewa": "Ada, harga belum diketahui"
+ },
+ "41": {
+  "sewa": "Rp 150.000"
+ },
+ "43": {
+  "sewa": "Sekitar Rp 70.000"
+ },
+ "45": {
+  "sewa": "Tidak ada"
+ },
+ "47": {
+  "sewa": "Rp 150.000–200.000 / malam"
+ },
+ "56": {
+  "harga": "25000-50000",
+  "satuan": "tenda"
+ },
+ "58": {
+  "sewa": "Rp 75.000"
+ },
+ "60": {
+  "harga": "20000-30000",
+  "satuan": "tenda"
+ },
+ "65": {
+  "sewa": "Ada, harga belum diketahui"
+ },
+ "68": {
+  "sewa": "Mulai Rp 35.000",
+  "sewa_sumber": "https://www.popbela.com/lifestyle/travel/pantai-teluk-asmara-n3v01-00-m9g5t-0cmjc5",
+  "sewa_tanggal": "2025-06-10"
+ },
+ "70": {},
+ "73": {
+  "satuan": "tenda"
+ },
+ "75": {
+  "sewa": "Ada, harga belum diketahui"
+ },
+ "77": {
+  "harga": "50000-100000",
+  "sewa": "Sekitar Rp 200.000"
+ }
+}

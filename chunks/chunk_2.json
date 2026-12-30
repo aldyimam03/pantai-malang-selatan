@@ -1,0 +1,250 @@
+[
+ {
+  "no": 32,
+  "nama_pantai": "Pantai Kuncaran",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.414613",
+  "longitude": "112.581548"
+ },
+ {
+  "no": 33,
+  "nama_pantai": "Pantai Lenggoksono",
+  "kecamatan": "Tirtoyudo",
+  "desa_web": "Purwodadi",
+  "latitude": "-8.372366",
+  "longitude": "112.838930"
+ },
+ {
+  "no": 34,
+  "nama_pantai": "Pantai Licin",
+  "kecamatan": "Ampelgading",
+  "desa_web": "Lebakharjo",
+  "latitude": "",
+  "longitude": ""
+ },
+ {
+  "no": 35,
+  "nama_pantai": "Pantai Malem",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.400432",
+  "longitude": "112.491854"
+ },
+ {
+  "no": 36,
+  "nama_pantai": "Pantai Mbehi",
+  "kecamatan": "Bantur",
+  "desa_web": "",
+  "latitude": "-8.402156",
+  "longitude": "112.504506"
+ },
+ {
+  "no": 37,
+  "nama_pantai": "Pantai Mini",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.444128",
+  "longitude": "112.671537"
+ },
+ {
+  "no": 38,
+  "nama_pantai": "Pantai Modangan",
+  "kecamatan": "Donomulyo",
+  "desa_web": "Sumberoto (Dusun Kalitekuk)",
+  "latitude": "-8.349365",
+  "longitude": "112.360736"
+ },
+ {
+  "no": 39,
+  "nama_pantai": "Pantai Ngantep",
+  "kecamatan": "Gedangan",
+  "desa_web": "Tumpakrejo",
+  "latitude": "-8.408752",
+  "longitude": "112.575401"
+ },
+ {
+  "no": 40,
+  "nama_pantai": "Pantai Ngentup",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.395637",
+  "longitude": "112.517262"
+ },
+ {
+  "no": 41,
+  "nama_pantai": "Pantai Ngliyep",
+  "kecamatan": "Donomulyo",
+  "desa_web": "Kedungsalam",
+  "latitude": "-8.383580",
+  "longitude": "112.424190"
+ },
+ {
+  "no": 42,
+  "nama_pantai": "Pantai Ngopet",
+  "kecamatan": "Gedangan",
+  "desa_web": "Gajahrejo",
+  "latitude": "-8.425729",
+  "longitude": "112.614661"
+ },
+ {
+  "no": 43,
+  "nama_pantai": "Pantai Ngudel",
+  "kecamatan": "Gedangan",
+  "desa_web": "Sindurejo",
+  "latitude": "-8.415916",
+  "longitude": "112.584752"
+ },
+ {
+  "no": 44,
+  "nama_pantai": "Pantai Paramasegara Selatan",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.422811",
+  "longitude": "112.612598"
+ },
+ {
+  "no": 45,
+  "nama_pantai": "Pantai Parang Dowo",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.427943",
+  "longitude": "112.626328"
+ },
+ {
+  "no": 46,
+  "nama_pantai": "Pantai Pasang",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.424121",
+  "longitude": "112.613737"
+ },
+ {
+  "no": 47,
+  "nama_pantai": "Pantai Pasir Panjang",
+  "kecamatan": "Donomulyo",
+  "desa_web": "Kedungsalam",
+  "latitude": "",
+  "longitude": ""
+ },
+ {
+  "no": 48,
+  "nama_pantai": "Pantai Penantian",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.405047",
+  "longitude": "112.547669"
+ },
+ {
+  "no": 49,
+  "nama_pantai": "Pantai Pesanggrahan",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.402440",
+  "longitude": "112.555804"
+ },
+ {
+  "no": 50,
+  "nama_pantai": "Pantai Pondok Urang",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.398900",
+  "longitude": "112.485568"
+ },
+ {
+  "no": 51,
+  "nama_pantai": "Pantai Pring Jowo",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.399878",
+  "longitude": "112.493680"
+ },
+ {
+  "no": 52,
+  "nama_pantai": "Pantai Pulo Doro",
+  "kecamatan": "Donomulyo",
+  "desa_web": "Banjarejo",
+  "latitude": "",
+  "longitude": ""
+ },
+ {
+  "no": 53,
+  "nama_pantai": "Pantai Regent",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.403319",
+  "longitude": "112.544546"
+ },
+ {
+  "no": 54,
+  "nama_pantai": "Pantai Rowo Gebang",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.403416",
+  "longitude": "112.525654"
+ },
+ {
+  "no": 55,
+  "nama_pantai": "Pantai Segara Anakan",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.455482",
+  "longitude": "112.689444"
+ },
+ {
+  "no": 56,
+  "nama_pantai": "Pantai Selok",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.397094",
+  "longitude": "112.513624"
+ },
+ {
+  "no": 57,
+  "nama_pantai": "Pantai Sendangbiru",
+  "kecamatan": "Sumbermanjing Wetan",
+  "desa_web": "Tambakrejo",
+  "latitude": "-8.431406",
+  "longitude": "112.686487"
+ },
+ {
+  "no": 58,
+  "nama_pantai": "Pantai Sendiki",
+  "kecamatan": "Sumbermanjing Wetan",
+  "desa_web": "Tambakrejo",
+  "latitude": "-8.416997",
+  "longitude": "112.724847"
+ },
+ {
+  "no": 59,
+  "nama_pantai": "Pantai Singit",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.419217",
+  "longitude": "112.604884"
+ },
+ {
+  "no": 60,
+  "nama_pantai": "Pantai Sipelot",
+  "kecamatan": "Tirtoyudo",
+  "desa_web": "Pujiharjo",
+  "latitude": "-8.381390",
+  "longitude": "112.896670"
+ },
+ {
+  "no": 61,
+  "nama_pantai": "Pantai Songndek",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.399654",
+  "longitude": "112.489613"
+ },
+ {
+  "no": 62,
+  "nama_pantai": "Pantai Sumber Agung",
+  "kecamatan": "belum terverifikasi",
+  "desa_web": "",
+  "latitude": "-8.399307",
+  "longitude": "112.487782"
+ }
+]
