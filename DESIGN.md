@@ -16,6 +16,10 @@ colors:
   tinta-tombol: "#0e2229"
   peta: "#0f7fa3"
   abu: "#76858c"
+  merah: "#b3261e"
+  kuning: "#ffd54a"
+  daun: "#d3e2b6"
+  lembayung: "#e3dcee"
   karang-sorot: "#f08557"
 typography:
   display:
@@ -64,7 +68,7 @@ typography:
     fontFamily: "\"Familjen Grotesk\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
     fontSize: "1.4rem"
     fontWeight: 700
-    lineHeight: "28px"
+    lineHeight: "32px"
     letterSpacing: "-.022em"
   subjudul-detail:
     fontFamily: "\"Familjen Grotesk\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
@@ -112,6 +116,11 @@ typography:
     fontSize: ".92rem"
     fontWeight: 400
     lineHeight: "24px"
+  baris-kartu:
+    fontFamily: "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
+    fontSize: ".8125rem"
+    fontWeight: 400
+    lineHeight: "16px"
   asal:
     fontFamily: "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
     fontSize: ".8rem"
@@ -204,6 +213,24 @@ components:
     typography: "{typography.keterangan}"
     rounded: "{rounded.label}"
     padding: "0 8px"
+  tag-fasilitas-toilet:
+    backgroundColor: "{colors.mint}"
+    textColor: "{colors.tinta}"
+  tag-fasilitas-warung:
+    backgroundColor: "{colors.karang}"
+    textColor: "{colors.tinta-tombol}"
+  tag-fasilitas-mushola:
+    backgroundColor: "{colors.laut}"
+    textColor: "{colors.kertas}"
+  tag-fasilitas-parkir:
+    backgroundColor: "{colors.pasir}"
+    textColor: "{colors.tinta}"
+  tag-fasilitas-camp:
+    backgroundColor: "{colors.daun}"
+    textColor: "{colors.tinta}"
+  tag-fasilitas-penginapan:
+    backgroundColor: "{colors.lembayung}"
+    textColor: "{colors.tinta}"
   cap-perkiraan:
     backgroundColor: "{colors.pasir}"
     typography: "{typography.cap}"
@@ -226,10 +253,26 @@ components:
     backgroundColor: "{colors.pasir}"
     typography: "{typography.kepala-tabel}"
     padding: "8px 16px"
-  kotak-peringatan:
-    backgroundColor: "{colors.pasir}"
+  kotak-peringatan-larangan:
+    backgroundColor: "{colors.merah}"
+    textColor: "{colors.kertas}"
     rounded: "{rounded.dasar}"
     padding: "16px"
+  tanda-kartu-larangan:
+    backgroundColor: "{colors.merah}"
+    textColor: "{colors.kertas}"
+    rounded: "{rounded.label}"
+    padding: "8px"
+  kotak-peringatan-hati:
+    backgroundColor: "{colors.kuning}"
+    textColor: "{colors.tinta}"
+    rounded: "{rounded.dasar}"
+    padding: "16px"
+  tanda-kartu-hati:
+    backgroundColor: "{colors.kuning}"
+    textColor: "{colors.tinta}"
+    rounded: "{rounded.label}"
+    padding: "8px"
 ---
 
 # Design System: Tiket Pantai Malang Selatan
@@ -244,32 +287,47 @@ Suasananya terang, siang hari, dan ramah. Birunya laut tinggal di ilustrasi, her
 
 **Key Characteristics:**
 - Tiket putih dengan takik setengah lingkaran, perforasi putus-putus, dan tepi luar bergerigi.
-- Latar buih hangat, teks tinta, judul laut dalam, mint untuk yang aktif, dan satu aksen karang yang dijatah ketat.
+- Latar buih hangat, teks tinta, judul laut dalam, mint untuk yang aktif, satu aksen karang yang dijatah ketat, warna tetap per jenis fasilitas, dan merah atau kuning hanya untuk peringatan.
 - Familjen Grotesk tebal untuk judul, tombol, label, dan harga; huruf sistem untuk isi.
 - Ikon garis dan ilustrasi datar buatan sendiri; setiap gambar pantai diberi keterangan bahwa itu bukan foto.
 - Data kosong ditulis apa adanya, tidak disembunyikan.
 
 ## Colors
 
-Palet tepi pantai di siang hari: buih, kertas, dan pasir sebagai alas, tinta dan laut dalam sebagai suara, mint untuk yang sedang aktif, dan satu karang untuk melangkah.
+Palet tepi pantai di siang hari: buih, kertas, dan pasir sebagai alas, tinta dan laut dalam sebagai suara, mint untuk yang sedang aktif, satu karang untuk melangkah, serta merah dan kuning untuk peringatan.
 
 ### Primary
-- **Laut Dalam** (#0c5366): judul bagian, judul filter, tautan, ikon, kotak centang, tombol tautan, cincin fokus, garis penanda pilihan aktif, titik peta berbentuk cincin, dan logo. Dipakai sebagai tinta dan garis, bukan sebagai latar bidang. Kontrasnya 7,00:1 atau lebih di keempat latar.
+- **Laut Dalam** (#0c5366): judul bagian, judul filter, tautan, ikon, kotak centang, tag Mushola, tombol tautan, cincin fokus, garis penanda pilihan aktif, titik peta berbentuk cincin, dan logo. Dipakai sebagai tinta dan garis; sebagai latar hanya untuk bentuk kecil (tag Mushola dan lingkaran ikon "Ada"). Kontrasnya 7,00:1 atau lebih di keempat latar.
 
 ### Secondary
-- **Karang** (#e86f3c): latar tombol Cari pantai, Lihat, dan Tampilkan, serta garis badge "Perkiraan". Teks di atasnya selalu Tinta Tombol (5,29:1); putih hanya 3,10:1.
+- **Karang** (#e86f3c): latar tombol Cari pantai, Lihat, dan Tampilkan, latar tag Warung, serta garis badge "Perkiraan". Teks di atasnya selalu Tinta Tombol (5,29:1); putih hanya 3,10:1.
 - **Karang Sorot** (#f08557): hover tombol Cari pantai dan Lihat. Teksnya tetap Tinta Tombol (6,41:1).
 
 ### Tertiary
-- **Mint** (#d9ece7): keadaan aktif dan hover. Filter terpilih, tampilan terpilih, baris sumber yang disorot, hover tombol garis, hover nomor sumber, dan lingkaran luar cincin fokus.
+- **Mint** (#d9ece7): keadaan aktif dan hover. Filter terpilih, tampilan terpilih, baris sumber yang disorot, hover tombol garis, hover nomor sumber, dan lingkaran luar cincin fokus, serta latar tag Toilet (teks Tinta).
+
+### Fasilitas
+Satu warna tetap per jenis di tag kartu. Nama fasilitas selalu tertulis, jadi warna hanya membantu memindai.
+| Jenis | Latar | Teks | Kontras |
+|---|---|---|---|
+| Toilet | Mint #d9ece7 | #17303a | 11,25:1 |
+| Warung | Karang #e86f3c | #0e2229 | 5,29:1 |
+| Mushola | Laut Dalam #0c5366 | putih | 8,59:1 |
+| Parkir | Pasir #f4ead6 | #17303a | 11,57:1 |
+| Camp | Daun (sage) #d3e2b6 | #17303a | 10,08:1 |
+| Penginapan | Lembayung #e3dcee | #17303a | 10,35:1 |
+
+### Peringatan
+- **Merah Larangan** (#b3261e, variabel `--merah`): larangan. Teks putih (6,54:1).
+- **Kuning Hati-hati** (#ffd54a, variabel `--kuning`): bahaya atau imbauan hati-hati. Teks Tinta (9,78:1).
 
 ### Neutral
 - **Buih** (#fbfaf6): latar halaman, panel detail, dan hover baris tabel lokasi.
 - **Kertas** (#ffffff): tiket, panel filter, tabel, catatan, dan tombol tutup, kembali, serta ke atas.
-- **Pasir** (#f4ead6): alas kecil yang perlu dibedakan dari kertas. Tag fasilitas, nomor sumber, badge "Perkiraan", kotak peringatan, kepala tabel, pilihan yang tidak aktif, alur scrollbar panel, dan daratan di peta.
+- **Pasir** (#f4ead6): alas kecil yang perlu dibedakan dari kertas. Tag Parkir, nomor sumber, badge "Perkiraan", kepala tabel, pilihan yang tidak aktif, alur scrollbar panel, dan daratan di peta.
 - **Garis** (#e4ddcf): garis tipis 1px pada tabel, panel filter, dan antarkelompok harga, serta tombol nonaktif.
 - **Perforasi** (#cbbfa8): semua garis putus-putus 2px, termasuk pada tekstur tiket 3D.
-- **Tinta** (#17303a): teks utama, garis tombol sekunder, garis dan ikon peringatan, dan sorotan teks.
+- **Tinta** (#17303a): teks utama, garis tombol sekunder, teks di atas kuning peringatan, dan sorotan teks.
 - **Tinta Lembut** (#465a61): teks pendukung, label baris tiket, tanggal terbit, satuan harga, data kosong, dan gagang scrollbar panel. Kontras terendahnya 5,91:1, di atas mint.
 - **Tinta Tombol** (#0e2229): khusus teks di atas karang.
 - **Biru Peta** (#0f7fa3): khusus titik peta dan contohnya di keterangan. Bukan warna teks; di atas buih hanya 4,39:1.
@@ -278,15 +336,15 @@ Palet tepi pantai di siang hari: buih, kertas, dan pasir sebagai alas, tinta dan
 Warna ilustrasi (langit, pasir, bukit, palem) dipilih acak tetapi tetap per pantai dari lima palet `WARNA`. Warna itu, juga ombak dan bukit di hero, milik gambar, bukan milik antarmuka.
 
 ### Warna tanpa variabel
-Tiga belas warna pertama di frontmatter adalah variabel CSS di `:root`; `karang-sorot` ditulis langsung sebagai hex. SVG, kanvas, dan peta di JavaScript juga menulis token sebagai hex, jadi perubahan warna di `:root` harus diikuti di sana. Warna sekali pakai berikut bukan token: langit hero #f4fafb, #d9eef4, dan #cbe7ef, dasar peta #cde8f0, serta dasar gambar #cfeaf2.
+Tujuh belas warna pertama di frontmatter adalah variabel CSS di `:root`; `karang-sorot` ditulis langsung sebagai hex. SVG, kanvas, dan peta di JavaScript juga menulis token sebagai hex, jadi perubahan warna di `:root` harus diikuti di sana. Warna sekali pakai berikut bukan token: langit hero #f4fafb, #d9eef4, dan #cbe7ef, dasar peta #cde8f0, serta dasar gambar #cfeaf2.
 
 ### Pemeriksaan kontras
-`build_tiket.js` menggagalkan build bila kontras turun di bawah 4,5. Yang diperiksa tiga belas pasangan: Tinta, Tinta Lembut, dan Laut Dalam di atas Buih, Kertas, Pasir, dan Mint, ditambah Tinta Tombol di atas Karang. Karang Sorot, warna hex langsung, dan teks di atas langit hero tidak ikut diperiksa.
+`build_tiket.js` menggagalkan build bila kontras turun di bawah 4,5. Yang diperiksa tiga belas pasangan: Tinta, Tinta Lembut, dan Laut Dalam di atas Buih, Kertas, Pasir, dan Mint, ditambah Tinta Tombol di atas Karang. Pasangan peringatan, tag Camp, Penginapan, dan Mushola, Karang Sorot, warna hex langsung, dan teks di atas langit hero tidak ikut diperiksa.
 
 ### Named Rules
-**Aturan Oranye Berjatah.** Oranye karang hanya berarti dua hal: langkah berikutnya, atau angka ini perkiraan. Uji: jika karang pada layar bukan tombol Cari pantai, Lihat, atau Tampilkan, dan bukan garis badge "Perkiraan", hapus.
+**Aturan Oranye Berjatah.** Oranye karang hanya berarti tiga hal: langkah berikutnya, angka ini perkiraan, atau fasilitas Warung. Peringatan tidak memakai karang; larangan memakai merah dan hati-hati memakai kuning. Uji: jika karang pada antarmuka bukan tombol Cari pantai, Lihat, atau Tampilkan, bukan garis badge "Perkiraan", dan bukan tag Warung, hapus.
 
-**Aturan Tinta di Atas Oranye.** Teks di atas karang selalu Tinta Tombol, tidak pernah putih.
+**Aturan Tinta di Atas Oranye.** Teks di atas karang selalu Tinta Tombol, tidak pernah putih. Teks putih hanya untuk latar gelap (Laut Dalam dan Merah Larangan); di atas kuning, mint, pasir, daun, dan lembayung teksnya tinta.
 
 ## Typography
 
@@ -304,7 +362,7 @@ Familjen Grotesk memberi suara tebal dan lugas pada judul, tombol, nama pantai, 
 - **Headline** (700, `clamp(2rem,3.6vw,3.25rem)`, 1.08, -.022em): judul bagian beranda.
 - **Judul detail** (700, 2.25rem, 40px) dan **subjudul detail** (700, 1.35rem, 24px): nama pantai dan bagian di panel detail. Subjudul selalu didahului ikon 24px.
 - **Jumlah** (700, 1.5rem, 32px, -.01em, `tabular-nums`): jumlah hasil pencarian.
-- **Title** (700, 1.4rem, 28px, -.022em): nama pantai di kartu.
+- **Title** (700, 1.4rem, 32px, -.022em): nama pantai di kartu.
 - **Harga** (700, 1.15rem, 24px, `tabular-nums`): angka harga dan status berkemah. Satuan di sebelahnya memakai huruf sistem .92rem dengan berat 400.
 - **Judul filter** (700, 1.05rem, 24px): nama kelompok filter.
 - **Tombol** (700, 1rem): semua tombol. Tombol utama hero naik ke 1.08rem.
@@ -313,8 +371,9 @@ Familjen Grotesk memberi suara tebal dan lugas pada judul, tombol, nama pantai, 
 - **Pengantar** (400, `clamp(1.05rem,1.35vw,1.25rem)`): satu kalimat di bawah judul hero, maksimum 36em.
 - **Body** (400, 1rem, 1.55): teks panjang, maksimum 66ch.
 - **Body kartu** (400, .92rem, 24px): lokasi di kartu, filter, dan isi tabel.
+- **Baris kartu** (400, .8125rem atau 13px, 16px): kecamatan, keterangan "belum dicek", desa, dan jarak di kartu tiket, berjarak 8px, warna Tinta Lembut.
 - **Asal** (400, .8rem, 20px): tanggal terbit.
-- **Keterangan** (400, .82rem, tinggi baris 16px, 20px, atau 24px): tag fasilitas, jumlah di filter, baris kecil di tabel, dan status kecamatan di kartu.
+- **Keterangan** (400, .82rem, tinggi baris 16px, 20px, atau 24px): tag fasilitas, jumlah di filter, dan baris kecil di tabel.
 - **Cap** (600, .78rem, 18px): badge "Perkiraan".
 - **Nomor sumber** (600, .75rem, 1, `tabular-nums`): angka kecil yang menuju halaman Sumber.
 
@@ -367,7 +426,7 @@ Kertas putih dan latar buih hampir sama terang, jadi kedalaman datang dari bayan
 
 ## Shapes
 
-Bentuk khasnya adalah kertas berlubang. Dua sudut dipakai berulang: 8px untuk benda (tombol, tiket, panel, tabel, peta, kotak) dan 4px untuk label kecil (cap, tag, nomor sumber, keterangan gambar, gambar di kartu). Tautan lompat dan tiket statis tanpa WebGL memakai 6px, sekali pakai dan bukan token.
+Bentuk khasnya adalah kertas berlubang. Dua sudut dipakai berulang: 8px untuk benda (tombol, tiket, panel, tabel, peta, kotak) dan 4px untuk label kecil (cap, tag, peringatan di kartu, nomor sumber, keterangan gambar, gambar di kartu). Tautan lompat dan tiket statis tanpa WebGL memakai 6px, sekali pakai dan bukan token.
 
 Garis putus-putus 2px berarti "bisa dipisah": perforasi tiket, pemisah kelompok filter, dan kotak hasil kosong. Garis utuh 1.5px berarti "bisa ditekan": tombol garis, tombol tautan, pengalih tampilan, dan tombol filter mobile. Garis utuh 1px (#e4ddcf) memisahkan baris data dan membingkai panel filter, tabel, dan catatan.
 
@@ -408,9 +467,10 @@ Kotak centang bawaan peramban, berwarna laut dalam lewat `accent-color`, dengan 
 - **Rating:** bukan filter, hanya kalimat "Rating: belum tersedia".
 
 ### Cards / Containers
-- **Tiket:** lihat "Tiket: takik dan perforasi". Gambar 192px berjarak 8px dari tepi kertas dengan radius 4px dan keterangan "Ilustrasi, bukan foto" di kiri bawah. Di atas 1240px gambarnya memakai komposisi tegak 200 x 320, di bawahnya mendatar 400 x 240. Fasilitas yang ada ditulis sebagai tag pasir.
+- **Tiket:** lihat "Tiket: takik dan perforasi". Urutan isinya: nama, baris kecil lokasi dan jarak, peringatan bila ada, tag fasilitas, kutipan, tombol Lihat. Gambar 192px berjarak 8px dari tepi kertas dengan radius 4px dan keterangan "Ilustrasi, bukan foto" di kiri bawah. Di atas 1240px gambarnya memakai komposisi tegak 200 x 320, di bawahnya mendatar 400 x 240. Fasilitas yang ada ditulis sebagai tag berwarna per jenis (lihat "Fasilitas"): radius 4px, padding 0 8px, .82rem, baris 24px, jarak 4px.
 - **Kutipan di tiket:** deskripsi pantai, bila ada, dipotong tiga baris dengan nomor sumber di kanannya. Tidak tampil di 640px ke bawah.
 - **Panel filter:** kertas putih bergaris 1px #e4ddcf, padding 16px 24px 0. Kelompok dipisah garis putus-putus, dan tombol hapus menempel di bawah.
+- **Kelompok harga di filter:** berjudul "Harga tiket masuk", pilihannya "Gratis", "< Rp 10.000", "Rp 10.000 - Rp 20.000", "> Rp 20.000", dan "Belum diketahui", dengan spasi tak terputus setelah `Rp`.
 - **Hasil kosong:** kotak putih dengan garis putus-putus 2px, padding 40px 24px, berisi saran dan tombol hapus filter.
 
 ### Tabel
@@ -424,10 +484,10 @@ Kertas putih beradius 8px bergaris 1px #e4ddcf, sel 8px 16px, kepala berlatar pa
 Kepala halaman transparan di atas hero: logo tiket kecil dengan nama situs dan dua tautan tinta berat 600, "Cari pantai" dan "Sumber", yang digarisbawahi saat hover atau aktif. Di 640px ke bawah hanya satu yang tampil: "Sumber" di beranda, "Cari pantai" di halaman Sumber. Tautan lompat ke pencarian muncul saat difokus.
 
 ### Peta
-Peta Leaflet 2D, radius 8px. Daratan pasir (#f4ead6) digambar dari data tertanam. Ubin OpenStreetMap dimuat di atasnya bila halaman dibuka lewat server, bukan lewat `file://`. Titik 15px: biru penuh (#0f7fa3) untuk kecamatan dari sumber web, cincin putih dengan garis laut dalam 4px untuk yang belum dicek, dan abu untuk yang belum terverifikasi. Hover dan fokus membesarkan titik 1.45 kali. Keterangan bentuk titik selalu tampil di bawah peta.
+Peta Leaflet 2D, radius 8px. Daratan pasir (#f4ead6) digambar dari data tertanam. Peta diperbesar dengan scroll mouse atau tombol Perbesar dan Perkecil di kiri bawah (langkah zoom .5, maksimum 18, tidak bisa lebih jauh dari tampilan awal). Nama kecamatan dan empat pantai acuan tertulis di atas peta dengan halo putih. Ubin OpenStreetMap dimuat di atasnya bila halaman dibuka lewat server, bukan lewat `file://`. Titik 15px: biru penuh (#0f7fa3) untuk kecamatan dari sumber web, cincin putih dengan garis laut dalam 4px untuk yang belum dicek, dan abu untuk yang belum terverifikasi. Hover dan fokus membesarkan titik 1.45 kali. Keterangan bentuk titik selalu tampil di bawah peta.
 
 ### Panel detail
-Dialog yang masuk dari kanan selama .5s dengan kurva `cubic-bezier(.16,1,.3,1)`. Bilah atas menempel dengan nomor tiket dan tombol tutup. Urutannya: gambar, nama, peringatan, harga, fasilitas, lokasi, cuaca, deskripsi, rating. Fasilitas memakai tiga ikon berbeda bentuk: centang penuh untuk ada, silang bergaris untuk tidak ada, dan lingkaran putus-putus untuk belum diketahui.
+Dialog yang masuk dari kanan selama .5s dengan kurva `cubic-bezier(.16,1,.3,1)`. Bilah atas menempel dengan nomor tiket dan tombol tutup. Urutannya: gambar, nama, peringatan, "Tentang pantai ini", "Harga tiket", fasilitas, lokasi, cuaca, rating. Fasilitas memakai tiga ikon berbeda bentuk: centang penuh untuk ada, silang bergaris untuk tidak ada, dan lingkaran putus-putus untuk belum diketahui.
 
 ### Halaman Sumber
 Berisi tabel semua sumber (nomor, media, tanggal terbit, pantai, tautan), catatan per pantai dalam baris yang bisa dibuka, serta lisensi dan merek. Kartu dan detail hanya memuat nomornya, dalam kotak pasir kecil setinggi 20px dengan area tekan yang lebih luas (kertas bila berada di dalam kotak peringatan). Menekan nomor membuka halaman ini dan menyorot barisnya dengan mint.
@@ -455,15 +515,16 @@ Setiap harga tersusun dari atas ke bawah: angka dengan satuan, badge "Perkiraan"
 Tulis "Rating belum tersedia" selama datanya kosong, tanpa angka dan tanpa bintang. Angka hanya boleh datang dari `data/rating.json`; berkas itu belum ada, dan halaman tidak memanggil API Google. Logo Google (66 x 24px) hanya menandai asal rating, tidak dipakai di tempat lain.
 
 ### Aturan peringatan
-- **Di kartu:** ikon segitiga tinta selebar 20px dengan tanda seru putih dan satu kalimat pendek berat 700, di bawah lokasi.
-- **Di detail:** kotak pasir dengan garis tinta 2px, radius 8px, padding 16px, dan ikon 24px. Letaknya di antara nama pantai dan harga.
+- **Jenis:** larangan (latar #b3261e, teks putih) bila teksnya memuat "terlarang", "dilarang", "larangan", atau "tidak dibuka untuk umum"; selain itu hati-hati (latar #ffd54a, teks #17303a).
+- **Di kartu:** kotak berwarna jenisnya, radius 4px, padding 8px, ikon segitiga 20 x 24px berwarna teks dengan tanda seru sewarna latar, dan satu kalimat pendek berat 700, di bawah lokasi.
+- **Di detail:** kotak berwarna jenisnya tanpa garis tepi, radius 8px, padding 16px, ikon 24px, dan tautan mengikuti warna teks. Letaknya di antara nama pantai dan "Tentang pantai ini".
 - **Isi:** judul pendek, lalu teks yang bersandar pada sumber, lalu nomor sumbernya.
 - **Batas:** peringatan hanya untuk larangan atau bahaya yang disebut sumber. Jangan memakai kotak ini untuk data kosong, promosi, atau catatan umum.
 
 ### Aturan kecamatan
 Ada tiga keadaan:
 - **Dari sumber web:** "Kecamatan" dan namanya, titik biru penuh.
-- **Belum dicek:** nama kecamatan dengan keterangan "menurut sumber, belum dicek", titik cincin. Berlaku untuk 19 pantai. Keterangan ini tampil di tabel lokasi, di bawah judul detail, dan di bagian lokasi detail; di kartu tiket ditulis pada baris sendiri, "Kecamatan menurut sumber, belum dicek".
+- **Belum dicek:** nama kecamatan dengan keterangan "menurut sumber, belum dicek", titik cincin. Berlaku untuk 19 pantai. Keterangan ini tampil di tabel lokasi, di bawah judul detail, dan di bagian lokasi detail; di kartu tiket ditulis pada baris sendiri (13px), "Kecamatan menurut sumber, belum dicek".
 - **Belum terverifikasi:** "Kecamatan belum terverifikasi" tanpa tebakan nama, titik abu.
 
 ### Gerak
@@ -477,7 +538,9 @@ Ada tiga keadaan:
 Perbedaan antara kontrak, aturan, dan build. Bukan aturan untuk ditiru.
 - Kontrak menyebut filter rating. Build tidak punya filter itu karena datanya kosong.
 - Kontrak masih menyebut palet lama: latar #e6f3f6, tinta #0b2a36, aksen #0f7fa3, dan oranye #ff7a2f. Build memakai palet di atas. Dari empat warna itu hanya #0f7fa3 (titik peta dan ilustrasi) dan #0b2a36 (lambung perahu di ilustrasi) yang masih ada.
-- Kontrak membatasi oranye untuk tombol Lihat dan penanda perhatian. Di build, karang juga dipakai tombol Cari pantai dan Tampilkan, sedangkan peringatan memakai tinta di atas pasir.
+- Kontrak membatasi oranye untuk tombol Lihat dan penanda perhatian. Di build, karang juga dipakai tombol Cari pantai, Tampilkan, dan tag Warung, sedangkan peringatan memakai merah atau kuning.
+- Larangan dan hati-hati berikon sama dan tanpa label jenis; pembedanya hanya warna dan isi kalimat.
+- `build_tiket.js` belum memeriksa kontras pasangan peringatan dan sebagian tag fasilitas.
 - Logo Google tampil di bagian rating walaupun belum ada rating.
 - BMKG ditulis sebagai teks; logonya tidak ada.
 
@@ -490,13 +553,16 @@ Perbedaan antara kontrak, aturan, dan build. Bukan aturan untuk ditiru.
 - **Do** buat takik dengan masker dan bayangan dengan `drop-shadow` pada pembungkusnya.
 - **Do** pakai teks tinta tombol (#0e2229) di atas karang (#e86f3c).
 - **Do** pakai mint (#d9ece7) untuk keadaan aktif dan hover, disertai tanda lain seperti huruf tebal, garis, atau centang untuk yang aktif.
+- **Do** tulis nama fasilitas di setiap tag; warna tidak boleh berdiri sendiri.
 - **Do** beri keterangan ilustrasi pada setiap gambar pantai.
 - **Do** bedakan status dengan bentuk atau kata, bukan hanya warna.
 - **Do** sebut desa, "Bukan titik pantai", dan waktu pengambilan pada setiap prakiraan cuaca.
 - **Do** pertahankan kredit dan lisensi SIL OFL 1.1 untuk Familjen Grotesk.
 
 ### Don't:
-- **Don't** pakai karang (#e86f3c) untuk tombol selain Cari pantai, Lihat, dan Tampilkan, untuk peringatan, atau sebagai hiasan antarmuka.
+- **Don't** pakai karang (#e86f3c) untuk tombol selain Cari pantai, Lihat, dan Tampilkan, untuk peringatan, atau sebagai hiasan antarmuka (tag Warung satu-satunya pengecualian).
+- **Don't** pakai merah (#b3261e) atau kuning (#ffd54a) di luar peringatan.
+- **Don't** tukar atau ulang warna fasilitas; satu jenis satu warna.
 - **Don't** pakai laut dalam (#0c5366) sebagai latar bidang besar; warnanya untuk judul, ikon, tautan, dan garis.
 - **Don't** ganti data kosong dengan "Gratis", "Rp 0", atau tanda hubung.
 - **Don't** hapus "menurut sumber, belum dicek" dari kartu, tabel lokasi, dan detail.
