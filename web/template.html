@@ -1092,13 +1092,8 @@ $$('[data-gulir]').forEach(a=>a.onclick=e=>{
   e.preventDefault(); const t=$(a.hash); gulirKe(t,true); fokusJudul(t);
 });
 const keAtas=$('.ke-atas');
-/* Di layar lebar tombol berada di luar kolom isi. Di layar yang lebih sempit tombol hanya muncul saat menggulir ke atas, supaya tidak menutupi isi. */
-let yLalu=0;
-addEventListener('scroll',()=>{
-  const y=scrollY, lebar=innerWidth>=1424;
-  if(!lebar&&Math.abs(y-yLalu)<4&&y>innerHeight) return;
-  keAtas.classList.toggle('tampak',y>innerHeight&&(lebar||y<yLalu)); yLalu=y;
-},{passive:true});
+/* Tombol muncul setelah layar pertama terlewati. */
+addEventListener('scroll',()=>keAtas.classList.toggle('tampak',scrollY>innerHeight),{passive:true});
 keAtas.onclick=()=>{gulirKe(0,true);(akar.classList.contains('di-sumber')?$('#judul-sumber'):$('.merek')).focus({preventScroll:true})};
 
 $('#palem-akhir').innerHTML=palem(96,528,1.9,1)+palem(168,544,1.45,1)+palem(1330,520,1.7,-1);

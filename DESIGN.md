@@ -391,7 +391,6 @@ Irama jarak berkelipatan 8px (8, 16, 24, 32), dengan 4px hanya di dalam kelompok
 Perataan mengikuti kolom tetap: label harga 120px, isi mulai di garis yang sama pada setiap baris, dan nomor sumber selalu di awal baris tanggal. Angka jarak, suhu, dan kelembapan di tabel rata kanan.
 
 Titik ubah yang dipakai:
-- **1424px ke atas:** tombol ke atas tetap tampil setelah satu layar, karena letaknya di luar kolom isi.
 - **1240px sampai 861px:** kolom filter 264px, fasilitas satu kolom, sobekan 352px, gambar tiket pindah ke atas isi dan memakai komposisi mendatar.
 - **860px ke bawah:** satu kolom; filter menjadi tombol menempel yang membuka panel; peta 288px; baris filter naik ke 44px.
 - **640px ke bawah:** sobekan pindah ke bawah badan, kutipan deskripsi di kartu disembunyikan, tombol Lihat selebar kartu setinggi 48px, tabel lokasi dan tabel sumber menjadi baris bertumpuk.
@@ -453,7 +452,7 @@ Tegas dan mudah ditekan, dengan huruf judul tebal. Semua beradius 8px.
 - **Tampilkan** (di panel filter mobile): karang selebar panel, tinggi minimum 48px, menyebut jumlah hasil.
 - **Garis** (hapus filter, tutup, kembali): garis tinta 1.5px, tinggi minimum 40px. Hover berlatar mint, teksnya tetap tinta. Nonaktif: garis #e4ddcf dan teks #465a61.
 - **Tautan** (Buka halaman Sumber, Baca catatan lengkap, lompatan di halaman Sumber): garis dan teks laut dalam 1.5px, tinggi minimum 40px, padding 0 16px; hover berlatar mint.
-- **Ke atas:** kotak kertas 48px bergaris tinta 1.5px dengan ikon panah 20px, 24px dari sudut kanan bawah (16px di mobile). Hover mint. Muncul setelah satu layar. Di bawah 1424px hanya muncul saat menggulir ke atas, supaya tidak menutupi isi. Hilang saat filter mobile terbuka.
+- **Ke atas:** kotak kertas 48px bergaris tinta 1.5px dengan ikon panah 20px, 24px dari sudut kanan bawah (16px di mobile). Hover mint. Muncul setelah satu layar. Hilang saat filter mobile terbuka.
 - **Fokus:** garis luar laut dalam 3px berjarak 2px, dilingkari mint selebar 8px, supaya terlihat di atas kertas maupun karang. Berlaku untuk semua elemen; pengalih tampilan memakai garis ke dalam 6px tanpa lingkaran mint.
 
 ### Pengalih tampilan
