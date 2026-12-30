@@ -1,28 +1,28 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T05:02:29.613Z",
+  "generatedAt": "2026-12-30T05:26:22.913Z",
   "title": "Design System: Tiket Pantai Malang Selatan",
   "extensions": {
     "colorMeta": {
-      "laut-muda": {
+      "buih": {
         "role": "neutral",
-        "displayName": "Laut Muda",
-        "canonical": "#e6f3f6",
+        "displayName": "Buih",
+        "canonical": "#fbfaf6",
         "tonalRamp": [
-          "oklch(15% 0.009 213)",
-          "oklch(26% 0.014 213)",
-          "oklch(38% 0.018 213)",
-          "oklch(50% 0.020 213)",
-          "oklch(62% 0.020 213)",
-          "oklch(74% 0.017 213)",
-          "oklch(85% 0.011 213)",
-          "oklch(95% 0.005 213)"
+          "oklch(15% 0.002 95)",
+          "oklch(26% 0.004 95)",
+          "oklch(38% 0.005 95)",
+          "oklch(50% 0.005 95)",
+          "oklch(62% 0.005 95)",
+          "oklch(74% 0.005 95)",
+          "oklch(85% 0.003 95)",
+          "oklch(95% 0.001 95)"
         ]
       },
       "kertas": {
         "role": "neutral",
         "displayName": "Kertas",
-        "canonical": "#fff",
+        "canonical": "#ffffff",
         "tonalRamp": [
           "oklch(15% 0.000 0)",
           "oklch(26% 0.000 0)",
@@ -34,39 +34,144 @@
           "oklch(95% 0.000 0)"
         ]
       },
-      "navy": {
+      "pasir": {
         "role": "neutral",
-        "displayName": "Tinta Navy",
-        "canonical": "#0b2a36",
+        "displayName": "Pasir",
+        "canonical": "#f4ead6",
         "tonalRamp": [
-          "oklch(15% 0.019 227)",
-          "oklch(26% 0.029 227)",
-          "oklch(38% 0.038 227)",
-          "oklch(50% 0.042 227)",
-          "oklch(62% 0.042 227)",
-          "oklch(74% 0.036 227)",
-          "oklch(85% 0.023 227)",
-          "oklch(95% 0.011 227)"
+          "oklch(15% 0.013 85)",
+          "oklch(26% 0.020 85)",
+          "oklch(38% 0.026 85)",
+          "oklch(50% 0.029 85)",
+          "oklch(62% 0.029 85)",
+          "oklch(74% 0.024 85)",
+          "oklch(85% 0.016 85)",
+          "oklch(95% 0.007 85)"
         ]
       },
-      "navy-2": {
-        "role": "neutral",
-        "displayName": "Navy Lembut",
-        "canonical": "#3c5a66",
+      "mint": {
+        "role": "tertiary",
+        "displayName": "Mint",
+        "canonical": "#d9ece7",
         "tonalRamp": [
-          "oklch(15% 0.018 225)",
-          "oklch(26% 0.028 225)",
-          "oklch(38% 0.036 225)",
-          "oklch(50% 0.040 225)",
-          "oklch(62% 0.040 225)",
-          "oklch(74% 0.034 225)",
-          "oklch(85% 0.022 225)",
-          "oklch(95% 0.010 225)"
+          "oklch(15% 0.010 178)",
+          "oklch(26% 0.015 178)",
+          "oklch(38% 0.019 178)",
+          "oklch(50% 0.021 178)",
+          "oklch(62% 0.021 178)",
+          "oklch(74% 0.018 178)",
+          "oklch(85% 0.012 178)",
+          "oklch(95% 0.005 178)"
+        ]
+      },
+      "garis": {
+        "role": "neutral",
+        "displayName": "Garis",
+        "canonical": "#e4ddcf",
+        "tonalRamp": [
+          "oklch(15% 0.009 85)",
+          "oklch(26% 0.014 85)",
+          "oklch(38% 0.018 85)",
+          "oklch(50% 0.020 85)",
+          "oklch(62% 0.020 85)",
+          "oklch(74% 0.017 85)",
+          "oklch(85% 0.011 85)",
+          "oklch(95% 0.005 85)"
+        ]
+      },
+      "perforasi": {
+        "role": "neutral",
+        "displayName": "Perforasi",
+        "canonical": "#cbbfa8",
+        "tonalRamp": [
+          "oklch(15% 0.015 84)",
+          "oklch(26% 0.024 84)",
+          "oklch(38% 0.031 84)",
+          "oklch(50% 0.034 84)",
+          "oklch(62% 0.034 84)",
+          "oklch(74% 0.029 84)",
+          "oklch(85% 0.019 84)",
+          "oklch(95% 0.009 84)"
+        ]
+      },
+      "tinta": {
+        "role": "neutral",
+        "displayName": "Tinta",
+        "canonical": "#17303a",
+        "tonalRamp": [
+          "oklch(15% 0.016 226)",
+          "oklch(26% 0.025 226)",
+          "oklch(38% 0.032 226)",
+          "oklch(50% 0.036 226)",
+          "oklch(62% 0.036 226)",
+          "oklch(74% 0.031 226)",
+          "oklch(85% 0.020 226)",
+          "oklch(95% 0.009 226)"
+        ]
+      },
+      "tinta-2": {
+        "role": "neutral",
+        "displayName": "Tinta Lembut",
+        "canonical": "#465a61",
+        "tonalRamp": [
+          "oklch(15% 0.012 221)",
+          "oklch(26% 0.019 221)",
+          "oklch(38% 0.024 221)",
+          "oklch(50% 0.027 221)",
+          "oklch(62% 0.027 221)",
+          "oklch(74% 0.023 221)",
+          "oklch(85% 0.015 221)",
+          "oklch(95% 0.007 221)"
         ]
       },
       "laut": {
         "role": "primary",
-        "displayName": "Biru Laut",
+        "displayName": "Laut Dalam",
+        "canonical": "#0c5366",
+        "tonalRamp": [
+          "oklch(15% 0.032 221)",
+          "oklch(26% 0.050 221)",
+          "oklch(38% 0.064 221)",
+          "oklch(50% 0.071 221)",
+          "oklch(62% 0.071 221)",
+          "oklch(74% 0.061 221)",
+          "oklch(85% 0.039 221)",
+          "oklch(95% 0.018 221)"
+        ]
+      },
+      "karang": {
+        "role": "secondary",
+        "displayName": "Karang",
+        "canonical": "#e86f3c",
+        "tonalRamp": [
+          "oklch(15% 0.074 42)",
+          "oklch(26% 0.115 42)",
+          "oklch(38% 0.147 42)",
+          "oklch(50% 0.164 42)",
+          "oklch(62% 0.164 42)",
+          "oklch(74% 0.139 42)",
+          "oklch(85% 0.090 42)",
+          "oklch(95% 0.041 42)"
+        ]
+      },
+      "tinta-tombol": {
+        "role": "neutral",
+        "displayName": "Tinta Tombol",
+        "canonical": "#0e2229",
+        "tonalRamp": [
+          "oklch(15% 0.013 223)",
+          "oklch(26% 0.020 223)",
+          "oklch(38% 0.026 223)",
+          "oklch(50% 0.029 223)",
+          "oklch(62% 0.029 223)",
+          "oklch(74% 0.025 223)",
+          "oklch(85% 0.016 223)",
+          "oklch(95% 0.007 223)"
+        ]
+      },
+      "peta": {
+        "role": "neutral",
+        "displayName": "Biru Peta",
         "canonical": "#0f7fa3",
         "tonalRamp": [
           "oklch(15% 0.047 227)",
@@ -77,51 +182,6 @@
           "oklch(74% 0.089 227)",
           "oklch(85% 0.057 227)",
           "oklch(95% 0.026 227)"
-        ]
-      },
-      "laut-tua": {
-        "role": "primary",
-        "displayName": "Biru Laut Tua",
-        "canonical": "#0a6381",
-        "tonalRamp": [
-          "oklch(15% 0.040 228)",
-          "oklch(26% 0.062 228)",
-          "oklch(38% 0.080 228)",
-          "oklch(50% 0.088 228)",
-          "oklch(62% 0.088 228)",
-          "oklch(74% 0.075 228)",
-          "oklch(85% 0.049 228)",
-          "oklch(95% 0.022 228)"
-        ]
-      },
-      "oranye": {
-        "role": "secondary",
-        "displayName": "Oranye Pelampung",
-        "canonical": "#ff7a2f",
-        "tonalRamp": [
-          "oklch(15% 0.072 46)",
-          "oklch(26% 0.112 46)",
-          "oklch(38% 0.144 46)",
-          "oklch(50% 0.160 46)",
-          "oklch(62% 0.160 46)",
-          "oklch(74% 0.136 46)",
-          "oklch(85% 0.088 46)",
-          "oklch(95% 0.040 46)"
-        ]
-      },
-      "garis": {
-        "role": "neutral",
-        "displayName": "Garis Perforasi",
-        "canonical": "#b5d3dc",
-        "tonalRamp": [
-          "oklch(15% 0.015 218)",
-          "oklch(26% 0.024 218)",
-          "oklch(38% 0.031 218)",
-          "oklch(50% 0.034 218)",
-          "oklch(62% 0.034 218)",
-          "oklch(74% 0.029 218)",
-          "oklch(85% 0.019 218)",
-          "oklch(95% 0.009 218)"
         ]
       },
       "abu": {
@@ -139,124 +199,19 @@
           "oklch(95% 0.005 227)"
         ]
       },
-      "oranye-sorot": {
+      "karang-sorot": {
         "role": "secondary",
-        "displayName": "Oranye Sorot",
-        "canonical": "#ff9155",
+        "displayName": "Karang Sorot",
+        "canonical": "#f08557",
         "tonalRamp": [
-          "oklch(15% 0.069 48)",
-          "oklch(26% 0.107 48)",
-          "oklch(38% 0.137 48)",
-          "oklch(50% 0.152 48)",
-          "oklch(62% 0.152 48)",
-          "oklch(74% 0.130 48)",
-          "oklch(85% 0.084 48)",
-          "oklch(95% 0.038 48)"
-        ]
-      },
-      "tanda-perkiraan": {
-        "role": "secondary",
-        "displayName": "Kertas Cap",
-        "canonical": "#ffe9dc",
-        "tonalRamp": [
-          "oklch(15% 0.013 53)",
-          "oklch(26% 0.021 53)",
-          "oklch(38% 0.027 53)",
-          "oklch(50% 0.030 53)",
-          "oklch(62% 0.030 53)",
-          "oklch(74% 0.025 53)",
-          "oklch(85% 0.016 53)",
-          "oklch(95% 0.007 53)"
-        ]
-      },
-      "latar-peringatan": {
-        "role": "secondary",
-        "displayName": "Kertas Peringatan",
-        "canonical": "#fff1e8",
-        "tonalRamp": [
-          "oklch(15% 0.009 55)",
-          "oklch(26% 0.014 55)",
-          "oklch(38% 0.018 55)",
-          "oklch(50% 0.020 55)",
-          "oklch(62% 0.020 55)",
-          "oklch(74% 0.017 55)",
-          "oklch(85% 0.011 55)",
-          "oklch(95% 0.005 55)"
-        ]
-      },
-      "teks-pengantar": {
-        "role": "neutral",
-        "displayName": "Navy Pengantar",
-        "canonical": "#234450",
-        "tonalRamp": [
-          "oklch(15% 0.020 224)",
-          "oklch(26% 0.031 224)",
-          "oklch(38% 0.039 224)",
-          "oklch(50% 0.044 224)",
-          "oklch(62% 0.044 224)",
-          "oklch(74% 0.037 224)",
-          "oklch(85% 0.024 224)",
-          "oklch(95% 0.011 224)"
-        ]
-      },
-      "teks-nihil": {
-        "role": "neutral",
-        "displayName": "Abu Nihil",
-        "canonical": "#52666f",
-        "tonalRamp": [
-          "oklch(15% 0.013 227)",
-          "oklch(26% 0.020 227)",
-          "oklch(38% 0.025 227)",
-          "oklch(50% 0.028 227)",
-          "oklch(62% 0.028 227)",
-          "oklch(74% 0.024 227)",
-          "oklch(85% 0.015 227)",
-          "oklch(95% 0.007 227)"
-        ]
-      },
-      "garis-baris": {
-        "role": "neutral",
-        "displayName": "Garis Baris",
-        "canonical": "#dcebf0",
-        "tonalRamp": [
-          "oklch(15% 0.008 220)",
-          "oklch(26% 0.012 220)",
-          "oklch(38% 0.016 220)",
-          "oklch(50% 0.017 220)",
-          "oklch(62% 0.017 220)",
-          "oklch(74% 0.015 220)",
-          "oklch(85% 0.010 220)",
-          "oklch(95% 0.004 220)"
-        ]
-      },
-      "laut-sorot": {
-        "role": "neutral",
-        "displayName": "Laut Sorot",
-        "canonical": "#d3e8ee",
-        "tonalRamp": [
-          "oklch(15% 0.011 217)",
-          "oklch(26% 0.017 217)",
-          "oklch(38% 0.021 217)",
-          "oklch(50% 0.024 217)",
-          "oklch(62% 0.024 217)",
-          "oklch(74% 0.020 217)",
-          "oklch(85% 0.013 217)",
-          "oklch(95% 0.006 217)"
-        ]
-      },
-      "garis-3d": {
-        "role": "neutral",
-        "displayName": "Garis Perforasi 3D",
-        "canonical": "#a9ccd7",
-        "tonalRamp": [
-          "oklch(15% 0.018 219)",
-          "oklch(26% 0.028 219)",
-          "oklch(38% 0.036 219)",
-          "oklch(50% 0.040 219)",
-          "oklch(62% 0.040 219)",
-          "oklch(74% 0.034 219)",
-          "oklch(85% 0.022 219)",
-          "oklch(95% 0.010 219)"
+          "oklch(15% 0.065 43)",
+          "oklch(26% 0.101 43)",
+          "oklch(38% 0.130 43)",
+          "oklch(50% 0.145 43)",
+          "oklch(62% 0.145 43)",
+          "oklch(74% 0.123 43)",
+          "oklch(85% 0.080 43)",
+          "oklch(95% 0.036 43)"
         ]
       }
     },
@@ -311,7 +266,7 @@
       },
       "kepala-tabel": {
         "displayName": "Kepala tabel",
-        "purpose": "Judul kolom tabel."
+        "purpose": "Judul kolom tabel di atas pasir."
       },
       "label-tiket": {
         "displayName": "Label tiket",
@@ -340,42 +295,51 @@
       "nomor-sumber": {
         "displayName": "Nomor sumber",
         "purpose": "Angka kecil yang menuju halaman Sumber."
+      },
+      "keterangan": {
+        "displayName": "Keterangan",
+        "purpose": "Tag, jumlah di filter, dan baris kecil di tabel."
       }
     },
     "shadows": [
       {
         "name": "tiket-diam",
-        "value": "drop-shadow(0 5px 9px rgba(11,42,54,.1))",
+        "value": "drop-shadow(0 1px 1px rgba(74,56,24,.16)) drop-shadow(0 6px 10px rgba(74,56,24,.1))",
         "purpose": "filter pada pembungkus tiket."
       },
       {
         "name": "tiket-terangkat",
-        "value": "drop-shadow(0 12px 18px rgba(11,42,54,.17))",
+        "value": "drop-shadow(0 1px 1px rgba(74,56,24,.18)) drop-shadow(0 12px 18px rgba(74,56,24,.17))",
         "purpose": "filter saat hover tiket."
       },
       {
+        "name": "lembar-detail",
+        "value": "drop-shadow(0 1px 1px rgba(74,56,24,.16)) drop-shadow(0 4px 8px rgba(74,56,24,.08))",
+        "purpose": "filter tiga lembar harga di panel detail."
+      },
+      {
         "name": "tiket-cadangan",
-        "value": "drop-shadow(0 12px 16px rgba(11,42,54,.16))",
+        "value": "drop-shadow(0 12px 16px rgba(14,34,41,.16))",
         "purpose": "filter tiket statis tanpa WebGL."
       },
       {
         "name": "titik-peta",
-        "value": "0 2px 5px rgba(11,42,54,.4)",
+        "value": "0 2px 5px rgba(14,34,41,.4)",
         "purpose": "Penanda pantai."
       },
       {
         "name": "tooltip-peta",
-        "value": "0 4px 12px rgba(11,42,54,.2)",
+        "value": "0 4px 12px rgba(14,34,41,.2)",
         "purpose": "Tooltip Leaflet."
       },
       {
         "name": "panel-melayang",
-        "value": "0 16px 40px rgba(11,42,54,.25)",
+        "value": "0 16px 40px rgba(14,34,41,.25)",
         "purpose": "Panel filter terbuka di mobile."
       },
       {
         "name": "tombol-ke-atas",
-        "value": "0 8px 24px rgba(11,42,54,.28)",
+        "value": "0 8px 24px rgba(14,34,41,.28)",
         "purpose": "Tombol ke atas yang melayang."
       }
     ],
@@ -465,15 +429,15 @@
       "refersTo": "tombol-utama",
       "description": "Ajakan utama di hero yang menggulir ke pencarian.",
       "html": "<a class=\"ds-utama\" href=\"#cari\">Cari pantai <svg viewBox=\"0 0 18 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" aria-hidden=\"true\"><path d=\"M9 2v13M3.5 9.5L9 15l5.5-5.5\"/></svg></a>",
-      "css": ".ds-utama{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 24px;background:var(--laut);color:#fff;font:700 1.08rem/1.55 var(--judul);text-decoration:none;border-radius:8px;transition:background .2s,transform .5s var(--keluar)}.ds-utama svg{width:18px;height:18px}.ds-utama:hover{background:var(--laut-tua);transform:translateY(-2px)}.ds-utama:active{transform:none}.ds-utama:focus-visible{outline:3px solid var(--navy);outline-offset:3px}"
+      "css": ".ds-utama{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 24px;background:var(--karang);color:var(--tinta-tombol);font:700 1.08rem/1.55 var(--judul);text-decoration:none;border-radius:8px;transition:background .2s,transform .5s var(--keluar)}.ds-utama svg{width:18px;height:18px}.ds-utama:hover{background:#f08557;transform:translateY(-2px)}.ds-utama:active{transform:none}.ds-utama:focus-visible{outline:3px solid var(--laut);outline-offset:2px;border-radius:8px;box-shadow:0 0 0 8px var(--mint)}"
     },
     {
       "name": "Tombol Lihat",
       "kind": "button",
       "refersTo": "tombol-lihat",
-      "description": "Membuka detail satu tiket. Satu-satunya tombol oranye.",
+      "description": "Membuka detail satu tiket.",
       "html": "<button type=\"button\" class=\"ds-lihat\">Lihat</button>",
-      "css": ".ds-lihat{min-height:40px;padding:0 24px;background:var(--oranye);color:var(--navy);border:0;border-radius:8px;font:700 1rem/1.55 var(--judul);cursor:pointer;transition:background .2s,transform .5s var(--keluar)}.ds-lihat:hover{background:#ff9155;transform:translateY(-1px)}.ds-lihat:active{transform:none}.ds-lihat:focus-visible{outline:3px solid var(--navy);outline-offset:3px}"
+      "css": ".ds-lihat{min-height:40px;padding:0 24px;background:var(--karang);color:var(--tinta-tombol);border:0;border-radius:8px;font:700 1rem/1.55 var(--judul);cursor:pointer;transition:background .2s,transform .5s var(--keluar)}.ds-lihat:hover{background:#f08557;transform:translateY(-1px)}.ds-lihat:active{transform:none}.ds-lihat:focus-visible{outline:3px solid var(--laut);outline-offset:2px;border-radius:8px;box-shadow:0 0 0 8px var(--mint)}"
     },
     {
       "name": "Tombol Garis",
@@ -481,7 +445,7 @@
       "refersTo": "tombol-garis",
       "description": "Aksi sekunder: hapus filter, tutup detail, dan kembali.",
       "html": "<button type=\"button\" class=\"ds-garis\">Hapus semua filter</button>",
-      "css": ".ds-garis{min-height:40px;padding:0 16px;background:none;color:var(--navy);border:1.5px solid var(--navy);border-radius:8px;font:700 1rem/1.55 var(--judul);cursor:pointer}.ds-garis:hover:not(:disabled),.ds-garis:active:not(:disabled){background:var(--navy);color:#fff}.ds-garis:disabled{border-color:var(--garis);color:#52666f;cursor:default}.ds-garis:focus-visible{outline:3px solid var(--navy);outline-offset:3px}"
+      "css": ".ds-garis{min-height:40px;padding:0 16px;background:none;color:var(--tinta);border:1.5px solid var(--tinta);border-radius:8px;font:700 1rem/1.55 var(--judul);cursor:pointer}.ds-garis:hover:not(:disabled),.ds-garis:active:not(:disabled){background:var(--mint)}.ds-garis:disabled{border-color:var(--garis);color:var(--tinta-2);cursor:default}.ds-garis:focus-visible{outline:3px solid var(--laut);outline-offset:2px;border-radius:8px;box-shadow:0 0 0 8px var(--mint)}"
     },
     {
       "name": "Tombol Ke Atas",
@@ -489,7 +453,7 @@
       "refersTo": "tombol-ke-atas",
       "description": "Tombol ikon melayang untuk kembali ke atas. Di halaman posisinya fixed di kanan bawah.",
       "html": "<button type=\"button\" class=\"ds-ke-atas\" aria-label=\"Kembali ke atas\"><svg viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" aria-hidden=\"true\"><path d=\"M8 14V2M2.5 7.5L8 2l5.5 5.5\"/></svg></button>",
-      "css": ".ds-ke-atas{display:grid;place-items:center;width:48px;height:48px;padding:0;background:var(--navy);color:#fff;border:0;border-radius:8px;box-shadow:0 8px 24px rgba(11,42,54,.28);cursor:pointer}.ds-ke-atas:hover,.ds-ke-atas:active{background:var(--laut-tua)}.ds-ke-atas svg{width:20px;height:20px}.ds-ke-atas:focus-visible{outline:3px solid var(--navy);outline-offset:3px}"
+      "css": ".ds-ke-atas{display:grid;place-items:center;box-sizing:border-box;width:48px;height:48px;padding:0;background:var(--kertas);color:var(--tinta);border:1.5px solid var(--tinta);border-radius:8px;box-shadow:0 8px 24px rgba(14,34,41,.28);cursor:pointer}.ds-ke-atas:hover,.ds-ke-atas:active{background:var(--mint)}.ds-ke-atas svg{width:20px;height:20px}.ds-ke-atas:focus-visible{outline:3px solid var(--laut);outline-offset:2px;border-radius:8px;box-shadow:0 0 0 8px var(--mint)}"
     },
     {
       "name": "Pengalih Tampilan",
@@ -497,22 +461,23 @@
       "refersTo": "pengalih-tampilan",
       "description": "Berpindah antara daftar tiket dan tabel lokasi.",
       "html": "<div class=\"ds-tampilan\" role=\"group\" aria-label=\"Tampilan hasil\"><button type=\"button\" aria-pressed=\"true\">Tiket</button><button type=\"button\" aria-pressed=\"false\">Tabel lokasi</button></div>",
-      "css": ".ds-tampilan{display:inline-grid;grid-template-columns:1fr 1fr;border:1.5px solid var(--navy);border-radius:8px;overflow:hidden}.ds-tampilan button{min-height:40px;padding:0 16px;border:0;background:none;color:var(--navy);font:700 1rem/1.55 var(--judul);cursor:pointer}.ds-tampilan button+button{border-left:1.5px solid var(--navy)}.ds-tampilan [aria-pressed=false]:hover,.ds-tampilan [aria-pressed=false]:active{background:#d3e8ee}.ds-tampilan [aria-pressed=true]{background:var(--navy);color:#fff}.ds-tampilan button:focus-visible{outline:3px solid var(--navy);outline-offset:-6px}.ds-tampilan [aria-pressed=true]:focus-visible{outline-color:#fff}"
+      "css": ".ds-tampilan{display:inline-grid;grid-template-columns:1fr 1fr;border:1.5px solid var(--tinta);border-radius:8px;overflow:hidden}.ds-tampilan button{min-height:40px;padding:0 16px;border:0;background:var(--pasir);color:var(--tinta);font:700 1rem/1.55 var(--judul);cursor:pointer}.ds-tampilan button+button{border-left:1.5px solid var(--tinta)}.ds-tampilan [aria-pressed=false]:hover,.ds-tampilan [aria-pressed=false]:active{text-decoration:underline;text-underline-offset:.2em}.ds-tampilan [aria-pressed=true]{background:var(--mint);box-shadow:inset 0 -4px var(--laut)}.ds-tampilan button:focus-visible{outline:3px solid var(--laut);outline-offset:-6px;box-shadow:none}"
     },
     {
       "name": "Baris Filter",
       "kind": "input",
       "description": "Kotak centang bawaan dengan nama dan jumlah pantai.",
       "html": "<label class=\"ds-filter\"><input type=\"checkbox\" checked><span>Bantur</span><small>14</small></label>",
-      "css": ".ds-filter{display:grid;grid-template-columns:16px minmax(0,1fr) auto;gap:8px;align-items:center;min-height:28px;font:400 .92rem/1.25 var(--isi);color:var(--navy);cursor:pointer}.ds-filter input{width:16px;height:16px;margin:0;accent-color:var(--laut);cursor:pointer}.ds-filter:hover span,.ds-filter:active span{text-decoration:underline;text-underline-offset:.2em}.ds-filter:has(:checked) span{font-weight:700}.ds-filter small{font-size:.82rem;color:var(--navy-2);font-variant-numeric:tabular-nums;text-align:right}.ds-filter input:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:4px}"
+      "css": ".ds-filter{display:grid;grid-template-columns:16px minmax(0,1fr) auto;gap:8px;align-items:center;min-height:28px;font:400 .92rem/1.25 var(--isi);color:var(--tinta);cursor:pointer}.ds-filter input{width:16px;height:16px;margin:0;accent-color:var(--laut);cursor:pointer}.ds-filter:hover span,.ds-filter:active span{text-decoration:underline;text-underline-offset:.2em}.ds-filter small{font-size:.82rem;color:var(--tinta-2);font-variant-numeric:tabular-nums;text-align:right}.ds-filter:has(:checked){background:var(--mint);box-shadow:0 0 0 4px var(--mint);border-radius:1px}.ds-filter:has(:checked) span{font-weight:700}.ds-filter:has(:checked) small{color:var(--tinta)}.ds-filter input:focus-visible{outline:3px solid var(--laut);outline-offset:2px;border-radius:4px;box-shadow:0 0 0 8px var(--mint)}",
+      "refersTo": "baris-filter-terpilih"
     },
     {
       "name": "Tiket Pantai",
       "kind": "card",
       "refersTo": "tiket",
       "description": "Komponen khas: badan dan sobekan dengan takik, perforasi, tepi bergerigi, dan susunan harga.",
-      "html": "<article class=\"ds-tiket\"><div class=\"ds-badan\"><h3>Nama pantai</h3><p>Kecamatan</p><p>Desa</p></div><div class=\"ds-sobekan\"><dl><div><dt><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 6.5h18v3.7a1.8 1.8 0 0 0 0 3.6v3.7H3v-3.7a1.8 1.8 0 0 0 0-3.6zM14.5 9v1.4M14.5 13.6V15\"/></svg>Masuk</dt><dd><b>Rp&nbsp;20.000 <em>/ orang</em></b><mark>Perkiraan</mark><span><a class=\"ds-rujuk\" href=\"#sumber\">12</a>Diterbitkan 12 April 2026</span></dd></div></dl><dl><div><dt><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M2.5 19.5h19M12 5.5L4 19.5M12 5.5l8 14M12 5.5l-1.3-2M12 5.5l1.3-2M12 11.5l-3.6 8M12 11.5l3.6 8\"/></svg>Berkemah</dt><dd class=\"ds-nihil\">Belum diketahui</dd></div></dl></div></article>",
-      "css": ".ds-tiket{--n:12px;display:grid;grid-template-columns:minmax(0,1fr) 384px;font:400 1rem/1.55 var(--isi);color:var(--navy);filter:drop-shadow(0 5px 9px rgba(11,42,54,.1));transition:filter .3s}.ds-tiket:hover{filter:drop-shadow(0 12px 18px rgba(11,42,54,.17))}.ds-badan{background:var(--kertas);padding:16px 24px;border-radius:8px 0 0 8px;-webkit-mask:radial-gradient(circle var(--n) at 100% 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle var(--n) at 100% 100%,#0000 97%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle var(--n) at 100% 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle var(--n) at 100% 100%,#0000 97%,#000) bottom/100% 51% no-repeat}.ds-badan h3{margin:0 0 4px;font:700 1.4rem/28px var(--judul);letter-spacing:-.022em}.ds-badan p{margin:0;font-size:.92rem;line-height:24px;color:var(--navy-2)}.ds-sobekan{position:relative;padding:8px 24px;background:var(--kertas);--m1:radial-gradient(circle var(--n) at 0 0,#0000 97%,#000);--m2:radial-gradient(circle var(--n) at 0 100%,#0000 97%,#000);--m3:radial-gradient(circle 4px at 100% 50%,#0000 92%,#000) 0 0/100% 13px round;-webkit-mask:var(--m1),var(--m2),var(--m3);-webkit-mask-composite:source-in;mask:var(--m1),var(--m2),var(--m3);mask-composite:intersect}.ds-sobekan::before{content:\"\";position:absolute;left:-1px;top:16px;bottom:16px;border-left:2px dashed var(--garis)}.ds-sobekan dl{display:grid;gap:8px;margin:0;padding-block:8px}.ds-sobekan dl+dl{border-top:1px solid #dcebf0}.ds-sobekan dl div{display:grid;grid-template-columns:120px minmax(0,1fr);column-gap:16px}.ds-sobekan dt{display:grid;grid-template-columns:20px minmax(0,1fr);gap:6px;align-items:center;align-self:start;min-height:24px;font:700 .8rem/16px var(--judul);letter-spacing:.02em;text-transform:uppercase;color:var(--laut-tua)}.ds-sobekan dt svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.ds-sobekan dd{display:grid;justify-items:start;margin:0}.ds-sobekan b{font:700 1.15rem/24px var(--judul);font-variant-numeric:tabular-nums}.ds-sobekan em{font:400 .92rem/24px var(--isi);color:var(--navy-2);white-space:nowrap}.ds-sobekan mark{margin-top:2px;padding:0 8px;border-radius:4px;background:#ffe9dc;color:var(--navy);font-size:.78rem;font-weight:600;line-height:20px}.ds-sobekan span{display:flex;align-items:center;gap:8px;min-height:24px;font-size:.8rem;line-height:20px;color:var(--navy-2);white-space:nowrap}.ds-sobekan .ds-nihil{color:#52666f;font-size:.94rem;line-height:24px}.ds-rujuk{display:inline-grid;place-items:center;box-sizing:border-box;min-width:24px;height:20px;padding:0 4px;border:1px solid var(--garis);border-radius:4px;background:#fff;color:var(--laut-tua);font:600 .75rem/1 var(--isi);font-variant-numeric:tabular-nums;text-decoration:none;vertical-align:2px}.ds-rujuk:hover,.ds-rujuk:active{background:var(--laut-tua);border-color:var(--laut-tua);color:#fff}.ds-rujuk:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:4px}"
+      "html": "<article class=\"ds-tiket\"><div class=\"ds-badan\"><h3>Nama pantai</h3><p>Kecamatan</p><p class=\"ds-belum\">Kecamatan menurut sumber, belum dicek</p><p>Desa</p></div><div class=\"ds-sobekan\"><dl><div><dt><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 6.5h18v3.7a1.8 1.8 0 0 0 0 3.6v3.7H3v-3.7a1.8 1.8 0 0 0 0-3.6zM14.5 9v1.4M14.5 13.6V15\"/></svg>Masuk</dt><dd><b>Rp&nbsp;20.000 <em>/ orang</em></b><mark>Perkiraan</mark><span><a class=\"ds-rujuk\" href=\"#sumber\">12</a>Diterbitkan 12 April 2026</span></dd></div></dl><dl><div><dt><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M2.5 19.5h19M12 5.5L4 19.5M12 5.5l8 14M12 5.5l-1.3-2M12 5.5l1.3-2M12 11.5l-3.6 8M12 11.5l3.6 8\"/></svg>Berkemah</dt><dd class=\"ds-nihil\">Belum diketahui</dd></div></dl></div></article>",
+      "css": ".ds-tiket{--n:12px;display:grid;grid-template-columns:minmax(0,1fr) 384px;font:400 1rem/1.55 var(--isi);color:var(--tinta);filter:drop-shadow(0 1px 1px rgba(74,56,24,.16)) drop-shadow(0 6px 10px rgba(74,56,24,.1));transition:filter .3s}.ds-tiket:hover{filter:drop-shadow(0 1px 1px rgba(74,56,24,.18)) drop-shadow(0 12px 18px rgba(74,56,24,.17))}.ds-badan{background:var(--kertas);padding:16px 24px;border-radius:8px 0 0 8px;-webkit-mask:radial-gradient(circle var(--n) at 100% 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle var(--n) at 100% 100%,#0000 97%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle var(--n) at 100% 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle var(--n) at 100% 100%,#0000 97%,#000) bottom/100% 51% no-repeat}.ds-badan h3{margin:0 0 4px;font:700 1.4rem/28px var(--judul);letter-spacing:-.022em}.ds-badan p{margin:0;font-size:.92rem;line-height:24px;color:var(--tinta-2)}.ds-sobekan{position:relative;padding:8px 24px;background:var(--kertas);--m1:radial-gradient(circle var(--n) at 0 0,#0000 97%,#000);--m2:radial-gradient(circle var(--n) at 0 100%,#0000 97%,#000);--m3:radial-gradient(circle 4px at 100% 50%,#0000 92%,#000) 0 0/100% 13px round;-webkit-mask:var(--m1),var(--m2),var(--m3);-webkit-mask-composite:source-in;mask:var(--m1),var(--m2),var(--m3);mask-composite:intersect}.ds-sobekan::before{content:\"\";position:absolute;left:-1px;top:16px;bottom:16px;border-left:2px dashed var(--perforasi)}.ds-sobekan dl{display:grid;gap:8px;margin:0;padding-block:8px}.ds-sobekan dl+dl{border-top:1px solid var(--garis)}.ds-sobekan dl div{display:grid;grid-template-columns:120px minmax(0,1fr);column-gap:16px}.ds-sobekan dt{display:grid;grid-template-columns:20px minmax(0,1fr);gap:6px;align-items:center;align-self:start;min-height:24px;font:700 .8rem/16px var(--judul);letter-spacing:.02em;text-transform:uppercase;color:var(--tinta-2)}.ds-sobekan dt svg{color:var(--laut);width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.ds-sobekan dd{display:grid;justify-items:start;margin:0}.ds-sobekan b{font:700 1.15rem/24px var(--judul);font-variant-numeric:tabular-nums}.ds-sobekan em{font:400 .92rem/24px var(--isi);color:var(--tinta-2);white-space:nowrap}.ds-sobekan mark{margin-top:2px;padding:0 7px;border:1.5px solid var(--karang);border-radius:4px;background:var(--pasir);color:var(--tinta);font-size:.78rem;font-weight:600;line-height:18px}.ds-sobekan span{display:flex;align-items:center;gap:8px;min-height:24px;font-size:.8rem;line-height:20px;color:var(--tinta-2);white-space:nowrap}.ds-sobekan .ds-nihil{color:var(--tinta-2);font-size:.94rem;line-height:24px}.ds-badan .ds-belum{margin-top:-2px;font-size:.82rem;line-height:20px}.ds-rujuk{display:inline-grid;place-items:center;box-sizing:border-box;min-width:24px;height:20px;padding:0 4px;border-radius:4px;background:var(--pasir);color:var(--tinta);font:600 .75rem/1 var(--isi);font-variant-numeric:tabular-nums;text-decoration:none;vertical-align:2px}.ds-rujuk:hover,.ds-rujuk:active{background:var(--mint)}.ds-rujuk:focus-visible{outline:3px solid var(--laut);outline-offset:2px;border-radius:4px;box-shadow:0 0 0 8px var(--mint)}"
     },
     {
       "name": "Tabel",
@@ -520,30 +485,30 @@
       "refersTo": "tabel",
       "description": "Tabel kertas untuk lokasi, cuaca, fakta, dan sumber.",
       "html": "<div class=\"ds-gulung\"><table class=\"ds-tabel\"><thead><tr><th scope=\"col\">Pantai</th><th scope=\"col\">Kecamatan</th><th scope=\"col\" class=\"ds-kanan\">Jarak</th></tr></thead><tbody><tr><th scope=\"row\"><button type=\"button\">Nama pantai</button></th><td>Nama kecamatan<small>menurut sumber, belum dicek</small></td><td class=\"ds-kanan\">48 km</td></tr></tbody></table></div>",
-      "css": ".ds-gulung{overflow-x:auto;background:var(--kertas);border-radius:8px;scrollbar-width:thin;scrollbar-color:var(--laut) #d3e8ee}.ds-tabel{width:100%;border-collapse:collapse;font:400 .92rem/24px var(--isi);color:var(--navy);font-variant-numeric:tabular-nums}.ds-tabel th,.ds-tabel td{padding:8px 16px;text-align:left;vertical-align:top;border-bottom:1px solid #dcebf0}.ds-tabel tr:last-child>*{border-bottom:0}.ds-tabel thead th{font:700 1rem/20px var(--judul);vertical-align:bottom;color:var(--laut-tua);border-bottom:2px solid var(--garis)}.ds-tabel tbody tr:hover>*{background:#f3f9fb}.ds-tabel small{display:block;font-size:.82rem;line-height:16px;color:var(--navy-2)}.ds-tabel .ds-kanan{text-align:right;white-space:nowrap}.ds-tabel button{padding:0;border:0;background:none;color:var(--laut-tua);font:700 .92rem/24px var(--judul);text-align:left;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;cursor:pointer}.ds-tabel button:active{color:var(--navy)}.ds-tabel button:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:4px}"
+      "css": ".ds-gulung{overflow-x:auto;background:var(--kertas);border:1px solid var(--garis);border-radius:8px;scrollbar-width:thin;scrollbar-color:var(--tinta-2) var(--pasir)}.ds-tabel{width:100%;border-collapse:collapse;font:400 .92rem/24px var(--isi);color:var(--tinta);font-variant-numeric:tabular-nums}.ds-tabel th,.ds-tabel td{padding:8px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--garis)}.ds-tabel tr:last-child>*{border-bottom:0}.ds-tabel thead th{background:var(--pasir);font:700 1rem/20px var(--judul);vertical-align:bottom;border-bottom:0}.ds-tabel tbody tr:hover>*{background:var(--buih)}.ds-tabel small{display:block;font-size:.82rem;line-height:16px;color:var(--tinta-2)}.ds-tabel .ds-kanan{text-align:right;white-space:nowrap}.ds-tabel button{padding:0;border:0;background:none;color:var(--laut);font:700 .92rem/24px var(--judul);text-align:left;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;cursor:pointer}.ds-tabel button:active{color:var(--tinta)}.ds-tabel button:focus-visible{outline:3px solid var(--laut);outline-offset:2px;border-radius:4px;box-shadow:0 0 0 8px var(--mint)}"
     },
     {
       "name": "Kotak Peringatan",
       "kind": "custom",
       "refersTo": "kotak-peringatan",
       "description": "Larangan atau bahaya yang disebut sumber.",
-      "html": "<div class=\"ds-awas\" role=\"note\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2.5L23 21.5H1z\" fill=\"#ff7a2f\" stroke=\"#0b2a36\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M12 9.5v5.5M12 17v2\" stroke=\"#0b2a36\" stroke-width=\"2.2\"/></svg><div><strong>Judul peringatan</strong><p>Teks peringatan dari sumber. <a class=\"ds-rujuk\" href=\"#sumber\">12</a></p></div></div>",
-      "css": ".ds-awas{display:grid;grid-template-columns:24px minmax(0,1fr);gap:16px;padding:16px;background:#fff1e8;border:2px solid var(--oranye);border-radius:8px;font:400 1rem/1.55 var(--isi);color:var(--navy)}.ds-awas svg{width:24px;height:24px}.ds-awas p{margin:0}.ds-rujuk{display:inline-grid;place-items:center;box-sizing:border-box;min-width:24px;height:20px;padding:0 4px;border:1px solid var(--garis);border-radius:4px;background:#fff;color:var(--laut-tua);font:600 .75rem/1 var(--isi);font-variant-numeric:tabular-nums;text-decoration:none;vertical-align:2px}.ds-rujuk:hover,.ds-rujuk:active{background:var(--laut-tua);border-color:var(--laut-tua);color:#fff}.ds-rujuk:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:4px}"
+      "html": "<div class=\"ds-awas\" role=\"note\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2.5L23 21.5H1z\" fill=\"#17303a\" stroke=\"#17303a\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M12 9.5v5.5M12 17v2\" stroke=\"#fff\" stroke-width=\"2.2\"/></svg><div><strong>Judul peringatan</strong><p>Teks peringatan dari sumber. <a class=\"ds-rujuk\" href=\"#sumber\">12</a></p></div></div>",
+      "css": ".ds-awas{display:grid;grid-template-columns:24px minmax(0,1fr);gap:16px;padding:16px;background:var(--pasir);border:2px solid var(--tinta);border-radius:8px;font:400 1rem/1.55 var(--isi);color:var(--tinta)}.ds-awas svg{width:24px;height:24px}.ds-awas p{margin:0}.ds-rujuk{display:inline-grid;place-items:center;box-sizing:border-box;min-width:24px;height:20px;padding:0 4px;border-radius:4px;background:var(--pasir);color:var(--tinta);font:600 .75rem/1 var(--isi);font-variant-numeric:tabular-nums;text-decoration:none;vertical-align:2px}.ds-rujuk:hover,.ds-rujuk:active{background:var(--mint)}.ds-rujuk:focus-visible{outline:3px solid var(--laut);outline-offset:2px;border-radius:4px;box-shadow:0 0 0 8px var(--mint)}.ds-awas .ds-rujuk{background:var(--kertas)}.ds-awas .ds-rujuk:hover,.ds-awas .ds-rujuk:active{background:var(--mint)}"
     },
     {
       "name": "Navigasi Kepala",
       "kind": "nav",
       "description": "Tautan transparan di atas hero.",
       "html": "<nav class=\"ds-nav\" aria-label=\"Navigasi utama\"><a href=\"#cari\">Cari pantai</a><a href=\"#sumber\">Sumber</a></nav>",
-      "css": ".ds-nav{display:flex;gap:clamp(14px,2.4vw,30px);font-family:var(--isi)}.ds-nav a{color:var(--navy);font-weight:600;text-decoration:none;padding-block:10px}.ds-nav a:hover,.ds-nav a:active{text-decoration:underline;text-decoration-thickness:2px}.ds-nav a:focus-visible{outline:3px solid var(--navy);outline-offset:3px}"
+      "css": ".ds-nav{display:flex;gap:clamp(14px,2.4vw,30px);font-family:var(--isi)}.ds-nav a{color:var(--tinta);font-weight:600;text-decoration:none;padding-block:10px}.ds-nav a:hover,.ds-nav a:active{text-decoration:underline;text-decoration-thickness:2px}.ds-nav a:focus-visible{outline:3px solid var(--laut);outline-offset:2px;border-radius:4px;box-shadow:0 0 0 8px var(--mint)}"
     }
   ],
   "narrative": {
     "northStar": "Loket di Tepi Laut",
-    "overview": "Antarmuka ini bekerja seperti loket: benda utamanya adalah selembar tiket kertas putih, dan semua yang lain melayani tiket itu. Latar biru laut pucat membuat kertas tampak sebagai benda, sementara takik, garis putus-putus, dan tepi bergerigi memberi tahu pembaca bahwa informasi terbagi menjadi bagian yang bisa disobek.\n\nSuasananya terang, siang hari, dan ramah. Ilustrasi pantai digambar sebagai bidang warna datar, ombak tersusun berlapis, dan huruf judul tebal memberi suara yang percaya diri. Kejujuran data ikut menjadi bagian visual: cap perkiraan, nomor sumber, tanggal terbit, dan kekosongan data masing-masing punya bentuk tetap. Rincian sumbernya dikumpulkan di satu halaman, supaya tiket tetap bersih.",
+    "overview": "Antarmuka ini bekerja seperti loket: benda utamanya adalah selembar tiket kertas putih, dan semua yang lain melayani tiket itu. Latar buih yang hangat dan hampir putih menjaga kertas tetap paling terang, sementara takik, garis putus-putus, dan tepi bergerigi memberi tahu pembaca bahwa informasi terbagi menjadi bagian yang bisa disobek.\n\nSuasananya terang, siang hari, dan ramah. Birunya laut tinggal di ilustrasi, hero, dan peta; antarmukanya sendiri berwarna kertas, pasir, dan tinta. Ilustrasi pantai digambar sebagai bidang warna datar, ombak tersusun berlapis, dan huruf judul tebal memberi suara yang percaya diri. Kejujuran data ikut menjadi bagian visual: cap perkiraan, nomor sumber, tanggal terbit, dan kekosongan data masing-masing punya bentuk tetap. Rincian sumbernya dikumpulkan di satu halaman, supaya tiket tetap bersih.",
     "keyCharacteristics": [
       "Tiket putih dengan takik setengah lingkaran, perforasi putus-putus, dan tepi luar bergerigi.",
-      "Latar biru laut terang, teks navy, satu aksen oranye yang dijatah ketat.",
+      "Latar buih hangat, teks tinta, judul laut dalam, mint untuk yang aktif, dan satu aksen karang yang dijatah ketat.",
       "Familjen Grotesk tebal untuk judul, tombol, label, dan harga; huruf sistem untuk isi.",
       "Ikon garis dan ilustrasi datar buatan sendiri; setiap gambar pantai diberi keterangan bahwa itu bukan foto.",
       "Data kosong ditulis apa adanya, tidak disembunyikan."
@@ -551,12 +516,12 @@
     "rules": [
       {
         "name": "Aturan Oranye Berjatah",
-        "body": "Oranye hanya berarti dua hal: buka tiket ini, atau berhati-hati. Uji: jika oranye pada layar bukan tombol Lihat, cap perkiraan, tanda peringatan, atau bagian ilustrasi, hapus.",
+        "body": "Oranye karang hanya berarti dua hal: langkah berikutnya, atau angka ini perkiraan. Uji: jika karang pada layar bukan tombol Cari pantai, Lihat, atau Tampilkan, dan bukan garis badge \"Perkiraan\", hapus.",
         "section": "colors"
       },
       {
         "name": "Aturan Tinta di Atas Oranye",
-        "body": "Teks di atas oranye selalu navy, tidak pernah putih.",
+        "body": "Teks di atas karang selalu Tinta Tombol, tidak pernah putih.",
         "section": "colors"
       },
       {
@@ -571,7 +536,7 @@
       },
       {
         "name": "Aturan Bayangan Navy",
-        "body": "Semua bayangan antarmuka memakai navy transparan (11,42,54), kabur, dan jatuh ke bawah. Tidak ada bayangan hitam dan tidak ada bayangan keras bergeser.",
+        "body": "Yang melayang di atas isi memakai bayangan navy pekat transparan (14,34,41); kertas yang tergeletak di halaman memakai bayangan cokelat pasir (74,56,24). Keduanya kabur dan jatuh ke bawah. Tidak ada bayangan hitam murni dan tidak ada bayangan keras bergeser.",
         "section": "elevation"
       },
       {
@@ -587,28 +552,30 @@
     ],
     "dos": [
       "Do tulis badge \"Perkiraan\", nomor sumber, dan tanggal pada setiap harga, termasuk \"Gratis\".",
-      "Do tulis \"Belum diketahui\" dengan #52666f bila data kosong.",
+      "Do tulis \"Belum diketahui\" dengan #465a61 bila data kosong.",
       "Do taruh rincian sumber di halaman Sumber, dan cukup nomornya di kartu dan detail.",
       "Do buat takik dengan masker dan bayangan dengan `drop-shadow` pada pembungkusnya.",
-      "Do pakai teks navy (#0b2a36) di atas oranye (#ff7a2f).",
+      "Do pakai teks tinta tombol (#0e2229) di atas karang (#e86f3c).",
+      "Do pakai mint (#d9ece7) untuk keadaan aktif dan hover, disertai tanda lain seperti huruf tebal, garis, atau centang untuk yang aktif.",
       "Do beri keterangan ilustrasi pada setiap gambar pantai.",
       "Do bedakan status dengan bentuk atau kata, bukan hanya warna.",
-      "Do sebut desa dan \"Bukan titik pantai\" pada setiap prakiraan cuaca.",
+      "Do sebut desa, \"Bukan titik pantai\", dan waktu pengambilan pada setiap prakiraan cuaca.",
       "Do pertahankan kredit dan lisensi SIL OFL 1.1 untuk Familjen Grotesk."
     ],
     "donts": [
-      "Don't pakai oranye untuk tombol selain Lihat atau sebagai hiasan antarmuka.",
+      "Don't pakai karang (#e86f3c) untuk tombol selain Cari pantai, Lihat, dan Tampilkan, untuk peringatan, atau sebagai hiasan antarmuka.",
+      "Don't pakai laut dalam (#0c5366) sebagai latar bidang besar; warnanya untuk judul, ikon, tautan, dan garis.",
       "Don't ganti data kosong dengan \"Gratis\", \"Rp 0\", atau tanda hubung.",
-      "Don't hapus \"menurut sumber, belum dicek\" dari tabel lokasi dan detail.",
+      "Don't hapus \"menurut sumber, belum dicek\" dari kartu, tabel lokasi, dan detail.",
       "Don't tampilkan angka rating atau foto selama datanya tidak ada.",
       "Don't pakai bayangan keras bergeser atau latar gelap.",
       "Don't letakkan label kapital kecil di atas judul bagian.",
-      "Don't pakai abu titik (#76858c) sebagai warna teks; kontrasnya di atas putih hanya 3,82:1."
+      "Don't pakai abu titik (#76858c) atau biru peta (#0f7fa3) sebagai warna teks; di atas buih kontrasnya hanya 3,65:1 dan 4,39:1."
     ]
   },
   "designMdFingerprint": {
     "algorithm": "sha256",
     "normalization": "lf-v1",
-    "digest": "e5c1a4f7fd6167cdfa763ac7c88d374e5112346d1cf86d8b7c45fc67f90989a0"
+    "digest": "5e0046d81c02e9a954a71fbb29b0080ac2559846b47416bded1cf2eac971ca86"
   }
 }
