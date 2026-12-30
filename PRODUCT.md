@@ -30,7 +30,7 @@ Berupa satu file HTML yang dibuka langsung di browser. Desktop dan mobile sama p
 
 ## Capabilities and Constraints
 
-- Data utama: 92 pantai dari `pantai_malang_selatan.csv`. 84 punya koordinat dan tampil di peta. 8 tanpa koordinat tampil di daftar saja.
+- Data utama: 107 pantai di `data/pantai.json` (92 dari `pantai_malang_selatan.csv` dan 15 dari Google Maps). 99 punya koordinat dan tampil di peta. 8 tanpa koordinat tampil di daftar saja.
 - Rating Google: kosong. Ditampilkan sebagai "belum tersedia".
 - Foto: ilustrasi buatan sendiri, bukan foto Google.
 - Harga tiket masuk, parkir, camp, dan fasilitas: dari artikel web, yang sering berbeda antarsumber. Ditampilkan dengan sumber dan tanggal, ditandai perkiraan.

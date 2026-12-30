@@ -379,77 +379,77 @@
    ]
   },
   "Pantai Clungup": {
-   "adm4": "35.07.04.2007",
-   "desa": "Sitiarjo",
+   "adm4": "35.07.04.2014",
+   "desa": "Tambakrejo",
    "kecamatan": "Sumbermanjing Wetan",
    "lokasiBmkg": {
-    "lat": -8.3999691846,
-    "lon": 112.6704579607
+    "lat": -8.4193939463,
+    "lon": 112.7014573108
    },
    "ramalan": [
     {
-     "waktu": "2026-12-30 12:00 WIB",
-     "suhu": 27,
+     "waktu": "2026-12-30 11:00 WIB",
+     "suhu": 28,
      "cuaca": "Hujan Petir",
      "anginKmJam": 1.4,
      "arahAngin": "N",
-     "kelembapan": 93
+     "kelembapan": 77
     },
     {
-     "waktu": "2026-12-30 15:00 WIB",
-     "suhu": 26,
-     "cuaca": "Hujan Petir",
+     "waktu": "2026-12-30 14:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Ringan",
      "anginKmJam": 0.5,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-30 17:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.4,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-30 20:00 WIB",
+     "suhu": 26,
+     "cuaca": "Petir",
+     "anginKmJam": 5.7,
      "arahAngin": "N",
      "kelembapan": 90
     },
     {
-     "waktu": "2026-12-30 18:00 WIB",
+     "waktu": "2026-12-30 23:00 WIB",
      "suhu": 25,
-     "cuaca": "Hujan Ringan",
-     "anginKmJam": 2.4,
-     "arahAngin": "N",
-     "kelembapan": 96
-    },
-    {
-     "waktu": "2026-12-30 21:00 WIB",
-     "suhu": 25,
-     "cuaca": "Petir",
-     "anginKmJam": 5.7,
-     "arahAngin": "N",
-     "kelembapan": 93
-    },
-    {
-     "waktu": "2026-12-31 00:00 WIB",
-     "suhu": 24,
      "cuaca": "Hujan Ringan",
      "anginKmJam": 4.8,
      "arahAngin": "NW",
      "kelembapan": 93
     },
     {
-     "waktu": "2026-12-31 03:00 WIB",
-     "suhu": 24,
-     "cuaca": "Kabut/Asap",
+     "waktu": "2026-12-31 02:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
      "anginKmJam": 2.5,
      "arahAngin": "N",
-     "kelembapan": 93
+     "kelembapan": 92
     },
     {
-     "waktu": "2026-12-31 06:00 WIB",
-     "suhu": 27,
+     "waktu": "2026-12-31 05:00 WIB",
+     "suhu": 25,
      "cuaca": "Berawan",
      "anginKmJam": 3.1,
      "arahAngin": "E",
-     "kelembapan": 83
+     "kelembapan": 92
     },
     {
-     "waktu": "2026-12-31 09:00 WIB",
+     "waktu": "2026-12-31 08:00 WIB",
      "suhu": 28,
      "cuaca": "Berawan",
      "anginKmJam": 6.7,
      "arahAngin": "SE",
-     "kelembapan": 79
+     "kelembapan": 81
     }
    ]
   },
@@ -525,81 +525,6 @@
      "anginKmJam": 9.1,
      "arahAngin": "SE",
      "kelembapan": 77
-    }
-   ]
-  },
-  "Pantai Gatra": {
-   "adm4": "35.07.04.2014",
-   "desa": "Tambakrejo",
-   "kecamatan": "Sumbermanjing Wetan",
-   "lokasiBmkg": {
-    "lat": -8.4193939463,
-    "lon": 112.7014573108
-   },
-   "ramalan": [
-    {
-     "waktu": "2026-12-30 11:00 WIB",
-     "suhu": 28,
-     "cuaca": "Hujan Petir",
-     "anginKmJam": 1.4,
-     "arahAngin": "N",
-     "kelembapan": 77
-    },
-    {
-     "waktu": "2026-12-30 14:00 WIB",
-     "suhu": 27,
-     "cuaca": "Hujan Ringan",
-     "anginKmJam": 0.5,
-     "arahAngin": "N",
-     "kelembapan": 91
-    },
-    {
-     "waktu": "2026-12-30 17:00 WIB",
-     "suhu": 26,
-     "cuaca": "Hujan Ringan",
-     "anginKmJam": 2.4,
-     "arahAngin": "N",
-     "kelembapan": 92
-    },
-    {
-     "waktu": "2026-12-30 20:00 WIB",
-     "suhu": 26,
-     "cuaca": "Petir",
-     "anginKmJam": 5.7,
-     "arahAngin": "N",
-     "kelembapan": 90
-    },
-    {
-     "waktu": "2026-12-30 23:00 WIB",
-     "suhu": 25,
-     "cuaca": "Hujan Ringan",
-     "anginKmJam": 4.8,
-     "arahAngin": "NW",
-     "kelembapan": 93
-    },
-    {
-     "waktu": "2026-12-31 02:00 WIB",
-     "suhu": 25,
-     "cuaca": "Udara Kabur",
-     "anginKmJam": 2.5,
-     "arahAngin": "N",
-     "kelembapan": 92
-    },
-    {
-     "waktu": "2026-12-31 05:00 WIB",
-     "suhu": 25,
-     "cuaca": "Berawan",
-     "anginKmJam": 3.1,
-     "arahAngin": "E",
-     "kelembapan": 92
-    },
-    {
-     "waktu": "2026-12-31 08:00 WIB",
-     "suhu": 28,
-     "cuaca": "Berawan",
-     "anginKmJam": 6.7,
-     "arahAngin": "SE",
-     "kelembapan": 81
     }
    ]
   },
@@ -1879,12 +1804,12 @@
    ]
   },
   "Pantai Pulo Doro": {
-   "adm4": "35.07.01.2002",
-   "desa": "Banjarejo",
+   "adm4": "35.07.01.2003",
+   "desa": "Kedungsalam",
    "kecamatan": "Donomulyo",
    "lokasiBmkg": {
-    "lat": -8.3508075297,
-    "lon": 112.4716686225
+    "lat": -8.3499510597,
+    "lon": 112.4436010901
    },
    "ramalan": [
     {
@@ -1893,7 +1818,7 @@
      "cuaca": "Hujan Petir",
      "anginKmJam": 3.5,
      "arahAngin": "S",
-     "kelembapan": 80
+     "kelembapan": 81
     },
     {
      "waktu": "2026-12-30 15:00 WIB",
@@ -1909,15 +1834,15 @@
      "cuaca": "Hujan Ringan",
      "anginKmJam": 3.4,
      "arahAngin": "E",
-     "kelembapan": 90
+     "kelembapan": 89
     },
     {
      "waktu": "2026-12-30 21:00 WIB",
-     "suhu": 25,
+     "suhu": 26,
      "cuaca": "Berawan",
      "anginKmJam": 6.1,
      "arahAngin": "N",
-     "kelembapan": 91
+     "kelembapan": 90
     },
     {
      "waktu": "2026-12-31 00:00 WIB",
@@ -1925,15 +1850,15 @@
      "cuaca": "Hujan Ringan",
      "anginKmJam": 2.5,
      "arahAngin": "NW",
-     "kelembapan": 96
+     "kelembapan": 95
     },
     {
      "waktu": "2026-12-31 03:00 WIB",
-     "suhu": 24,
+     "suhu": 25,
      "cuaca": "Udara Kabur",
      "anginKmJam": 4.4,
      "arahAngin": "NW",
-     "kelembapan": 97
+     "kelembapan": 96
     },
     {
      "waktu": "2026-12-31 06:00 WIB",
@@ -1941,7 +1866,7 @@
      "cuaca": "Berawan",
      "anginKmJam": 3.3,
      "arahAngin": "NE",
-     "kelembapan": 85
+     "kelembapan": 86
     },
     {
      "waktu": "2026-12-31 09:00 WIB",
@@ -2779,77 +2704,77 @@
    ]
   },
   "Pantai Tiga Warna": {
-   "adm4": "35.07.04.2007",
-   "desa": "Sitiarjo",
+   "adm4": "35.07.04.2014",
+   "desa": "Tambakrejo",
    "kecamatan": "Sumbermanjing Wetan",
    "lokasiBmkg": {
-    "lat": -8.3999691846,
-    "lon": 112.6704579607
+    "lat": -8.4193939463,
+    "lon": 112.7014573108
    },
    "ramalan": [
     {
-     "waktu": "2026-12-30 12:00 WIB",
-     "suhu": 27,
+     "waktu": "2026-12-30 11:00 WIB",
+     "suhu": 28,
      "cuaca": "Hujan Petir",
      "anginKmJam": 1.4,
      "arahAngin": "N",
-     "kelembapan": 93
+     "kelembapan": 77
     },
     {
-     "waktu": "2026-12-30 15:00 WIB",
-     "suhu": 26,
-     "cuaca": "Hujan Petir",
+     "waktu": "2026-12-30 14:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Ringan",
      "anginKmJam": 0.5,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-30 17:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.4,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-30 20:00 WIB",
+     "suhu": 26,
+     "cuaca": "Petir",
+     "anginKmJam": 5.7,
      "arahAngin": "N",
      "kelembapan": 90
     },
     {
-     "waktu": "2026-12-30 18:00 WIB",
+     "waktu": "2026-12-30 23:00 WIB",
      "suhu": 25,
-     "cuaca": "Hujan Ringan",
-     "anginKmJam": 2.4,
-     "arahAngin": "N",
-     "kelembapan": 96
-    },
-    {
-     "waktu": "2026-12-30 21:00 WIB",
-     "suhu": 25,
-     "cuaca": "Petir",
-     "anginKmJam": 5.7,
-     "arahAngin": "N",
-     "kelembapan": 93
-    },
-    {
-     "waktu": "2026-12-31 00:00 WIB",
-     "suhu": 24,
      "cuaca": "Hujan Ringan",
      "anginKmJam": 4.8,
      "arahAngin": "NW",
      "kelembapan": 93
     },
     {
-     "waktu": "2026-12-31 03:00 WIB",
-     "suhu": 24,
-     "cuaca": "Kabut/Asap",
+     "waktu": "2026-12-31 02:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
      "anginKmJam": 2.5,
      "arahAngin": "N",
-     "kelembapan": 93
+     "kelembapan": 92
     },
     {
-     "waktu": "2026-12-31 06:00 WIB",
-     "suhu": 27,
+     "waktu": "2026-12-31 05:00 WIB",
+     "suhu": 25,
      "cuaca": "Berawan",
      "anginKmJam": 3.1,
      "arahAngin": "E",
-     "kelembapan": 83
+     "kelembapan": 92
     },
     {
-     "waktu": "2026-12-31 09:00 WIB",
+     "waktu": "2026-12-31 08:00 WIB",
      "suhu": 28,
      "cuaca": "Berawan",
      "anginKmJam": 6.7,
      "arahAngin": "SE",
-     "kelembapan": 79
+     "kelembapan": 81
     }
    ]
   },
@@ -3229,6 +3154,156 @@
    ]
   },
   "Teluk Bidadari": {
+   "adm4": "35.07.03.2007",
+   "desa": "Bandungrejo",
+   "kecamatan": "Bantur",
+   "lokasiBmkg": {
+    "lat": -8.3476899179,
+    "lon": 112.5124474661
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 80
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 76
+    }
+   ]
+  },
+  "Pantai Anjat": {
+   "adm4": "35.07.03.2005",
+   "desa": "Srigonco",
+   "kecamatan": "Bantur",
+   "lokasiBmkg": {
+    "lat": -8.3667025661,
+    "lon": 112.5551079162
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 83
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 95
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 83
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 29,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Bahagia": {
    "adm4": "35.07.03.2006",
    "desa": "Sumberbening",
    "kecamatan": "Bantur",
@@ -3300,6 +3375,3831 @@
      "anginKmJam": 9.1,
      "arahAngin": "SE",
      "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Banyu Meneng": {
+   "adm4": "35.07.03.2006",
+   "desa": "Sumberbening",
+   "kecamatan": "Bantur",
+   "lokasiBmkg": {
+    "lat": -8.3527403626,
+    "lon": 112.5356387751
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Buncaran": {
+   "adm4": "35.07.29.2003",
+   "desa": "Sindurejo",
+   "kecamatan": "Gedangan",
+   "lokasiBmkg": {
+    "lat": -8.3697845971,
+    "lon": 112.6083042057
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 93
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 94
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 83
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 29,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 78
+    }
+   ]
+  },
+  "Pantai Geben": {
+   "adm4": "35.07.03.2007",
+   "desa": "Bandungrejo",
+   "kecamatan": "Bantur",
+   "lokasiBmkg": {
+    "lat": -8.3476899179,
+    "lon": 112.5124474661
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 80
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 76
+    }
+   ]
+  },
+  "Pantai Gragalan": {
+   "adm4": "35.07.29.2002",
+   "desa": "Gajahrejo",
+   "kecamatan": "Gedangan",
+   "lokasiBmkg": {
+    "lat": -8.3890622796,
+    "lon": 112.6318631358
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 87
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 27,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 29,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 78
+    }
+   ]
+  },
+  "Pantai Jago Kereng": {
+   "adm4": "35.07.03.2007",
+   "desa": "Bandungrejo",
+   "kecamatan": "Bantur",
+   "lokasiBmkg": {
+    "lat": -8.3476899179,
+    "lon": 112.5124474661
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 80
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 76
+    }
+   ]
+  },
+  "Pantai Jembatan Panjang": {
+   "adm4": "35.07.03.2006",
+   "desa": "Sumberbening",
+   "kecamatan": "Bantur",
+   "lokasiBmkg": {
+    "lat": -8.3527403626,
+    "lon": 112.5356387751
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Jolangkung": {
+   "adm4": "35.07.29.2002",
+   "desa": "Gajahrejo",
+   "kecamatan": "Gedangan",
+   "lokasiBmkg": {
+    "lat": -8.3890622796,
+    "lon": 112.6318631358
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 87
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 27,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 29,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 78
+    }
+   ]
+  },
+  "Pantai Kangen": {
+   "adm4": "35.07.29.2002",
+   "desa": "Gajahrejo",
+   "kecamatan": "Gedangan",
+   "lokasiBmkg": {
+    "lat": -8.3890622796,
+    "lon": 112.6318631358
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 87
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 27,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 29,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 78
+    }
+   ]
+  },
+  "Pantai Kanjaran": {
+   "adm4": "35.07.29.2002",
+   "desa": "Gajahrejo",
+   "kecamatan": "Gedangan",
+   "lokasiBmkg": {
+    "lat": -8.3890622796,
+    "lon": 112.6318631358
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 87
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 27,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 29,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 78
+    }
+   ]
+  },
+  "Pantai Karang": {
+   "adm4": "35.07.29.2002",
+   "desa": "Gajahrejo",
+   "kecamatan": "Gedangan",
+   "lokasiBmkg": {
+    "lat": -8.3890622796,
+    "lon": 112.6318631358
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 87
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 27,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 29,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 78
+    }
+   ]
+  },
+  "Pantai Karang Bolong": {
+   "adm4": "35.07.29.2002",
+   "desa": "Gajahrejo",
+   "kecamatan": "Gedangan",
+   "lokasiBmkg": {
+    "lat": -8.3890622796,
+    "lon": 112.6318631358
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 87
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 27,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 29,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 78
+    }
+   ]
+  },
+  "Pantai Kletekan": {
+   "adm4": "35.07.29.2003",
+   "desa": "Sindurejo",
+   "kecamatan": "Gedangan",
+   "lokasiBmkg": {
+    "lat": -8.3697845971,
+    "lon": 112.6083042057
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 93
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 94
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 83
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 29,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 78
+    }
+   ]
+  },
+  "Pantai Kondang Sugu": {
+   "adm4": "35.07.03.2006",
+   "desa": "Sumberbening",
+   "kecamatan": "Bantur",
+   "lokasiBmkg": {
+    "lat": -8.3527403626,
+    "lon": 112.5356387751
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Krambilan": {
+   "adm4": "35.07.03.2005",
+   "desa": "Srigonco",
+   "kecamatan": "Bantur",
+   "lokasiBmkg": {
+    "lat": -8.3667025661,
+    "lon": 112.5551079162
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 83
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 95
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 83
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 29,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Malem": {
+   "adm4": "35.07.03.2007",
+   "desa": "Bandungrejo",
+   "kecamatan": "Bantur",
+   "lokasiBmkg": {
+    "lat": -8.3476899179,
+    "lon": 112.5124474661
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 80
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 76
+    }
+   ]
+  },
+  "Pantai Mbehi": {
+   "adm4": "35.07.03.2007",
+   "desa": "Bandungrejo",
+   "kecamatan": "Bantur",
+   "lokasiBmkg": {
+    "lat": -8.3476899179,
+    "lon": 112.5124474661
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 80
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 76
+    }
+   ]
+  },
+  "Pantai Mini": {
+   "adm4": "35.07.04.2014",
+   "desa": "Tambakrejo",
+   "kecamatan": "Sumbermanjing Wetan",
+   "lokasiBmkg": {
+    "lat": -8.4193939463,
+    "lon": 112.7014573108
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 11:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.4,
+     "arahAngin": "N",
+     "kelembapan": 77
+    },
+    {
+     "waktu": "2026-12-30 14:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 0.5,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-30 17:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.4,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-30 20:00 WIB",
+     "suhu": 26,
+     "cuaca": "Petir",
+     "anginKmJam": 5.7,
+     "arahAngin": "N",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-30 23:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 4.8,
+     "arahAngin": "NW",
+     "kelembapan": 93
+    },
+    {
+     "waktu": "2026-12-31 02:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 2.5,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 05:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.1,
+     "arahAngin": "E",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 08:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.7,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    }
+   ]
+  },
+  "Pantai Paramasegara Selatan": {
+   "adm4": "35.07.29.2002",
+   "desa": "Gajahrejo",
+   "kecamatan": "Gedangan",
+   "lokasiBmkg": {
+    "lat": -8.3890622796,
+    "lon": 112.6318631358
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 87
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 27,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 29,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 78
+    }
+   ]
+  },
+  "Pantai Penantian": {
+   "adm4": "35.07.03.2005",
+   "desa": "Srigonco",
+   "kecamatan": "Bantur",
+   "lokasiBmkg": {
+    "lat": -8.3667025661,
+    "lon": 112.5551079162
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 83
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 95
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 83
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 29,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Pesanggrahan": {
+   "adm4": "35.07.29.2007",
+   "desa": "Tumpakrejo",
+   "kecamatan": "Gedangan",
+   "lokasiBmkg": {
+    "lat": -8.3552124855,
+    "lon": 112.5860281884
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 95
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 24,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 95
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 78
+    }
+   ]
+  },
+  "Pantai Pondok Urang": {
+   "adm4": "35.07.03.2007",
+   "desa": "Bandungrejo",
+   "kecamatan": "Bantur",
+   "lokasiBmkg": {
+    "lat": -8.3476899179,
+    "lon": 112.5124474661
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 80
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 76
+    }
+   ]
+  },
+  "Pantai Segara Anakan": {
+   "adm4": "35.07.04.2014",
+   "desa": "Tambakrejo",
+   "kecamatan": "Sumbermanjing Wetan",
+   "lokasiBmkg": {
+    "lat": -8.4193939463,
+    "lon": 112.7014573108
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 11:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.4,
+     "arahAngin": "N",
+     "kelembapan": 77
+    },
+    {
+     "waktu": "2026-12-30 14:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 0.5,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-30 17:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.4,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-30 20:00 WIB",
+     "suhu": 26,
+     "cuaca": "Petir",
+     "anginKmJam": 5.7,
+     "arahAngin": "N",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-30 23:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 4.8,
+     "arahAngin": "NW",
+     "kelembapan": 93
+    },
+    {
+     "waktu": "2026-12-31 02:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 2.5,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 05:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.1,
+     "arahAngin": "E",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 08:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.7,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    }
+   ]
+  },
+  "Pantai Sumber Agung": {
+   "adm4": "35.07.03.2007",
+   "desa": "Bandungrejo",
+   "kecamatan": "Bantur",
+   "lokasiBmkg": {
+    "lat": -8.3476899179,
+    "lon": 112.5124474661
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 80
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 76
+    }
+   ]
+  },
+  "Pantai Sumenggung": {
+   "adm4": "35.07.04.2007",
+   "desa": "Sitiarjo",
+   "kecamatan": "Sumbermanjing Wetan",
+   "lokasiBmkg": {
+    "lat": -8.3999691846,
+    "lon": 112.6704579607
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.4,
+     "arahAngin": "N",
+     "kelembapan": 93
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 0.5,
+     "arahAngin": "N",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.4,
+     "arahAngin": "N",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Petir",
+     "anginKmJam": 5.7,
+     "arahAngin": "N",
+     "kelembapan": 93
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 4.8,
+     "arahAngin": "NW",
+     "kelembapan": 93
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 2.5,
+     "arahAngin": "N",
+     "kelembapan": 93
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 27,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.1,
+     "arahAngin": "E",
+     "kelembapan": 83
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.7,
+     "arahAngin": "SE",
+     "kelembapan": 79
+    }
+   ]
+  },
+  "Pantai Telok": {
+   "adm4": "35.07.29.2002",
+   "desa": "Gajahrejo",
+   "kecamatan": "Gedangan",
+   "lokasiBmkg": {
+    "lat": -8.3890622796,
+    "lon": 112.6318631358
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 87
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 27,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 29,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 78
+    }
+   ]
+  },
+  "Pantai Teluk ampel": {
+   "adm4": "35.07.03.2006",
+   "desa": "Sumberbening",
+   "kecamatan": "Bantur",
+   "lokasiBmkg": {
+    "lat": -8.3527403626,
+    "lon": 112.5356387751
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Temu Wetan": {
+   "adm4": "35.07.01.2002",
+   "desa": "Banjarejo",
+   "kecamatan": "Donomulyo",
+   "lokasiBmkg": {
+    "lat": -8.3508075297,
+    "lon": 112.4716686225
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 80
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Tulungrejo": {
+   "adm4": "35.07.01.2001",
+   "desa": "Tulungrejo",
+   "kecamatan": "Donomulyo",
+   "lokasiBmkg": {
+    "lat": -8.359313066,
+    "lon": 112.4860882541
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 11:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 79
+    },
+    {
+     "waktu": "2026-12-30 14:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-30 17:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 87
+    },
+    {
+     "waktu": "2026-12-30 20:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-30 23:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 95
+    },
+    {
+     "waktu": "2026-12-31 02:00 WIB",
+     "suhu": 24,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 05:00 WIB",
+     "suhu": 24,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 08:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 76
+    }
+   ]
+  },
+  "Pantai Tunggul Mbubuk": {
+   "adm4": "35.07.03.2007",
+   "desa": "Bandungrejo",
+   "kecamatan": "Bantur",
+   "lokasiBmkg": {
+    "lat": -8.3476899179,
+    "lon": 112.5124474661
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 80
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 76
+    }
+   ]
+  },
+  "Pantai Watu Pecah": {
+   "adm4": "35.07.04.2014",
+   "desa": "Tambakrejo",
+   "kecamatan": "Sumbermanjing Wetan",
+   "lokasiBmkg": {
+    "lat": -8.4193939463,
+    "lon": 112.7014573108
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 11:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.4,
+     "arahAngin": "N",
+     "kelembapan": 77
+    },
+    {
+     "waktu": "2026-12-30 14:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 0.5,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-30 17:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.4,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-30 20:00 WIB",
+     "suhu": 26,
+     "cuaca": "Petir",
+     "anginKmJam": 5.7,
+     "arahAngin": "N",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-30 23:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 4.8,
+     "arahAngin": "NW",
+     "kelembapan": 93
+    },
+    {
+     "waktu": "2026-12-31 02:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 2.5,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 05:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.1,
+     "arahAngin": "E",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 08:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.7,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    }
+   ]
+  },
+  "Pantai Wedi Klopo": {
+   "adm4": "35.07.29.2002",
+   "desa": "Gajahrejo",
+   "kecamatan": "Gedangan",
+   "lokasiBmkg": {
+    "lat": -8.3890622796,
+    "lon": 112.6318631358
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 87
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 27,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 29,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 78
+    }
+   ]
+  },
+  "Pantai Wedi Putih": {
+   "adm4": "35.07.30.2013",
+   "desa": "Purwodadi",
+   "kecamatan": "Tirtoyudo",
+   "lokasiBmkg": {
+    "lat": -8.3610743704,
+    "lon": 112.8341011059
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NW",
+     "kelembapan": 88
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Sedang",
+     "anginKmJam": 0.2,
+     "arahAngin": "SW",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.1,
+     "arahAngin": "NE",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 4.6,
+     "arahAngin": "NE",
+     "kelembapan": 94
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 5,
+     "arahAngin": "NW",
+     "kelembapan": 98
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 2.1,
+     "arahAngin": "NE",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.2,
+     "arahAngin": "E",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 27,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.8,
+     "arahAngin": "SE",
+     "kelembapan": 82
+    }
+   ]
+  },
+  "Pathukan Sirap": {
+   "adm4": "35.07.03.2006",
+   "desa": "Sumberbening",
+   "kecamatan": "Bantur",
+   "lokasiBmkg": {
+    "lat": -8.3527403626,
+    "lon": 112.5356387751
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Tanjung Sumberbening": {
+   "adm4": "35.07.03.2006",
+   "desa": "Sumberbening",
+   "kecamatan": "Bantur",
+   "lokasiBmkg": {
+    "lat": -8.3527403626,
+    "lon": 112.5356387751
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Seling Ombo": {
+   "adm4": "35.07.01.2002",
+   "desa": "Banjarejo",
+   "kecamatan": "Donomulyo",
+   "lokasiBmkg": {
+    "lat": -8.3508075297,
+    "lon": 112.4716686225
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 80
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Watu Hoyak": {
+   "adm4": "35.07.01.2002",
+   "desa": "Banjarejo",
+   "kecamatan": "Donomulyo",
+   "lokasiBmkg": {
+    "lat": -8.3508075297,
+    "lon": 112.4716686225
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 80
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Mrutu": {
+   "adm4": "35.07.01.2008",
+   "desa": "Sumberoto",
+   "kecamatan": "Donomulyo",
+   "lokasiBmkg": {
+    "lat": -8.3143142573,
+    "lon": 112.380983962
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.4,
+     "arahAngin": "S",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 6.9,
+     "arahAngin": "SE",
+     "kelembapan": 83
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.2,
+     "arahAngin": "NE",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 1.2,
+     "arahAngin": "W",
+     "kelembapan": 95
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 1.8,
+     "arahAngin": "NE",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.1,
+     "arahAngin": "E",
+     "kelembapan": 88
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 8.6,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Ceruk": {
+   "adm4": "35.07.01.2009",
+   "desa": "Mentaraman",
+   "kecamatan": "Donomulyo",
+   "lokasiBmkg": {
+    "lat": -8.3409829882,
+    "lon": 112.4118167835
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 6,
+     "arahAngin": "SW",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Sedang",
+     "anginKmJam": 6.2,
+     "arahAngin": "SE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 4,
+     "arahAngin": "SE",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 5.1,
+     "arahAngin": "NE",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 5,
+     "arahAngin": "SW",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 4,
+     "arahAngin": "W",
+     "kelembapan": 95
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 1.6,
+     "arahAngin": "E",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9,
+     "arahAngin": "SE",
+     "kelembapan": 78
+    }
+   ]
+  },
+  "Pantai Bojeng": {
+   "adm4": "35.07.01.2009",
+   "desa": "Mentaraman",
+   "kecamatan": "Donomulyo",
+   "lokasiBmkg": {
+    "lat": -8.3409829882,
+    "lon": 112.4118167835
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 6,
+     "arahAngin": "SW",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Sedang",
+     "anginKmJam": 6.2,
+     "arahAngin": "SE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 4,
+     "arahAngin": "SE",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 5.1,
+     "arahAngin": "NE",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 5,
+     "arahAngin": "SW",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 4,
+     "arahAngin": "W",
+     "kelembapan": 95
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 1.6,
+     "arahAngin": "E",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9,
+     "arahAngin": "SE",
+     "kelembapan": 78
+    }
+   ]
+  },
+  "Pantai Bakung": {
+   "adm4": "35.07.01.2008",
+   "desa": "Sumberoto",
+   "kecamatan": "Donomulyo",
+   "lokasiBmkg": {
+    "lat": -8.3143142573,
+    "lon": 112.380983962
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.4,
+     "arahAngin": "S",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 6.9,
+     "arahAngin": "SE",
+     "kelembapan": 83
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.2,
+     "arahAngin": "NE",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 1.2,
+     "arahAngin": "W",
+     "kelembapan": 95
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 1.8,
+     "arahAngin": "NE",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.1,
+     "arahAngin": "E",
+     "kelembapan": 88
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 8.6,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Nglurung": {
+   "adm4": "35.07.01.2003",
+   "desa": "Kedungsalam",
+   "kecamatan": "Donomulyo",
+   "lokasiBmkg": {
+    "lat": -8.3499510597,
+    "lon": 112.4436010901
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 95
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Watu Lawang": {
+   "adm4": "35.07.01.2003",
+   "desa": "Kedungsalam",
+   "kecamatan": "Donomulyo",
+   "lokasiBmkg": {
+    "lat": -8.3499510597,
+    "lon": 112.4436010901
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 95
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Padas Pecah": {
+   "adm4": "35.07.01.2003",
+   "desa": "Kedungsalam",
+   "kecamatan": "Donomulyo",
+   "lokasiBmkg": {
+    "lat": -8.3499510597,
+    "lon": 112.4436010901
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 95
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Kedung Celeng": {
+   "adm4": "35.07.01.2003",
+   "desa": "Kedungsalam",
+   "kecamatan": "Donomulyo",
+   "lokasiBmkg": {
+    "lat": -8.3499510597,
+    "lon": 112.4436010901
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 95
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Ngledakan Ciut": {
+   "adm4": "35.07.01.2003",
+   "desa": "Kedungsalam",
+   "kecamatan": "Donomulyo",
+   "lokasiBmkg": {
+    "lat": -8.3499510597,
+    "lon": 112.4436010901
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 95
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Weden Ciut": {
+   "adm4": "35.07.01.2003",
+   "desa": "Kedungsalam",
+   "kecamatan": "Donomulyo",
+   "lokasiBmkg": {
+    "lat": -8.3499510597,
+    "lon": 112.4436010901
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 95
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Seling Kates": {
+   "adm4": "35.07.01.2002",
+   "desa": "Banjarejo",
+   "kecamatan": "Donomulyo",
+   "lokasiBmkg": {
+    "lat": -8.3508075297,
+    "lon": 112.4716686225
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 28,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 3.5,
+     "arahAngin": "S",
+     "kelembapan": 80
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 4.6,
+     "arahAngin": "SE",
+     "kelembapan": 81
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "E",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.1,
+     "arahAngin": "N",
+     "kelembapan": 91
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.5,
+     "arahAngin": "NW",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 4.4,
+     "arahAngin": "NW",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NE",
+     "kelembapan": 85
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 9.1,
+     "arahAngin": "SE",
+     "kelembapan": 77
+    }
+   ]
+  },
+  "Pantai Taman Ayu": {
+   "adm4": "35.07.29.2003",
+   "desa": "Sindurejo",
+   "kecamatan": "Gedangan",
+   "lokasiBmkg": {
+    "lat": -8.3697845971,
+    "lon": 112.6083042057
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 93
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 94
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 26,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 83
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 29,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 78
+    }
+   ]
+  },
+  "Pantai Mahadewi": {
+   "adm4": "35.07.29.2002",
+   "desa": "Gajahrejo",
+   "kecamatan": "Gedangan",
+   "lokasiBmkg": {
+    "lat": -8.3890622796,
+    "lon": 112.6318631358
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 87
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 27,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 29,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 78
+    }
+   ]
+  },
+  "Pantai Banyu Anjlok": {
+   "adm4": "35.07.30.2013",
+   "desa": "Purwodadi",
+   "kecamatan": "Tirtoyudo",
+   "lokasiBmkg": {
+    "lat": -8.3610743704,
+    "lon": 112.8341011059
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.3,
+     "arahAngin": "NW",
+     "kelembapan": 88
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Sedang",
+     "anginKmJam": 0.2,
+     "arahAngin": "SW",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.1,
+     "arahAngin": "NE",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 4.6,
+     "arahAngin": "NE",
+     "kelembapan": 94
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 5,
+     "arahAngin": "NW",
+     "kelembapan": 98
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 2.1,
+     "arahAngin": "NE",
+     "kelembapan": 97
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 25,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.2,
+     "arahAngin": "E",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 27,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.8,
+     "arahAngin": "SE",
+     "kelembapan": 82
+    }
+   ]
+  },
+  "Pantai Gatra": {
+   "adm4": "35.07.04.2007",
+   "desa": "Sitiarjo",
+   "kecamatan": "Sumbermanjing Wetan",
+   "lokasiBmkg": {
+    "lat": -8.3999691846,
+    "lon": 112.6704579607
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.4,
+     "arahAngin": "N",
+     "kelembapan": 93
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 0.5,
+     "arahAngin": "N",
+     "kelembapan": 90
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 25,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 2.4,
+     "arahAngin": "N",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Petir",
+     "anginKmJam": 5.7,
+     "arahAngin": "N",
+     "kelembapan": 93
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 4.8,
+     "arahAngin": "NW",
+     "kelembapan": 93
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 2.5,
+     "arahAngin": "N",
+     "kelembapan": 93
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 27,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.1,
+     "arahAngin": "E",
+     "kelembapan": 83
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 28,
+     "cuaca": "Berawan",
+     "anginKmJam": 6.7,
+     "arahAngin": "SE",
+     "kelembapan": 79
     }
    ]
   }

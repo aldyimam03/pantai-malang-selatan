@@ -22,7 +22,7 @@
 html{background:var(--buih);color:var(--tinta);font:400 1rem/1.55 var(--isi);accent-color:var(--laut);-webkit-text-size-adjust:100%}
 html{scrollbar-width:none}
 html::-webkit-scrollbar{display:none}
-#filter,#detail,.gulung{scrollbar-width:thin;scrollbar-color:var(--tinta-2) var(--pasir)}
+#detail,.gulung{scrollbar-width:thin;scrollbar-color:var(--tinta-2) var(--pasir)}
 html.lenis{height:auto}
 body{margin:0;overflow-x:clip}
 h1,h2,h3,p,ul,dl,dd,figure,fieldset{margin:0;padding:0}
@@ -87,8 +87,9 @@ h2:focus,h1:focus{outline:0}
 .judul-cari p{max-width:44em;color:var(--tinta-2)}
 .dua{display:grid;grid-template-columns:288px minmax(0,1fr);gap:32px;align-items:start}
 .panel{position:sticky;top:16px;z-index:20}
+#q{width:100%;min-height:48px;margin-bottom:8px;padding:0 16px;font:inherit;color:var(--tinta);background:var(--kertas);border:1.5px solid var(--tinta);border-radius:8px}
 #bukaFilter{display:none}
-#filter{border:1px solid var(--garis);background:var(--kertas);border-radius:8px;padding:16px 24px 0;max-height:calc(100vh - 32px);overflow-y:auto;overscroll-behavior:contain}
+#filter{border:1px solid var(--garis);background:var(--kertas);border-radius:8px;padding:16px 24px 0;max-height:calc(100vh - 88px);overflow:hidden auto;overscroll-behavior:contain;scrollbar-width:none}
 #filter fieldset+fieldset,#filter .rating{margin-top:12px;padding-top:12px;border-top:2px dashed var(--perforasi)}
 #filter legend{color:var(--laut);font-size:1.05rem;font-weight:700;line-height:24px;padding:0;margin-bottom:4px;float:left;width:100%}
 #filter legend+*{clear:both}
@@ -102,7 +103,7 @@ h2:focus,h1:focus{outline:0}
 .pil label:has(:checked) small{color:var(--tinta)}
 .pil small{font-size:.82rem;color:var(--tinta-2);font-variant-numeric:tabular-nums;text-align:right}
 .bersih{width:100%;min-height:40px;background:none;border:1.5px solid var(--tinta);border-radius:8px;font-weight:700}
-.kaki{position:sticky;bottom:0;display:grid;gap:8px;padding:12px 0 16px;background:#fff}
+.kaki{position:sticky;bottom:0;display:grid;gap:8px;padding:12px 0 16px;background:#fff;box-shadow:0 -12px 16px -8px rgba(14,34,41,.18)}
 .bersih:hover:not(:disabled){background:var(--mint)}
 .bersih:disabled{border-color:var(--garis);color:var(--tinta-2);cursor:default}
 .tampilkan{display:none}
@@ -140,7 +141,7 @@ h2:focus,h1:focus{outline:0}
 .ikon{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 #daftar{display:grid;gap:16px}
 #daftar[hidden]{display:none}
-.tiket{--n:12px;display:grid;grid-template-columns:minmax(0,1fr) 384px;filter:drop-shadow(0 1px 1px rgba(74,56,24,.16)) drop-shadow(0 6px 10px rgba(74,56,24,.1));transition:filter .3s}
+.tiket{--n:12px;display:grid;grid-template-columns:minmax(0,1fr) 416px;filter:drop-shadow(0 1px 1px rgba(74,56,24,.16)) drop-shadow(0 6px 10px rgba(74,56,24,.1));transition:filter .3s}
 .tiket[hidden]{display:none}
 .tiket:hover{filter:drop-shadow(0 1px 1px rgba(74,56,24,.18)) drop-shadow(0 12px 18px rgba(74,56,24,.17))}
 .badan,.sobekan{background:var(--kertas)}
@@ -150,6 +151,18 @@ h2:focus,h1:focus{outline:0}
 .gambar .tegak{display:none}
 .gambar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .kredit-foto{flex-wrap:wrap}
+.galeri{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory}
+.galeri figure{flex:0 0 88%;margin:0;scroll-snap-align:start}
+.bintang{display:inline-block;margin-right:8px;font-size:1.4rem;line-height:24px;vertical-align:top;background:linear-gradient(90deg,#e8a100 var(--isi),#c5d0d3 var(--isi));-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (forced-colors:active){.bintang{display:none}}
+.jam div{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px}
+.jam dt{font-weight:700}
+.gps{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-bottom:16px;color:var(--tinta-2)}
+.ulasan{padding:16px 0;border-bottom:2px dashed var(--perforasi)}
+.ulasan p{margin:0 0 4px}
+.ulasan .penulis{display:flex;align-items:center;gap:8px;font-weight:700}
+.penulis img{border-radius:50%}
+.ulasan .teks{white-space:pre-line;overflow-wrap:anywhere}
 @media (min-width:1241px){.badan .gambar .tegak{display:block}.badan .gambar svg:not(.tegak){display:none}}
 .ket{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.93);color:var(--tinta);font-size:.75rem;line-height:16px;padding:4px 8px;border-radius:4px}
 .isi{display:flex;flex-direction:column;align-items:flex-start;padding:16px 24px}
@@ -176,9 +189,13 @@ h2:focus,h1:focus{outline:0}
 .grup{display:grid;gap:8px;padding-block:8px}
 .grup+.grup{border-top:1px solid var(--garis)}
 .br{display:grid;grid-template-columns:120px minmax(0,1fr);column-gap:16px}
+.tiket .br{grid-template-columns:120px minmax(0,1fr);column-gap:8px}
 .br dt{display:grid;grid-template-columns:20px minmax(0,1fr);gap:6px;align-items:center;align-self:start;min-height:24px;font-size:.8rem;line-height:16px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:var(--tinta-2)}
 .br dt .ikon{color:var(--laut)}
-.br dd{display:grid;justify-items:start}
+.br dd{display:grid;justify-items:start;grid-template-columns:minmax(0,1fr) auto;column-gap:8px;align-content:start}
+.br dd>*{grid-column:1/-1}
+.br dd>.harga{grid-column:1}
+.br dd>.lencana{grid-column:2;grid-row:1;justify-self:end;align-self:start}
 .harga{font-weight:700;font-size:1.15rem;line-height:24px;font-variant-numeric:tabular-nums}
 .harga em{font-family:var(--isi);font-style:normal;font-weight:400;font-size:.92rem;color:var(--tinta-2);white-space:nowrap}
 .nihil{color:var(--tinta-2);font-size:.94rem;line-height:24px}
@@ -213,6 +230,7 @@ h2:focus,h1:focus{outline:0}
 .tabel td small{display:block;font-size:.82rem;line-height:16px;color:var(--tinta-2)}
 .tabel tbody th{font-weight:700}
 .tabel .kanan{text-align:right;white-space:nowrap}
+.tabel .tengah{text-align:center;white-space:nowrap}
 .rapat{white-space:nowrap}
 #lokasi table{min-width:880px}
 #lokasi tbody th{min-width:184px}
@@ -297,6 +315,8 @@ body:has(#filter.buka) .ke-atas{visibility:hidden}
   @keyframes geser{from{transform:translateX(70px);clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
   @keyframes pudar{from{opacity:0}}
 }
+/* Di bawah 1240px kolom harga sempit: label di atas, angka dan lencana sebaris. */
+@media (max-width:1240px){.tiket .br{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 
 @media (max-width:1240px) and (min-width:861px){
@@ -304,7 +324,6 @@ body:has(#filter.buka) .ke-atas{visibility:hidden}
   .pil[data-grup=fas]{grid-template-columns:1fr}
   .tiket{grid-template-columns:minmax(0,1fr) 352px}
   .tiket .sobekan{padding-inline:16px}
-  .tiket .br{column-gap:8px}
   .meta{gap:6px}
   .terbit{font-size:.78rem}
   .badan{grid-template-columns:1fr;align-content:start}
@@ -316,14 +335,14 @@ body:has(#filter.buka) .ke-atas{visibility:hidden}
   #bukaFilter{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:48px;padding:0 16px;background:var(--kertas);border:1.5px solid var(--tinta);border-radius:8px;font-weight:700}
   #bukaFilter svg{width:16px;height:16px;transition:transform .3s}
   #bukaFilter[aria-expanded=true] svg{transform:rotate(180deg)}
-  #filter{display:none;position:absolute;left:var(--tepi);right:var(--tepi);top:64px;padding-inline:16px;max-height:calc(100vh - 80px);max-height:calc(100dvh - 80px);box-shadow:0 16px 40px rgba(14,34,41,.25)}
+  #filter{display:none;position:absolute;left:var(--tepi);right:var(--tepi);top:100%;padding-inline:16px;max-height:calc(100vh - 136px);max-height:calc(100dvh - 136px);box-shadow:0 16px 40px rgba(14,34,41,.25)}
   #filter.buka{display:block}
   .pil label{grid-template-columns:20px minmax(0,1fr) auto;gap:16px;min-height:44px;font-size:1rem}
   .pil input{width:20px;height:20px}
   .bersih,.tampilkan{min-height:48px}
   .tampilkan{display:block;width:100%;background:var(--karang);color:var(--tinta-tombol);border:0;border-radius:8px;font-weight:700}
-  #hasil{scroll-margin-top:72px;margin-top:8px}
-  .kepala-hasil{scroll-margin-top:80px}
+  #hasil{scroll-margin-top:128px;margin-top:8px}
+  .kepala-hasil{scroll-margin-top:128px}
   #peta{height:288px}
 }
 @media (max-width:640px){
@@ -428,6 +447,7 @@ body:has(#filter.buka) .ke-atas{visibility:hidden}
     </div>
     <div class="dua">
       <div class="panel">
+        <input type="search" id="q" name="q" form="filter" placeholder="Cari pantai, desa, kecamatan" aria-label="Cari nama pantai, desa, atau kecamatan" autocomplete="off">
         <button type="button" id="bukaFilter" aria-expanded="false" aria-controls="filter"><span>Filter pantai<span id="aktif"></span></span>
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M2.5 5.5L8 11l5.5-5.5"/></svg></button>
         <form id="filter" data-lenis-prevent aria-label="Filter pantai">
@@ -435,7 +455,6 @@ body:has(#filter.buka) .ke-atas{visibility:hidden}
           <fieldset><legend>Tipe pantai</legend><div class="pil" data-grup="tipe"></div></fieldset>
           <fieldset><legend>Fasilitas yang tercatat ada</legend><div class="pil" data-grup="fas"></div></fieldset>
           <fieldset><legend>Harga tiket masuk</legend><div class="pil" data-grup="harga"></div></fieldset>
-          <p class="rating"><strong>Rating:</strong> belum tersedia</p>
           <div class="kaki"><button type="reset" class="bersih" disabled>Hapus semua filter</button><button type="button" class="tampilkan"></button></div>
         </form>
       </div>
@@ -449,6 +468,7 @@ body:has(#filter.buka) .ke-atas{visibility:hidden}
           <div class="jumlah" role="status"><strong id="n"></strong><span id="n-ket"></span></div>
           <div class="tampilan" role="group" aria-label="Tampilan hasil"><button type="button" data-tampil="daftar" aria-pressed="true">Tiket</button><button type="button" data-tampil="lokasi" aria-pressed="false">Tabel lokasi</button></div>
         </div>
+        <p class="gps"><span id="gps-ket" role="status"></span> <button type="button" class="tombol-peta" id="gps-tombol">Pakai lokasi saya</button></p>
         <ul id="daftar"></ul>
         <div class="gulung" id="lokasi" role="region" aria-label="Tabel lokasi pantai" tabindex="0" hidden></div>
         <div class="kosong" hidden><h3>Tidak ada pantai yang cocok</h3><p id="saran"></p><button type="button" class="bersih">Hapus semua filter</button></div>
@@ -479,7 +499,7 @@ body:has(#filter.buka) .ke-atas{visibility:hidden}
     <button type="button" class="kembali"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M8.5 1.5L3 7l5.5 5.5"/></svg>Kembali ke daftar pantai</button>
     <h1 id="judul-sumber" tabindex="-1">Sumber</h1>
     <p>Nomor di tabel ini sama dengan angka kecil di kartu dan detail pantai. Semua harga adalah perkiraan dari artikel, bukan harga resmi.</p>
-    <p>Kecamatan <span data-angka="kec"></span> pantai berasal dari sumber web, <span data-angka="kecSumber"></span> pantai menurut sumber tetapi belum dicek, dan <span data-angka="kecTak"></span> pantai belum terverifikasi. Jarak dihitung garis lurus dari pusat Kota Malang, jadi jarak tempuh di jalan lebih jauh.</p>
+    <p>Kecamatan <span data-angka="kec"></span> pantai berasal dari sumber web, <span data-angka="kecSumber"></span> pantai menurut sumber tetapi belum dicek, dan <span data-angka="kecTak"></span> pantai belum terverifikasi. Jarak dihitung garis lurus dari lokasi Anda bila akses lokasi diizinkan, jadi jarak tempuh di jalan lebih jauh. Lokasi Anda hanya dipakai di browser ini dan tidak dikirim atau disimpan.</p>
     <div class="loncat"><button type="button" class="tombol-peta" data-ke="#daftar-sumber">Daftar sumber</button><button type="button" class="tombol-peta" data-ke="#catatan-pantai">Catatan per pantai</button><button type="button" class="tombol-peta" data-ke="#lisensi">Lisensi dan merek</button></div>
     <h2 id="daftar-sumber">Daftar sumber</h2>
     <div class="gulung" id="tabel-sumber"></div>
@@ -488,8 +508,8 @@ body:has(#filter.buka) .ke-atas{visibility:hidden}
     <h2 id="lisensi">Lisensi dan merek</h2>
     <ul class="poin lisensi">
       <li>Data peta: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap, ODbL</a>.</li>
-      <li>Prakiraan cuaca: <a href="https://data.bmkg.go.id/prakiraan-cuaca/" target="_blank" rel="noopener">BMKG</a>, data terbuka per desa. Halaman ini mengambilnya langsung dari bmkg.go.id saat dibuka, paling sering sekali per desa tiap 30 menit, dan memakai data cadangan bila gagal. Nama BMKG ditulis tanpa logo.</li>
-      <li>Foto pantai, alamat, telepon, website, dan jam buka berasal dari Google. Foto diambil langsung dari Google saat halaman dibuka, dan nama pengunggahnya ditulis di detail pantai.</li>
+      <li>Prakiraan cuaca: <a href="https://data.bmkg.go.id/prakiraan-cuaca/" target="_blank" rel="noopener">BMKG</a>, data terbuka per desa. Halaman ini mengambilnya langsung dari bmkg.go.id saat dibuka, paling sering sekali per desa tiap 10 menit, dan memakai data cadangan bila gagal. Nama BMKG ditulis tanpa logo.</li>
+      <li>Foto pantai, alamat, telepon, website, dan jam buka berasal dari Google. Foto diambil langsung dari Google saat halaman dibuka, dan nama pengunggahnya ditulis di detail pantai. Ulasan diambil langsung dari Google saat detail pantai dibuka dan tidak disimpan.</li>
       <li>Logo Google adalah merek dagang Google LLC, dipakai hanya sebagai penanda asal rating. Berkas: <a href="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" target="_blank" rel="noopener">googlelogo_color_272x92dp.png</a>. Halaman ini tidak berafiliasi dengan Google atau BMKG.</li>
       <li>Huruf judul: <a href="https://fonts.google.com/specimen/Familjen+Grotesk" target="_blank" rel="noopener">Familjen Grotesk</a>, hak cipta 2021 The Familjen Grotesk Project Authors, <a href="https://openfontlicense.org" target="_blank" rel="noopener">SIL Open Font License 1.1</a>.</li>
       <li>Pustaka: Leaflet (BSD-2-Clause), three.js (MIT), Lenis (MIT, hak cipta 2024 darkroom.engineering), dan GSAP (lisensi standar GSAP).</li>
@@ -518,6 +538,29 @@ const HARGA={gratis:'Gratis',bawah:'< Rp\u00a010.000',tengah:'Rp\u00a010.000 - R
 const TAK_TAHU='belum terverifikasi';
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const bintang=r=>`<span class="bintang" style="--isi:${(+r||0)*20}%" aria-hidden="true">★★★★★</span>`;
+/* Baris Google berbentuk "Senin: Buka 24 jam". Tujuh hari yang sama diringkas jadi satu baris. */
+function isiJam(j){
+  if(!j?.length) return 'Jam buka belum tersedia';
+  const b=j.map(x=>{const i=x.indexOf(': ');return i<0?['',x]:[x.slice(0,i),x.slice(i+2)]});
+  if(b.length===7&&b.every(x=>x[1]===b[0][1])) return 'Setiap hari: '+esc(b[0][1]);
+  return `<dl class="jam">${b.map(([h,w])=>`<div><dt>${esc(h)}</dt><dd>${esc(w)}</dd></div>`).join('')}</dl>`;
+}
+/* Jarak garis lurus (haversine) dalam km, satu desimal. */
+function jarakKm(a,b,c,d){
+  const r=Math.PI/180, x=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;
+  return Math.round(12742*Math.asin(Math.sqrt(x))*10)/10;
+}
+/* Ulasan dari Places API: semua teks dari Google di-escape, tautan hanya http(s). */
+function isiUlasan(daftar){
+  const aman=u=>/^https?:\/\//i.test(u||'')?esc(u):'';
+  if(!daftar?.length) return '<p class="nihil">Belum ada ulasan bertulisan</p>';
+  return daftar.map(u=>{
+    const a=u.authorAttribution||{}, nama=esc(a.displayName)||'Pengguna Google', tautan=aman(a.uri), foto=aman(a.photoURI);
+    return `<article class="ulasan"><p class="penulis">${foto?`<img src="${foto}" alt="" width="32" height="32" loading="lazy" referrerpolicy="no-referrer">`:''}${tautan?`<a href="${tautan}" target="_blank" rel="noopener noreferrer">${nama}</a>`:nama}</p>
+    <p>${bintang(u.rating)}<small aria-hidden="true">${+u.rating||0}/5 · </small><span class="sr">${+u.rating||0} dari 5 bintang. </span><small>${esc(u.relativePublishTimeDescription)}</small></p>${u.text?`<p class="teks">${esc(u.text)}</p>`:''}</article>`;
+  }).join('');
+}
 const rupiah=n=>'Rp\u00a0'+Math.round(n).toLocaleString('id-ID');
 
 /* Harga bisa berupa angka atau teks seperti "Rp 10.000 - 15.000"; hasilnya [min, maks] atau null. */
@@ -547,6 +590,7 @@ function kelasHarga(h){
 }
 /* Dalam satu grup cukup salah satu cocok, kecuali fasilitas: semua yang dipilih harus ada. */
 function cocok(p,f){
+  if(f.q&&!`${p.nama} ${p.desa||''} ${p.kec===TAK_TAHU?'':p.kec}`.toLowerCase().includes(f.q.toLowerCase())) return false;
   return (!f.kec.length||f.kec.includes(p.kec))
     &&(!f.tipe.length||f.tipe.includes(namaTipe(p)))
     &&f.fas.every(k=>p.fasilitas?.[k]===true)
@@ -632,9 +676,9 @@ function tabelCuaca(c,diambil,kini,langsung){
   const sisa=(langsung?.ramalan??c.ramalan).filter(x=>waktuCuaca(x.waktu)>=kini).slice(0,8);
   return `<p>Prakiraan untuk desa ${esc(c.desa)}, Kecamatan ${esc(c.kecamatan)}. Bukan titik pantai.</p>
   <p class="meta">${rujuk('BMKG')}<span class="terbit">${langsung?`Diambil langsung dari BMKG, ${hariIni?'':tgl+' '}pukul ${jam} WIB`:`Data cadangan, diambil ${tgl}`}</span></p>
-  ${sisa.length?`<div class="gulung cuaca" role="region" aria-label="Tabel prakiraan cuaca" tabindex="0"><table class="tabel"><thead><tr><th scope="col">Waktu</th><th scope="col">Cuaca</th><th scope="col" class="kanan">Suhu<br>(°C)</th><th scope="col">Angin<br>(km/jam)</th><th scope="col" class="kanan">Kelembapan<br>(%)</th></tr></thead><tbody>${sisa.map(x=>`<tr>
+  ${sisa.length?`<div class="gulung cuaca" role="region" aria-label="Tabel prakiraan cuaca" tabindex="0"><table class="tabel"><thead><tr><th scope="col">Waktu</th><th scope="col">Cuaca</th><th scope="col" class="tengah">Suhu<br>(°C)</th><th scope="col" class="tengah">Angin<br>(km/jam)</th><th scope="col" class="tengah">Kelembapan<br>(%)</th></tr></thead><tbody>${sisa.map(x=>`<tr>
     <td class="rapat">${x.waktu.slice(11,16).replace(':','.')} WIB<small>${hari(waktuCuaca(x.waktu))}</small></td><td><span class="langit">${ikon(ikonCuaca(x.cuaca))}<span>${esc(x.cuaca).replace('/','/<wbr>')}</span></span></td>
-    <td class="kanan">${+x.suhu}</td><td class="rapat">${(+x.anginKmJam).toLocaleString('id-ID')}<small>${ARAH[x.arahAngin]||esc(x.arahAngin)}</small></td><td class="kanan">${+x.kelembapan}</td></tr>`).join('')}</tbody></table></div>`
+    <td class="tengah">${+x.suhu}</td><td class="tengah">${(+x.anginKmJam).toLocaleString('id-ID')}<small>${ARAH[x.arahAngin]||esc(x.arahAngin)}</small></td><td class="tengah">${+x.kelembapan}</td></tr>`).join('')}</tbody></table></div>`
   :'<p class="basi">Prakiraan ini sudah lewat. Buka lagi halaman ini saat tersambung ke internet, atau cek situs BMKG.</p>'}
   <p class="atribusi">Cuaca: <strong>BMKG</strong></p>`;
 }
@@ -646,10 +690,10 @@ const nilaiTeks=t=>{const [a,b]=t.split(', ');return nilai(esc(a).replace(/Rp /g
 /* Nomor sumber selalu di awal baris tanggal, supaya posisinya sama di semua baris. */
 const LENCANA='<span class="lencana">Perkiraan</span>';
 const meta=o=>`<span class="meta">${rujuk(o.sumber)}<span class="terbit">${terbit(tglAsal(o))}</span></span>`;
-/* Baris: [label, isi, asal data, ada angka harga]. Untuk sumber yang sama, lencana cukup di angka terakhir dan tanggal cukup di baris terakhir. */
+/* Baris: [label, isi, asal data, ada angka harga]. Untuk sumber yang sama, lencana cukup di angka pertama dan tanggal cukup di baris terakhir. */
 const susun=b=>`<dl class="grup">${b.map(([l,h,o,angka],i)=>{
   const sisa=b.slice(i+1).filter(x=>x[2]===o);
-  return `<div class="br"><dt>${ikon(IKON_BARIS[l])}${l}</dt><dd>${h}${o&&angka&&!sisa.some(x=>x[3])?LENCANA:''}${o&&(o.sumber||angka)&&!sisa.length?meta(o):''}</dd></div>`;
+  return `<div class="br"><dt>${ikon(IKON_BARIS[l])}${l}</dt><dd>${h}${o&&angka&&!b.slice(0,i).some(x=>x[2]===o&&x[3])?LENCANA:''}${o&&(o.sumber||angka)&&!sisa.length?meta(o):''}</dd></div>`;
 }).join('')}</dl>`;
 function isiMasuk(o,lengkap){
   const h=tulisHarga(o?.harga);
@@ -778,14 +822,21 @@ $$('[data-angka]').forEach(e=>e.textContent=angka[e.dataset.angka]);
 const daftarSumber=nomori(kumpulkanSumber(PANTAI,BERKEMAH,BMKG));
 const ketKec=p=>p.kec_status?` (${esc(p.kec_status)})`:'';
 const namaKec=p=>p.kec===TAK_TAHU?'Kecamatan belum terverifikasi':'Kecamatan '+esc(p.kec)+ketKec(p);
-const km=p=>p.km==null?null:p.km.toLocaleString('id-ID')+' km';
+/* Lokasi pengguna hanya dipakai di browser ini, tidak dikirim ke mana pun. */
+let posisi_saya=null;
+const km=p=>!posisi_saya||p.lat==null?null:jarakKm(posisi_saya.latitude,posisi_saya.longitude,p.lat,p.lon).toLocaleString('id-ID')+' km';
+const teksJarak=p=>p.lat==null?'Koordinat belum ditemukan':km(p)?km(p)+' dari lokasi Anda':'Aktifkan lokasi untuk melihat jarak';
+const selJarak=p=>km(p)||(p.lat==null?'Belum diketahui':'Lokasi belum aktif');
 const AWAS='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5L23 21.5H1z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 9.5v5.5M12 17v2" style="stroke:var(--latar)" stroke-width="2.2"/></svg>';
 const jenisAwas=w=>/terlarang|dilarang|larangan|tidak dibuka untuk umum/i.test(w.kartu+' '+w.teks)?'larang':'hati';
-const fotoGoogle=p=>{const f=GMAPS[p.nama]?.foto?.[0], url=urlFoto(f?.ref,GMAPS_KEY);return url?{url,atribusi:(f.atribusi||[]).map(atribusiAman).join(', ')}:null};
+const fotoSemua=p=>(GMAPS[p.nama]?.foto||[]).map(f=>({url:urlFoto(f.ref,GMAPS_KEY),atribusi:(f.atribusi||[]).map(atribusiAman).join(', ')})).filter(f=>f.url);
+const fotoGoogle=p=>fotoSemua(p)[0];
 /* Foto menimpa ilustrasi, jadi bila foto gagal dimuat ilustrasinya sudah ada di bawahnya. */
-const gambar=(p,tegak='')=>{const f=fotoGoogle(p);return `<div class="gambar">${ilustrasi(p)}${tegak}${f?`<img src="${esc(f.url)}" alt="${esc(p.judul)}" loading="lazy" decoding="async">`:''}<span class="ket">${f?'Foto: Google':'Ilustrasi, bukan foto'}</span></div>`};
+const gambar=(p,tegak='',f=fotoGoogle(p),alt=p.judul)=>{return `<div class="gambar">${ilustrasi(p)}${tegak}${f?`<img src="${esc(f.url)}" alt="${esc(alt)}" loading="lazy" decoding="async">`:''}<span class="ket">${f?'Foto: Google':'Ilustrasi, bukan foto'}</span></div>`};
 document.addEventListener('error',e=>{
   const kotak=e.target.tagName==='IMG'&&e.target.closest('.gambar'); if(!kotak) return;
+  /* Di galeri, foto gagal dibuang; yang terakhir tetap tinggal sebagai ilustrasi. */
+  const lembar=kotak.closest('.galeri figure'); if(lembar&&lembar.parentElement.children.length>1) return lembar.remove();
   kotak.querySelector('.ket').textContent='Ilustrasi, bukan foto';
   if(kotak.nextElementSibling?.classList.contains('kredit-foto')) kotak.nextElementSibling.remove();
   e.target.remove();
@@ -799,14 +850,31 @@ function infoGoogle(p){
   const baris=[['Alamat',esc(g.alamat)||'Belum tersedia'],
     g.telepon&&['Telepon',`<a href="tel:${esc(g.telepon.replace(/[^\d+]/g,''))}">${esc(g.telepon)}</a>`],
     web&&['Website',tautLuar(web,esc(inang(web)))],
-    ['Jam buka',g.jam_buka?.length?g.jam_buka.map(esc).join('<br>'):'Jam buka belum tersedia']].filter(Boolean);
+    ['Jam buka',isiJam(g.jam_buka)]].filter(Boolean);
   return `<div class="gulung"><table class="tabel fakta"><tbody>${baris.map(([l,i])=>`<tr><th scope="row">${l}</th><td>${i}</td></tr>`).join('')}</tbody></table></div>
     ${peta?tautLuar(peta,'Buka di Google Maps').replace('<a ','<a class="tombol-peta" '):''}
     <p class="atribusi">Data dari Google${g.diambil?`, diambil ${tanggal(g.diambil)}`:''}</p>`;
 }
 const petaLink=p=>p.gmaps?`<a href="${esc(p.gmaps)}" target="_blank" rel="noopener noreferrer">Google Maps<span class="sr"> untuk ${esc(p.judul)}</span></a>`:'Belum ada';
+/* Script Google baru dimuat saat detail pertama dibuka. Ulasan tidak disimpan (ketentuan Google). */
+let muatMaps;
+const muatGoogle=()=>muatMaps??=new Promise((ok,gagal)=>{
+  const s=document.createElement('script'), batal=()=>{s.remove();muatMaps=null;gagal(new Error('Google Maps gagal dimuat'))};
+  window.petaGoogleSiap=ok; s.onerror=batal;
+  s.src='https://maps.googleapis.com/maps/api/js?loading=async&language=id&region=ID&callback=petaGoogleSiap&key='+encodeURIComponent(GMAPS_KEY);
+  document.head.append(s);
+});
+async function tampilUlasan(id,kotak){
+  try{
+    await muatGoogle();
+    const {Place}=await google.maps.importLibrary('places'), t=new Place({id,requestedLanguage:'id'});
+    await t.fetchFields({fields:['reviews']});
+    const pihak=(t.attributions||[]).map(x=>atribusiAman(typeof x==='string'?x:x.provider)).filter(Boolean).join(', ');
+    kotak.innerHTML=isiUlasan(t.reviews)+(pihak?`<p class="atribusi">${pihak}</p>`:'');
+  }catch(e){console.warn(e);kotak.innerHTML='<p class="nihil">Ulasan tidak bisa dimuat. Baca lewat Google Maps.</p>'}
+}
 /* Isi data/rating.json: {"Pantai X": {"rating": 4.5, "jumlah": 1234}}. Tanpa file itu RATING kosong. */
-const isiRating=p=>{const x=RATING[p.nama];return x?.rating!=null?`<p><span class="harga">${x.rating.toLocaleString('id-ID')}</span> dari ${(x.jumlah??0).toLocaleString('id-ID')} ulasan</p>`:'<p class="nihil">Rating belum tersedia</p>'};
+const isiRating=p=>{const x=RATING[p.nama];return x?.rating!=null?`<p>${bintang(x.rating)}<span class="harga">${x.rating.toLocaleString('id-ID')}</span> dari ${(x.jumlah??0).toLocaleString('id-ID')} ulasan</p>`:'<p class="nihil">Rating belum tersedia</p>'};
 
 $('#daftar').innerHTML=semua.map(p=>{
   const ada=Object.keys(FAS).filter(k=>p.fasilitas?.[k]===true).map(k=>`<li class="f-${k}">${FAS[k]}</li>`);
@@ -814,16 +882,30 @@ $('#daftar').innerHTML=semua.map(p=>{
   <div class="badan">${gambar(p,ilustrasiTegak(p))}<div class="isi"><h3>${esc(p.judul)}</h3>
     <div class="tempat"><p>${p.kec===TAK_TAHU?'Kecamatan belum terverifikasi':'Kecamatan '+esc(p.kec)}</p>
     ${p.kec_status?`<p>Kecamatan ${esc(p.kec_status)}</p>`:''}<p>${p.desa?'Desa '+esc(p.desa):'Desa belum diketahui'}</p>
-    <p>${km(p)?km(p)+' dari pusat Kota Malang':'Koordinat belum ditemukan'}</p></div>
+    <p data-jarak="${p.no}">${teksJarak(p)}</p></div>
     ${p.peringatan?`<p class="tanda ${jenisAwas(p.peringatan)}">${AWAS}${esc(p.peringatan.kartu)}</p>`:''}${ada.length?`<ul class="tag" aria-label="Fasilitas">${ada.join('')}</ul>`:''}
     ${p.deskripsi?`<div class="cerita"><p>${bertaut(p.deskripsi)}</p>${rujuk(p.deskripsi_sumber)}</div>`:''}<span class="dorong"></span>
     <button type="button" class="lihat">Lihat<span class="sr"> tiket ${esc(p.judul)}</span></button></div></div>
   <div class="sobekan">${isiMasuk(p.tiket_masuk)}${isiParkir(p.parkir)}${isiCamp(p.camp,BERKEMAH[p.no])}</div></li>`;
 }).join('');
-$('#lokasi').innerHTML=`<table class="tabel"><thead><tr><th scope="col">Pantai</th><th scope="col">Kecamatan</th><th scope="col">Desa</th><th scope="col">Koordinat</th><th scope="col" class="kanan">Jarak dari pusat<br>Kota Malang</th><th scope="col">Peta</th></tr></thead><tbody>${semua.map(p=>`<tr data-no="${p.no}">
+$('#lokasi').innerHTML=`<table class="tabel"><thead><tr><th scope="col">Pantai</th><th scope="col">Kecamatan</th><th scope="col">Desa</th><th scope="col">Koordinat</th><th scope="col" class="kanan">Jarak dari<br>lokasi Anda</th><th scope="col">Peta</th></tr></thead><tbody>${semua.map(p=>`<tr data-no="${p.no}">
   <th scope="row"><button type="button">${esc(p.judul)}</button></th><td data-label="Kecamatan"><span>${p.kec===TAK_TAHU?'Belum terverifikasi':esc(p.kec)}</span>${p.kec_status?`<small>${esc(p.kec_status)}</small>`:''}</td><td data-label="Desa">${esc(p.desa)||'Belum diketahui'}</td>
-  <td class="rapat" data-label="Koordinat">${p.lat!=null?`${p.lat.toFixed(5)}, ${p.lon.toFixed(5)}`:'Belum ditemukan'}</td><td class="kanan" data-label="Jarak">${km(p)||'Belum diketahui'}</td><td class="rapat" data-label="Peta">${petaLink(p)}</td></tr>`).join('')}</tbody></table>`;
+  <td class="rapat" data-label="Koordinat">${p.lat!=null?`${p.lat.toFixed(5)}, ${p.lon.toFixed(5)}`:'Belum ditemukan'}</td><td class="kanan" data-label="Jarak" data-sel="${p.no}">${selJarak(p)}</td><td class="rapat" data-label="Peta">${petaLink(p)}</td></tr>`).join('')}</tbody></table>`;
 const kartu=$$('.tiket, #lokasi tbody tr');
+function mintaLokasi(){
+  const ket=$('#gps-ket'), tombol=$('#gps-tombol');
+  if(!navigator.geolocation){ket.textContent='Browser ini tidak mendukung lokasi.';tombol.hidden=true;return}
+  ket.textContent='Meminta akses lokasi…';
+  navigator.geolocation.getCurrentPosition(x=>{
+    posisi_saya=x.coords;
+    $$('[data-jarak]').forEach(e=>e.textContent=teksJarak(perNo.get(+e.dataset.jarak)));
+    $$('[data-sel]').forEach(e=>e.textContent=selJarak(perNo.get(+e.dataset.sel)));
+    ket.textContent='Jarak dihitung dari lokasi Anda.';tombol.textContent='Perbarui lokasi';
+    ScrollTrigger.refresh();
+  },e=>{ket.textContent=e.code===1?'Akses lokasi ditolak. Izinkan lewat pengaturan situs di browser.':'Lokasi tidak bisa dibaca. Coba lagi.'},{timeout:15000,maximumAge:60000});
+}
+$('#gps-tombol').onclick=mintaLokasi;
+mintaLokasi();
 $('#lokasi').addEventListener('click',e=>{const b=e.target.closest('button');if(b) buka(+b.closest('tr').dataset.no)});
 $$('[data-tampil]').forEach(b=>b.onclick=()=>{
   $$('[data-tampil]').forEach(x=>{x.setAttribute('aria-pressed',x===b);$('#'+x.dataset.tampil).hidden=x!==b});
@@ -864,13 +946,13 @@ function rute(awal){
 }
 $('.kembali').onclick=()=>{if(posisi==null){tuju='#cari';location.hash='#cari'}else history.back()};
 
-/* Cuaca langsung: satu permintaan per desa tiap 30 menit, hasilnya disimpan di localStorage. Gagal berarti memakai data tertanam. */
-const UMUR_CUACA=30*60e3, KUNCI_CUACA='bmkg-langsung-1', cobaCuaca={};
+/* Cuaca langsung: satu permintaan per desa tiap 10 menit, hasilnya disimpan di localStorage. Gagal berarti memakai data tertanam. */
+const UMUR_CUACA=10*60e3, KUNCI_CUACA='bmkg-langsung-1', cobaCuaca={};
 let langsung={}; try{langsung=JSON.parse(localStorage.getItem(KUNCI_CUACA))||{}}catch{}
 const isiCuaca=p=>{const c=BMKG.pantai[p.nama], l=langsung[c?.adm4]; return tabelCuaca(c,BMKG.diambil,new Date(),l?.ambil>Date.parse(BMKG.diambil)&&Array.isArray(l.ramalan)?l:undefined)};
 async function ambilCuaca(){
   const antre=[...new Set(Object.values(BMKG.pantai).map(c=>c.adm4))].filter(a=>Date.now()-Math.max(langsung[a]?.ambil||0,cobaCuaca[a]||0)>=UMUR_CUACA);
-  /* Tiga kegagalan berarti BMKG sedang menolak atau jaringan putus: sisa antrean dibatalkan, dicoba lagi setelah 30 menit. */
+  /* Tiga kegagalan berarti BMKG sedang menolak atau jaringan putus: sisa antrean dibatalkan, dicoba lagi setelah 10 menit. */
   let gagal=0; const pekerja=async()=>{for(let a;a=antre.shift();){
     cobaCuaca[a]=Date.now();
     try{
@@ -898,12 +980,17 @@ function buka(no){
     const camp=k==='camp', v=(camp?p.camp?.tersedia:f[k])??null, [t,g]=IKON[v];
     return `<li><svg viewBox="0 0 24 24" aria-hidden="true">${g}</svg><span>${FAS[k]}<small>${camp&&v!==null?(v?'Boleh ':'Tidak boleh ')+rujuk(p.camp.sumber):t}</small></span></li>`;
   };
-  const foto=fotoGoogle(p), w=p.peringatan, lembar=i=>`<div class="sobekan">${i}</div>`;
+  const foto=fotoSemua(p), w=p.peringatan, lembar=i=>`<div class="sobekan">${i}</div>`;
   const lokasi=[['Kecamatan',p.kec===TAK_TAHU?'Belum terverifikasi':esc(p.kec)+(p.kec_status?`<small>${esc(p.kec_status)}</small>`:'')],['Desa',esc(p.desa)||'Belum diketahui'],['Tipe',esc(namaTipe(p).replace('Tipe belum','Belum'))],
-    ['Koordinat',p.lat!=null?`${p.lat}, ${p.lon}`:'Belum ditemukan'],['Jarak',km(p)?km(p)+'<small>garis lurus dari pusat Kota Malang</small>':'Belum diketahui'],['Peta',petaLink(p)],['Sumber',rujuk(p.sumber)||'Belum tercatat']];
+    ['Koordinat',p.lat!=null?`${p.lat}, ${p.lon}`:'Belum ditemukan'],['Jarak',`<span data-jarak="${p.no}">${teksJarak(p)}</span><small>garis lurus, jarak tempuh di jalan lebih jauh</small>`],['Peta',petaLink(p)],['Sumber',rujuk(p.sumber)||'Belum tercatat']];
+  const kredit=f=>f?.atribusi?`<p class="atribusi kredit-foto"><span>Foto: ${f.atribusi}.</span></p>`:'';
+  const galeri=foto.length>1
+    ?`<div class="galeri" tabindex="0" role="group" aria-label="${foto.length} foto, geser ke samping" data-lenis-prevent>${foto.map((f,i)=>`<figure>${gambar(p,'',f,`${p.judul}, foto ${i+1} dari ${foto.length}`)}${kredit(f)}</figure>`).join('')}</div>`
+    :gambar(p)+kredit(foto[0]);
+  const g=GMAPS[p.nama], ulasanBisa=Boolean(GMAPS_KEY&&g?.place_id);
   dlg.innerHTML=`<div class="atas"><span>Tiket no. ${p.no}</span><button type="button" class="tutup" autofocus>Tutup
     <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12"/></svg></button></div>
-  <div class="dalam">${gambar(p)}${foto?`<p class="atribusi kredit-foto">${foto.atribusi?`<span>Foto: ${foto.atribusi}.</span> `:''}<span>Data dan foto dari Google</span></p>`:''}
+  <div class="dalam">${galeri}${foto.length?'<p class="atribusi">Data dan foto dari Google</p>':''}
     <h2 id="judul-detail">${esc(p.judul)}</h2><p>${namaKec(p)}</p>
     ${w?`<div class="awas ${jenisAwas(w)}" role="note">${AWAS}<div><strong>${esc(w.kartu)}</strong><p>${bertaut(w.teks)} ${rujuk(w.sumber)}</p></div></div>`:''}
     <h3>${ikon('ombak')}Tentang pantai ini</h3>${p.deskripsi?`<p>${bertaut(p.deskripsi)} ${rujuk(p.deskripsi_sumber)}</p>`:'<p class="nihil">Deskripsi belum tersedia</p>'}
@@ -916,9 +1003,12 @@ function buka(no){
     <h3>${ikon('cerahBerawan')}Cuaca (BMKG)</h3><div id="cuaca-detail">${isiCuaca(p)}</div>
     <h3>${ikon('bintang')}Rating</h3>${isiRating(p)}
     <p class="atribusi">Rating: <span class="logo-google" role="img" aria-label="Google"></span></p>
+    ${ulasanBisa?`<h3>${ikon('bintang')}Ulasan</h3><p class="atribusi"><span>Paling relevan menurut <span translate="no">Google Maps</span></span></p><div id="ulasan" aria-live="polite"><p class="nihil">Memuat ulasan…</p></div>
+    ${situs(g.tautan_maps)?tautLuar(g.tautan_maps,'Semua ulasan atau laporkan konten di Google Maps').replace('<a ','<a class="tombol-peta" '):''}`:''}
   </div>`;
   dlg.dataset.no=no; lenis?.stop();
   dlg.showModal(); dlg.scrollTop=0;
+  if(ulasanBisa) tampilUlasan(g.place_id,dlg.querySelector('#ulasan'));
 }
 dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.closest('.tutup')) dlg.close()});
 dlg.addEventListener('close',()=>lenis?.start());
@@ -960,8 +1050,8 @@ pil('tipe',tipeAda.map(t=>[t,t]));
 pil('fas',Object.entries(FAS)); pil('harga',Object.entries(HARGA));
 
 function terapkan(gulir){
-  const d=new FormData(form), f={kec:d.getAll('kec'),tipe:d.getAll('tipe'),fas:d.getAll('fas'),harga:d.getAll('harga')};
-  const lolos=new Set(semua.filter(p=>cocok(p,f)).map(p=>p.no)), n=lolos.size, aktif=Object.values(f).flat().length;
+  const d=new FormData(form), f={kec:d.getAll('kec'),tipe:d.getAll('tipe'),fas:d.getAll('fas'),harga:d.getAll('harga'),q:d.get('q').trim()};
+  const lolos=new Set(semua.filter(p=>cocok(p,f)).map(p=>p.no)), n=lolos.size, aktif=Object.values(f).flat().filter(Boolean).length;
   kartu.forEach(k=>k.hidden=!lolos.has(+k.dataset.no));
   titik.forEach((m,no)=>lolos.has(no)?m.addTo(peta):m.remove());
   $('#n').textContent=n+' pantai'+(aktif?' cocok':'');
@@ -972,7 +1062,7 @@ function terapkan(gulir){
     n>letak.length&&`${n-letak.length} dari ${n} tidak ada di peta.`,
     f.fas.length?`${takFas} pantai lain belum punya data fasilitas ini.`:n&&'Pantai yang harganya diketahui tampil lebih dulu.'].filter(Boolean).join(' ');
   $('.kosong').hidden=n>0;
-  $('#saran').textContent=f.fas.length&&takFas?`Kurangi pilihan filter. Data fasilitas ${takFas} pantai belum diketahui, jadi pantai itu tidak ikut muncul.`:'Kurangi pilihan filter untuk melihat lebih banyak pantai.';
+  $('#saran').textContent=f.q?'Coba nama pantai, desa, atau kecamatan lain.':f.fas.length&&takFas?`Kurangi pilihan filter. Data fasilitas ${takFas} pantai belum diketahui, jadi pantai itu tidak ikut muncul.`:'Kurangi pilihan filter untuk melihat lebih banyak pantai.';
   $('#aktif').textContent=aktif?` (${aktif} aktif)`:'';
   $('.tampilkan').textContent=n?`Tampilkan ${n} pantai`:'Tutup filter';
   form.querySelector('.bersih').disabled=!aktif;
@@ -980,12 +1070,13 @@ function terapkan(gulir){
   if(gulir&&$('#hasil').getBoundingClientRect().top<0) gulirKe($('#hasil'));
 }
 form.addEventListener('change',()=>terapkan(true));
+$('#q').addEventListener('input',()=>terapkan(true));
 form.addEventListener('submit',e=>e.preventDefault());
 form.addEventListener('reset',()=>setTimeout(()=>terapkan(true)));
 $('.kosong .bersih').onclick=()=>form.reset();
 const tombolF=$('#bukaFilter');
 const panel=b=>{form.classList.toggle('buka',b);tombolF.setAttribute('aria-expanded',b)};
-tombolF.onclick=()=>panel(!form.classList.contains('buka'));
+tombolF.onclick=()=>{const b=!form.classList.contains('buka');panel(b);if(b) gulirKe($('.panel'))};
 $('.tampilkan').onclick=()=>{panel(false);tombolF.focus({preventScroll:true});gulirKe($('.kepala-hasil'))};
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&form.classList.contains('buka')){panel(false);tombolF.focus()}});
 document.addEventListener('click',e=>{if(!e.target.closest('.panel')) panel(false)});

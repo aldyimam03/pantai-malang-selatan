@@ -75,8 +75,8 @@
   "diambil": "2026-12-30"
  },
  "Pantai Gragalan": {
-  "rating": 5,
-  "jumlah": 4,
+  "rating": 4.3,
+  "jumlah": 3,
   "diambil": "2026-12-30"
  },
  "Pantai Jago Kereng": {
@@ -387,6 +387,116 @@
  "Teluk Bidadari": {
   "rating": 4.1,
   "jumlah": 22,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Kanjaran": {
+  "rating": 5,
+  "jumlah": 6,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Pasang": {
+  "rating": 4.5,
+  "jumlah": 66,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Songndek": {
+  "rating": 4.3,
+  "jumlah": 3,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Kondang Bandung": {
+  "rating": 4.5,
+  "jumlah": 160,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Bakung": {
+  "rating": 4.7,
+  "jumlah": 12,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Nglurung": {
+  "rating": 4.7,
+  "jumlah": 20,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Watu Lawang": {
+  "rating": 4.4,
+  "jumlah": 121,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Padas Pecah": {
+  "rating": 4.6,
+  "jumlah": 14,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Kedung Celeng": {
+  "rating": 4.6,
+  "jumlah": 330,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Ngledakan Ciut": {
+  "rating": 4.7,
+  "jumlah": 50,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Weden Ciut": {
+  "rating": 4.6,
+  "jumlah": 13,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Seling Kates": {
+  "rating": 4.5,
+  "jumlah": 94,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Taman Ayu": {
+  "rating": 4.8,
+  "jumlah": 51,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Mahadewi": {
+  "rating": 5,
+  "jumlah": 36,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Kali Apus": {
+  "rating": 4.3,
+  "jumlah": 26,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Wedi Abang": {
+  "rating": 4.5,
+  "jumlah": 11,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Perawan Sidoasri": {
+  "rating": 4.4,
+  "jumlah": 266,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Banyu Anjlok": {
+  "rating": 4.5,
+  "jumlah": 1039,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Seling Ombo": {
+  "rating": 4.5,
+  "jumlah": 133,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Watu Hoyak": {
+  "rating": 4.5,
+  "jumlah": 6,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Mrutu": {
+  "rating": 4.6,
+  "jumlah": 16,
+  "diambil": "2026-12-30"
+ },
+ "Pantai Ceruk": {
+  "rating": 4.5,
+  "jumlah": 13,
   "diambil": "2026-12-30"
  }
 }

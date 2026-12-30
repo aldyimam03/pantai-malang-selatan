@@ -18,7 +18,7 @@ const isi = {
   LENIS: skrip(baca('lib/lenis.min.js')),
   THREE: `<script>window.__THREE_SRC=${aman(baca('lib/three.module.min.js'))}</script>`,
   DATA: `<script>window.PANTAI=${aman(JSON.parse(baca('data/pantai.json')))};window.BERKEMAH=${aman(json('data/berkemah.json'))};window.GARIS=${aman(JSON.parse(baca('data/garis-pantai.json')))};window.GMAPS=${aman(gmaps)};window.GMAPS_KEY=${aman(kunciMaps)}</script>`,
-  // Rating hanya dari data/rating.json bila file itu ada. Dari API Google, halaman hanya memanggil foto.
+  // Rating hanya dari data/rating.json bila file itu ada. Dari API Google, halaman hanya memanggil foto dan ulasan.
   BMKG: `<script>window.BMKG=${aman(json('data/bmkg.json'))};window.RATING=${aman(fs.existsSync(path.join(__dirname, 'data/rating.json')) ? json('data/rating.json') : {})}</script>`,
 };
 let html = baca('web/template.html');
@@ -34,7 +34,7 @@ blok.forEach(s => new vm.Script(s));
 const templat = baca('web/template.html');
 assert(!/<(script|img|iframe|source)[^>]+src=["']?(https?:)?\/\//i.test(templat) && !/<link[^>]+href=["']?https?:/i.test(templat) && !/url\(["']?https?:/i.test(html), 'ada sumber daya eksternal');
 
-const uji = vm.runInNewContext(/<script id="logika">([\s\S]*?)<\/script>/.exec(templat)[1] + ';({atribusiAman,urlFoto,rentang,kelasHarga,cocok,pecahSumber,kumpulkanSumber,nomori,isiCamp,isiMasuk,bertaut,tabelCuaca,ubahBmkg,ikonCuaca,JALUR})');
+const uji = vm.runInNewContext(/<script id="logika">([\s\S]*?)<\/script>/.exec(templat)[1] + ';({atribusiAman,isiUlasan,isiJam,jarakKm,urlFoto,rentang,kelasHarga,cocok,pecahSumber,kumpulkanSumber,nomori,isiCamp,isiMasuk,bertaut,tabelCuaca,ubahBmkg,ikonCuaca,JALUR})');
 const sama = (a, b) => assert.equal(JSON.stringify(a), JSON.stringify(b));
 sama(uji.rentang('Rp 10.000 - Rp 15.000'), [10000, 15000]);
 sama(uji.rentang('5-10 ribu'), [5000, 10000]);
@@ -78,12 +78,18 @@ const segar = uji.tabelCuaca(contohCuaca, cuaca.diambil, awal, { ambil: +awal, r
 assert(baris(segar) === 9 && segar.includes('Diambil langsung dari BMKG, pukul'));
 assert.throws(() => uji.ubahBmkg(jawaban, 'y')); assert.throws(() => uji.ubahBmkg({ data: [] }, 'x'));
 assert(uji.tabelCuaca(undefined).includes('belum tersedia'));
-// Key hanya boleh ada di window.GMAPS_KEY, dan satu-satunya endpoint Google API adalah foto.
+// Key hanya boleh ada di window.GMAPS_KEY, dan endpoint Google API hanya foto dan Maps JavaScript (untuk ulasan).
 assert(!/AIza[\w-]{10}/.test(html.replace(`window.GMAPS_KEY=${aman(kunciMaps)}`, '')), 'kunci API ada di luar window.GMAPS_KEY');
-assert(!/places\.googleapis|maps\.googleapis\.com\/(?!maps\/api\/place\/photo\?)/.test(html), 'panggilan API Google selain foto');
+assert(!/places\.googleapis|maps\.googleapis\.com\/(?!maps\/api\/(place\/photo|js)\?)/.test(html), 'panggilan API Google selain foto dan ulasan');
 assert(uji.urlFoto('a&b', 'k') === 'https://maps.googleapis.com/maps/api/place/photo?maxwidth=800&photo_reference=a%26b&key=k' && uji.urlFoto('a', '') === '');
 assert.equal(uji.atribusiAman('<a href="https://maps.google.com/x">A &amp; B</a><img src=x onerror=1>'), '<a href="https://maps.google.com/x" target="_blank" rel="noopener noreferrer">A &amp; B</a>');
 assert(!/<(script|img)|javascript:|onclick/i.test(uji.atribusiAman('<a href="javascript:alert(1)" onclick="x">y</a><scr<b>ipt>')));
+const ulasanJahat = uji.isiUlasan([{ rating: '5"', text: '<img src=x>', authorAttribution: { displayName: '<b>', uri: 'javascript:alert(1)' } }]);
+assert(!/<img|<b>|javascript:/.test(ulasanJahat) && uji.isiUlasan([]).includes('Belum ada ulasan'));
+assert(uji.isiJam(Array.from({ length: 7 }, (_, i) => 'H' + i + ': Buka 24 jam')) === 'Setiap hari: Buka 24 jam' && uji.isiJam(['Senin: <b>']).includes('&#60;b') && uji.isiJam(null).includes('belum tersedia'));
+assert(uji.cocok({ ...p, nama: 'Pantai Ngliyep' }, f({ q: 'ngli' })) && !uji.cocok({ ...p, nama: 'Pantai Ngliyep' }, f({ q: 'zzz' })));
+assert(uji.cocok({ ...p, nama: 'Pantai X' }, f({ q: 'bantur' })));
+assert(uji.jarakKm(-8, 112, -8, 112) === 0 && Math.abs(uji.jarakKm(-8, 112, -9, 112) - 111.2) < 0.2);
 // Tiket di hero memuat label Camp, jadi semua pantainya harus boleh berkemah.
 const hero = [.../const pilihan=\[([^\]]+)\]/.exec(templat)[1].matchAll(/'([^']+)'/g)].map(m => 'Pantai ' + m[1]);
 for (const nama of hero) assert.equal(data.find(p => p.nama === nama)?.camp.tersedia, true, `${nama} di hero tidak boleh camp`);
@@ -96,7 +102,7 @@ const kontras = (a, b) => { const [x, y] = [terang(token[a]), terang(token[b])].
 for (const t of ['tinta', 'tinta-2', 'laut']) for (const l of ['buih', 'kertas', 'pasir', 'mint']) assert(kontras(t, l) >= 4.5, `kontras ${t} di ${l}`);
 assert(kontras('tinta-tombol', 'karang') >= 4.5, 'kontras tombol');
 const bantur = data.filter(x => uji.cocok(x, f({ kec: ['Bantur'] })));
-sama([bantur.length, bantur.filter(x => x.kec_status).length], [14, 10]);
+sama([bantur.length, bantur.filter(x => x.kec_status).length], [27, 0]);
 
 fs.writeFileSync(path.join(__dirname, 'tiket-pantai.html'), html);
 console.log(`tiket-pantai.html ${(Buffer.byteLength(html) / 1024).toFixed(0)} KB, ${blok.length} script lolos sintaks, uji logika lolos`);

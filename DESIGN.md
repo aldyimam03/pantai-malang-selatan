@@ -493,9 +493,9 @@ Dialog yang masuk dari kanan selama .5s dengan kurva `cubic-bezier(.16,1,.3,1)`.
 Berisi tabel semua sumber (nomor, media, tanggal terbit, pantai, tautan), catatan per pantai dalam baris yang bisa dibuka, serta lisensi dan merek. Kartu dan detail hanya memuat nomornya, dalam kotak pasir kecil setinggi 20px dengan area tekan yang lebih luas (kertas bila berada di dalam kotak peringatan). Menekan nomor membuka halaman ini dan menyorot barisnya dengan mint.
 
 ### Aturan harga
-Setiap harga tersusun dari atas ke bawah: angka dengan satuan, badge "Perkiraan" di baris sendiri, lalu nomor sumber dan tanggal terbit.
+Setiap harga tersusun dari atas ke bawah: angka dengan satuan, badge "Perkiraan" di kanan atas sejajar angka, lalu nomor sumber dan tanggal terbit.
 - **Angka:** `Rp 20.000 / orang`, dengan spasi tak terputus setelah `Rp` dan pemisah ribuan titik. Rentang memakai tanda pisah. Parkir motor dan mobil, serta berkemah, biaya camp, dan sewa tenda, masing-masing satu baris berikon.
-- **Badge "Perkiraan"** (pasir dengan garis karang 1.5px, radius 4px, berat 600): wajib untuk setiap angka harga, termasuk "Gratis". Bila beberapa baris berasal dari sumber yang sama, badge dan asalnya ditulis sekali di baris terakhir.
+- **Badge "Perkiraan"** (pasir dengan garis karang 1.5px, radius 4px, berat 600): wajib untuk setiap angka harga, termasuk "Gratis". Bila beberapa baris berasal dari sumber yang sama, badge ditulis sekali di baris pertama (kanan atas) dan asalnya sekali di baris terakhir.
 - **Tanggal:** "Diterbitkan 12 April 2026" dengan bulan ditulis lengkap, atau "Tanggal tidak diketahui".
 - **Data kosong:** tulis "Belum diketahui" dengan warna #465a61, tanpa badge.
 - **Nilai 0:** tulis "Gratis", tanpa satuan, tetap dengan badge, sumber, dan tanggal.
@@ -504,7 +504,7 @@ Setiap harga tersusun dari atas ke bawah: angka dengan satuan, badge "Perkiraan"
 **Aturan Kosong Bukan Gratis.** Data kosong dan nilai 0 adalah dua keadaan berbeda, dan tidak boleh saling menggantikan di kartu, detail, filter, maupun tiket 3D.
 
 ### Aturan cuaca
-- Prakiraan BMKG berlaku per desa dan tersedia untuk 44 dari 92 pantai. Teksnya selalu menyebut desa, kecamatan, dan "Bukan titik pantai."
+- Prakiraan BMKG berlaku per desa dan tersedia untuk 96 dari 107 pantai. Teksnya selalu menyebut desa, kecamatan, dan "Bukan titik pantai."
 - Saat halaman dibuka, prakiraan diambil langsung dari `www.bmkg.go.id/publik/cuaca/{adm4}`, paling sering sekali per desa tiap 30 menit, dan disimpan di `localStorage`. Setelah tiga kegagalan, sisa permintaan dibatalkan sampai putaran berikutnya.
 - Bila gagal, tabel memakai data tertanam. Asal datanya selalu tertulis: "Diambil langsung dari BMKG, pukul 14.05 WIB" atau "Data cadangan, diambil 30 Desember 2026".
 - Tabel hanya memuat waktu yang belum lewat, paling banyak delapan baris. Bila semuanya sudah lewat, tabel diganti satu kalimat tebal yang menyarankan membuka lagi saat tersambung atau mengecek situs BMKG.

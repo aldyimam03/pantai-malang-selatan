@@ -530,11 +530,11 @@
   "diambil": "2026-12-30"
  },
  "Pantai Gragalan": {
-  "place_id": "ChIJUQOpi5SueC4RsEN4VscoQFw",
-  "nama_google": "Pantai Gragalan ꦥꦼꦱꦶꦱꦶꦂꦒꦿꦒꦭ꧀ꦭꦤ꧀",
-  "alamat": "HFXW+J95, Sumber Rejo, Bandungrejo, Kec. Bantur, Kabupaten Malang, Jawa Timur 65179, Indonesia",
+  "place_id": "ChIJmUl0OR-qeC4RfCxBE-HaGps",
+  "nama_google": "Pantai Gragalan",
+  "alamat": "HHMX+34G, Hutan, Gajahrejo, Gedangan, Kabupaten Malang, Jawa Timur 65178, Indonesia",
   "telepon": null,
-  "website": "https://www.facebook.com/PantaiGragalan",
+  "website": "https://www.facebook.com/GragalanAlit",
   "jam_buka": [
    "Senin: Buka 24 jam",
    "Selasa: Buka 24 jam",
@@ -544,22 +544,30 @@
    "Sabtu: Buka 24 jam",
    "Minggu: Buka 24 jam"
   ],
-  "tautan_maps": "https://maps.google.com/?cid=6647357886613177264",
+  "tautan_maps": "https://maps.google.com/?cid=11176486085498842236",
   "foto": [
    {
-    "ref": "Af18TIoSJYUIFpmNHo8zeeJzl1h-SQH3hVzorwI51R06qN6YHfjto-7FaeElXRGLKNDLCp3UA1U_OGZ5cmtZ-PUp-YYbluipxh3s2bUTVBHf3-4JwyAFaE8JVHn5O_lzt9M94hFOZ4HDDTmhXRhX38imuU0r-kYRS1nkyXtJxomuqeaghnuHpMUn5BzRIclgj8O3NOg2RjOkvtXlEKAiKQh8sXXEoxAATLG3oD-mauEfRWw0Pf8jOdE79wdtAvGr4I0RmnUiGod_UT5LupW_oZ29jNOO9gG8Eyz_62uBLO0NBxwcdkK2Vwq5_G7klTX0eDoe0ELULNRfAj0iMuCXrc9H-gh1f9PFt0RtHReYqYFHetNCLQ69erhyxlyDi30UAeUvzD_hdtwEKWYdnc97_2B87Ksy9dBxY8yZ06cjFiSdUq4Apg",
-    "lebar": 679,
-    "tinggi": 452,
+    "ref": "Af18TIqBxS_yoHmP3V94C-y9zLMOvJZUB-6aiIj6eWwWuXI1lGffeh-128miQPHSrlxHjbRlxI8qNT_QmiqucW7w2YYr_C_DDujnqGj0tr8LL5xNh-66L1mveEte1SYwR3SMRI8WUFm9oB48uwBumy7ryF-aUIK0xE5tQ4abypvEcT1564JY5gC5qS8f_8QeIX0YLa5I-fF3udWp6qbxrbp9tAtigrwKuhWSnZyIwefobGZYKT0A-1pEY6_R9SXAM2BtB6yOFSM1v5Sv2DIajnm5XOat5HSiiRo2J_Eykw9zZ3uGPfQnY0Ytl8pAUyzsrxK2oDVfBPX806kGHuq4ZVw-sv442UuF2uLXmOQwb07CnLiVQFw4vPmFIEM1KFH1JquhcmZQTxYElafbPtM-_0YJkOKRHRM",
+    "lebar": 3096,
+    "tinggi": 3096,
     "atribusi": [
-     "<a href=\"https://maps.google.com/maps/contrib/100846380418883514390\">Pras Setyo</a>"
+     "<a href=\"https://maps.google.com/maps/contrib/101523799207115890129\">gondoell 23</a>"
     ]
    },
    {
-    "ref": "Af18TIrbLSfwmtHRLINRbCt-lkYZLfF_w9xDrVRynIBzcasXym3FPXRu90TnHpUr4OyiRUDO6IOrphz2C_3xt1rgnAzQY8QNKfC9g7vfJx-t5w9BqQLMPiwZH4gEMi5SuBTHQnQRm0LGPMS5JJFF18nF-8uoBgtklbXlxyavhOW4POrB9Bwib-F2K5pBeKXT0AQJlPJoXbrIQ83wMdk1-gm8zyOFTpg5ANqymvUuvLMqfdBSm-IrMXVr-viZeGsHf0EqdLUgss5nmg_ziCmtk9nRftMPciHfqkYCL4gF3KjxfkIBwY6Ud2d5-ZmYL6EXPJySTnkM0IbsI0wrc-d3LVvgMMVcZa7nbk-wH5CvulpeTzKEeFJ8oI-MaPkgan4t6yYx3VMPcc4LydMpxQ3TXruZeKIWqvmxWw-7tgCIVc-Qv6t-",
-    "lebar": 554,
-    "tinggi": 554,
+    "ref": "Af18TIpHpSBU4nGi9_9_RQ6M9b_KkcPbGUg6hzfiddVwO_8B36Y1uCaJJNi8gM3IUQoy7upQwRhbP5oxOHcjXFCRmsoAhKtMveDEKtGhniJG9MVv9xHGEsqVz1JpLBP9unMaPwMzppI8nANTDFkvQtTCwMSUNFlprYg0B_qsMTf6yszJWl5PamW8WFFp2KEg8YhAki74UQSrUKAbpwGuh9pTBUgFBvEBzcdGoMCAp2wzSfkgFkV1rEK4aftxELA0C7SgvD_W7XbfhBG46H5NQc4hhXywkf9ANQQ4qOnfs_LlfhEOWI5joy6jg8n7RUMQ8Az8RLFz3fEB_CIb6sd-qTWOT0EWm-1NCTdub_U8BkPtbrQzWaIVDgH909LcXg7sjkGIMo7STV5pdbcNVt1aL7F1kRi9LA",
+    "lebar": 3096,
+    "tinggi": 3096,
     "atribusi": [
-     "<a href=\"https://maps.google.com/maps/contrib/100846380418883514390\">Pras Setyo</a>"
+     "<a href=\"https://maps.google.com/maps/contrib/101523799207115890129\">gondoell 23</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIoAWzbjaLmAYaeJbXrNvVFfMWO0esqj15dqfNKcjtPj1xxcODWRyT6WnL3vgK2RwGZGaZiKP79GCz2UgaT6RVSJb73ONSQi9weI-Kb8O7YHm-vrHDEumaMXO0P76WmeIqjwVQSjMB23nyIHKQocG9ViGxZj-KKBAxyzovSiC2CCz6MivP-NAOkHHMfKSpEFhOG3hCWyT-nsGmHO-7XYTLJiUfcb4lfy9sTXJc07_NBRBKMZ6PEb9J8dZtpmIUQ8Sht3Zsvh8Wpkzp8DIqlbfz4KGzl31R1ic7Gdir7XvczhMeEtc7t0s-Zr8Xiakt3KI_-s-4NHRtjfRcfuusYPe91lf_96m6G_YJ3XtdgaBUisuKneyG1YTytTHVKObYwcsAWoT5e0iP7y0vVB8RuQZ8rmA5M",
+    "lebar": 3096,
+    "tinggi": 3096,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/101523799207115890129\">gondoell 23</a>"
     ]
    }
   ],
@@ -3025,6 +3033,888 @@
     ]
    }
   ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Kanjaran": {
+  "place_id": "ChIJH21otzAB1i0R3HCEQu-5r84",
+  "nama_google": "Pantai kanjaran",
+  "alamat": "Unnamed Road, HJ9C+P3G, Hutan, Gajahrejo, Gedangan, Kabupaten Malang, Jawa Timur 65178, Indonesia",
+  "telepon": null,
+  "website": null,
+  "jam_buka": [
+   "Senin: Buka 24 jam",
+   "Selasa: Buka 24 jam",
+   "Rabu: Buka 24 jam",
+   "Kamis: Buka 24 jam",
+   "Jumat: Buka 24 jam",
+   "Sabtu: Buka 24 jam",
+   "Minggu: Buka 24 jam"
+  ],
+  "tautan_maps": "https://maps.google.com/?cid=14893326930001817820",
+  "foto": [
+   {
+    "ref": "Af18TIrGntpJVZza8UDd0giL3B6nWHcXrWkpqMqGfH6r22z8Mpk2tozksSQZNzWN3umIr_hmhU-rd-aD-mMOrlVDrfm12y1EWKCxWHM2eHarhhQgDpxvaveySgU9QiKNzKx8bokushWPP85fNIhg4TFqc8MHKUX7rh52DbgDQQHTUDN07MmYwnrMocvgDShA6HzOhtI-xJxn_LRc8uWV6z6AvMQWBuS70FVA6T2OEVF9VscbouNsIIuFodTQH4KZIN5impM4_PVoRczPVPP504VY_iE_P65fZArDmg33X6SVHw3Po19styXaILpi_wE5Ta53cyd_typmH5ZgEleUk2BOIsTTYQo79T25yE4GJr503Isqbq1k9tqQ-3VLgLEZtfLykSSI6t7pAQJiECWmEAfFXiRfl0X-",
+    "lebar": 605,
+    "tinggi": 443,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/107108248879274266128\">Mint Why</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIp0UBPWjMqBqwpnI1y2uVBFxRnoarryrL_ytIgglue3C83VBxoyoknYxlLvF8_cdBRMZawGjyZXBn8rWNIzo7Vo1fHsLRGYzSKJA-D1Sa6ZEKwJ8FIgquQacqGQsOZGdcm6RLd_yLtxMR5QLbsL0bgC9S-OInBFnGhXH8h83yEQNTpIu3xXrNQOaNeQA47sR61DB54HmGqO1KrJqa2rH4OyEyfRJKYnlyBTlXmHWYFNdZvT-NDhEYHCO3kSgU6sty_OAsR202QRGu2EyOPGoWJ8oqa0bUJwJSOhJuX3jhuJSB8HLN0HSIR6Y52eegYkC0Sp6qfn2dtns5iVgtknMDWwCcAIu2Rgf_NXSoTNUXxcEEmdkMDHFmSpxu-7vo_PfTgzosawqko5zGKN9j74PjW9GeE",
+    "lebar": 3024,
+    "tinggi": 4032,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/111421884042097637634\">massool</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIply7weAz7tPDBnAMCzpSBcIw8i3sHM4t-uvl9sqoYwiqRsGhzFdAc2g8RYJKYHVOSVnCZOOT1jRYWw8HagQP6iaFcn7IkP_Z5YbZqPdaNnMR1upzxuYz6VP4yaeoMeC6BEz1UNUAkNjFX5RMG8RiDXuVe__RzcsmT0oIFCJz0TI8xdO51iXe0kLU-slYoQ7pFwAhbzjxLltru1VGHsOEE4lOMcfVosZfXUyFePOuvmbwr6HnGruT1PuNG8fp49aJ40w0Hqy3C8PEyvkCGlOJoctCTJWOswsG5VRe1WzYoQZwJZ_LcgCcpTVjHKeHihabAv6KSgpZTchvh-b3fCRuDEWRHQeaDZa9NqfLjn87M3l1ntlSdLwIM004EhWUfqulu8wlRBiRcASZt5Oty_g7Ln6grOiDc",
+    "lebar": 1816,
+    "tinggi": 4032,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/118092433666263797086\">Muhammad</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Pasang": {
+  "place_id": "ChIJEztyMg-qeC4RQvr5GnEcYkM",
+  "nama_google": "Pantai Pasang",
+  "alamat": "Pantai Pasang, Hutan, Gajahrejo, Gedangan, Malang Regency, East Java 65178, Indonesia",
+  "telepon": "0857-4960-2717",
+  "website": "http://www.survive-giezag.org/",
+  "jam_buka": null,
+  "tautan_maps": "https://maps.google.com/?cid=4855474620368288322",
+  "foto": [
+   {
+    "ref": "Af18TIqXJPZxM95EGlt5FNuAPvae3_f71v6N0Y4TDAm0oXRCcunfNSWHDnJFg0SabMsYb1i1kc2K508MmDjJkYsoRQ6UJBhpcxtK5oznxkHKBU7ekUBH-9sOfYaG62WzpIFIzKzVA7ARuT15WpFO7J0PCbyu6MW58uxei5hRkKlOo0ovZLcNHbW_nEgaRHmo-sMVysaoREgnfcpjV9gO6fvngQ1lH_UwvmkYt-myy_yrc0iYAYehNy6RPHnKxJj4G0RyX0vUnWwA18dMa2TpHiQENg4bgNtifcvUb231TtO-xLfPsmYvE7ABnr5-wgk-7CwLcmxnWlc6ny6L4_cVEr0r7DI1Md0Ose3nFZUral26UQTz-TQOh9h9z8zhnU_FgvY81L4nqTkWKhPYjO3RWJFS5QrUgrFpADo",
+    "lebar": 3456,
+    "tinggi": 4608,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/102375442916740425270\">Goospery</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIoehKgzivU6Sm1PhsHfhZ20LTfrWeHjSkMwtrSAv2xVOxlhuvm6COrKD2tcZrn4VxXjtfgYojXnLBep-qhia5N6Xq9RnjT3jt7uvFmVGMUx_neyqHHoLCyfYqeAisjyIevhtXPfKSOyHE_XNYMoLVPIjNk7SBHr04SvnZ0WeKAGFgYXJ57GJTk_t2U6SGSMVc_Nbl3P3kUpmO_A-IW6lPms6FmNR3qx0AWvZ12dv-ym1H2qc0TsHeUWHWnCb7XH1t25H08N2gzsO8zLfQRquvb1W2pEzt4zOPbhTEc2z7clpRLlLGlIjRbXNG1iwtplKWZjmDaXm6ewHCPE0uLZAKgt2WbtuJdFhTQ3laPcFOKUGsMO9r3ZXNOZO23iXWr5xfQL7oOm2VmysU3V_R7-7MoD3iY",
+    "lebar": 4032,
+    "tinggi": 3024,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/111421884042097637634\">massool</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIro0iyefteGzV6KTjXq2dgwyBC67IobTWilCCwnzZlHxradTMibHLe-Ein8-cgwDCw2Ky11qqayN-aJRlhN9rZDF65BikgkExqO0tM7CBubkFsVIDJe256JQyTXcX7ncpIeL6AhcRGlBFMmP7g-WztxT2OicUvmSQe8Ez4ohWVFc7Ns6w-BpK2jK5ZwBLOselIoBeRtesl5pibpP1Vvo-iaEwnvFlJiO9AU76NHIeeyfMjS5jfTQHbzVd1N91vVcYeekFwrhTn4xu86W3YskKBDeLdJaBX6fpTjHBQxMKkiFQm7l7fhFxP1vMPZtP06gNmDlnSwsaD0_BNzujUQw2ms_aYiNHB7w0Sl_E2yHskmiHQR1jRDXvabHtzA8_nHjmt0JzxPgPJP_5aGbYrJM4nKuCqhobc",
+    "lebar": 4128,
+    "tinggi": 2322,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/110517577172708731875\">Heri Suprastiyo</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Songndek": {
+  "place_id": "ChIJIbjqHZOueC4RmX-Oxd2YC7c",
+  "nama_google": "Pantai Songndek",
+  "alamat": "Pantai Songndek, Bandungrejo, Kec. Bantur, Kabupaten Malang, Jawa Timur 65179, Indonesia",
+  "telepon": null,
+  "website": "https://www.facebook.com/Pantai-Sondek-823615004416622/",
+  "jam_buka": null,
+  "tautan_maps": "https://maps.google.com/?cid=13189804011954274201",
+  "foto": [],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Kondang Bandung": {
+  "place_id": "ChIJS2-iN1qweC4RgXJb_NW5Y_Y",
+  "nama_google": "Pantai Kondang Bandung",
+  "alamat": "Pantai Kondang Bandung, Sumberrejo, Purwodadi, Kec. Donomulyo, Kabupaten Malang, Jawa Timur, Indonesia",
+  "telepon": "0813-3318-3380",
+  "website": "https://www.facebook.com/KondangBandung",
+  "jam_buka": null,
+  "tautan_maps": "https://maps.google.com/?cid=17754238484737651329",
+  "foto": [
+   {
+    "ref": "Af18TIrrRM3KfjVRTiXwBhsazctOaVcrZPcdCdbisNf8B_gYIGcIgUJs3qxa0HyyfMmBUdysnHkTfDVI6hlLa7wziqOIFQlulB1qGF9gA7jCelBb2DEKLGok3tejPYBmZC41E75KtA8WDDSS3VkzzwpE7Wvang98gjHACUdu9_GWRNekmseCvTy9Isg5WhC9-hEV-8A6JkcmfsNUi8Wnnu0nOyjVsWXC6qmzOSysX3MkmXRyPCRl-LEIbMtJtsgX2T6cMktabKn-c2ZbXsflmbOYEIexY70R-f6L1mEP86G5OF9VJQM_o57FhFdmLIqn3OlszH_GghDYLsAnH-l0tLeAm51VFj5DifmTUxxcA1mAp-Tx07R-i5UVhXvU4x5l9-wePSjZvrFlYA48mFFvUy8Xa4_BxKs",
+    "lebar": 4160,
+    "tinggi": 3120,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/106487517719067778651\">Mitha</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIqD5kxAWl6PrZWOuY13X13I6azJuiCV9QO4gKeU1BgMTXIQMdRTUzqX6p0JyWJ9mnbCuwXljNQq2SpOiU50wjaya0LDxSRp_bBKh-UXQPnJSUlg8nY3TyZvEKRsXx7-XOzPWB-YFlYmyNyr9W3lWPQu265OkD9vA85S5NX6nUHGwRuCxc5tRf-lGxxIBHVRLiENaC07oHGwJTXxfaRMztDB-vIiUpwdy0okRzWyGYIWx0Xzk_2RiRMsFe-FLGcOjpCb9EUBUgo_5rkXLPGpu-TSi1woL1rTfaPS06CN7BpQ4P9pWIrkAQxVCTler7KxPLVHrYo9PcUqICHy72VcMMb5q6XherQ--ocDEu6d22caw90_Un2kvWf8AlAJ6Ts6K7plMslY88uzeT-BGmbuWBXBeVPy5jE",
+    "lebar": 693,
+    "tinggi": 1232,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/109812761882891796923\">momon jerdarat</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIpWq1EKlfyR77FVS6CxPanKgwhsUV2o-Y0TEOqmyolVkCLXmMIfE2iO5tmpKbcur1PFuyKQS_MjhufWnn2fuqxd9nHmvb6YF-PcArE--IkPHrT7DeRQtwyINoupY0jbMVs3Y3z62EyVI8GP3VeF6gLX1PjziNJbVHRocyVS37tFF2otYXLu5U0dKtfKVAe_zsh0CeYcn7Tj2XKWfvBJy82Ga1IGT2J24g-ZYOP5Hr0M9rwVDCEUVqycfADhAkOa0qB2ay-fZpJHVHA90SDTr9PpvEcEZSuyG1ybWd-fbvTT2ctAEr3IvOtRJXkN9JEjfZTQ7bDRHhhwFTHD9E1qxBUIf3rjmgblJiaGBmz0d6K-9A40wo1oWLFuwtMfsx1yf_Wm-iH3C81GcV6tGYefYarDcssKpHg",
+    "lebar": 960,
+    "tinggi": 539,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/103150949268201787284\">Miracle Project</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Bakung": {
+  "place_id": "ChIJZ3S8YveweC4R36qo0lZsnCM",
+  "nama_google": "Pantai Bakung",
+  "alamat": "Pantai Bakung, Sumberrejo, Sumberoto, Donomulyo, Malang Regency, East Java 65167, Indonesia",
+  "telepon": "0813-3318-3380",
+  "website": "https://www.facebook.com/BakungBeach",
+  "jam_buka": [
+   "Senin: Buka 24 jam",
+   "Selasa: Buka 24 jam",
+   "Rabu: Buka 24 jam",
+   "Kamis: Buka 24 jam",
+   "Jumat: Buka 24 jam",
+   "Sabtu: Buka 24 jam",
+   "Minggu: Buka 24 jam"
+  ],
+  "tautan_maps": "https://maps.google.com/?cid=2566045007851596511",
+  "foto": [
+   {
+    "ref": "Af18TIqlD8Ne0SVhw7Q7GD0DeCG7VXuoKSquW_UdhcyRA6Rc0Suun2U-hakujUMXggpbFUllYQ2B9M78mmDomvcB510PwWsR9pdmutKTXMNtJGu8T4LkkjevPn7QylaL0dtXlNJCyP7LvGP4LBHvH4LsAX0iVPjzJXYEEPX2qoQ3PbjDvtLzYw3NfzFNSKJ6OWzdNlfUFjW7wJzk7bKB6BiZnK1HrIVord_dxdIjRFXkoPJpYfNeX70iKgEmg2Phx6UMeEJTjCBrP-LMOiBPfte98DbUsbZm9X4_8opOoBZpHutcEsYAtwK9qwt7NJnkD-02hxdXNsJ22IbFj0E_VjFxgBq-jgVZ5hGvjdbfhR1yPr6NIHT-wO32x_WiG5JCqBEjYvRpUrUzpFePXnh9nwiocuh6Zp0",
+    "lebar": 4208,
+    "tinggi": 2368,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/117473043338946763286\">Xrizal CalaVa</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIoyt3WSG3IJJG16rk-Z90YW4ivue99iUR9r6aRRp-5mVY_gW-HYUlV_z9zUW08clmxJArrOqelceSzKjDUBnws6IhJWP6LCx5uiJGb8acSm1u5qU2hYug_Tacx2ARCe4-3ho4tB7OxRvN9MtqAPVEqetF525OV7ONMbAfA9WnT7kktUl3U8a7VfpBgyRk0I7Hi-EqJiCC0JVdimr2kwCOJU3u09QzLAAVaK1YHL_F_o4QPLIvVGoQ1rH9xooGs1OMOK0R-IjTgUWqMpeHFgjAiSgktfq107dEgDQLEmsHDe5Ntp0HFHS3ivKCJ_e4hHgKT4lnh4csu3gDICMVMCXS9Le1BLqsUUUVr1LuZUj0QgUWEsnlJnZRZzAhIDK8np_KnXg7Q5CLmLlm1jyidU2Su_p4bObSY",
+    "lebar": 720,
+    "tinggi": 403,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/106487197343923889078\">Tricahyo Kusumo</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIq-tYqHK5Q3MzhisTUTuwE5rd-gjdVLJqUbEX0-CmMJHmKd7tX0H9k3hbVeXgxEQdryFfE_o-U00HF2oxBjWc0iFzlkb5mQNOKe7tFGBTaU3xAzn1RjcQI1MB-edSmqK38cakmGj9rnPVXtV1NGbRHIupGlXOKdR2-FTChtZYPBO0YndxCFyCUJEb1J8PfeG6KwxEE2UUETzSI-UwI0jnmbPV916IerkGHiO7fRLpF4Gl6XVyYGLfZbdFV56ww5A9IOEXo-Ybly8WjjGjWTLHB7wWojqCEQ4vshHOjZfoZh2lv-3YY4DzFF17y85gKKvXhSMELv4K6sdhBjEIy5q4Tl_2Nn8RiywyF42GdQQB0dR6vJBaZ4mRboh7IoYNT0rD0vPaj0vJFMmZ5TraoOcGCNhVxTT88",
+    "lebar": 4208,
+    "tinggi": 2368,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/117473043338946763286\">Xrizal CalaVa</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Nglurung": {
+  "place_id": "ChIJ_XOYYjaweC4RyAKRcVGuiIA",
+  "nama_google": "Pantai Nglurung ꦥꦼꦱꦶꦱꦶꦂꦔ꧀ꦭꦸꦫꦸꦁ",
+  "alamat": "JCF5+279, Gondang Rejo, Kedungsalam, Kec. Donomulyo, Kabupaten Malang, Jawa Timur 65167, Indonesia",
+  "telepon": null,
+  "website": "https://www.facebook.com/Nglurung",
+  "jam_buka": [
+   "Senin: Buka 24 jam",
+   "Selasa: Buka 24 jam",
+   "Rabu: Buka 24 jam",
+   "Kamis: Buka 24 jam",
+   "Jumat: Buka 24 jam",
+   "Sabtu: Buka 24 jam",
+   "Minggu: Buka 24 jam"
+  ],
+  "tautan_maps": "https://maps.google.com/?cid=9261844298508337864",
+  "foto": [
+   {
+    "ref": "Af18TIocomfWuFCKhT9fTrCvChWfzQP8luMavJXG6_MraDtHoCGjV59-cQ1JvQ4zxcbyQ2zp4zcz8Kg1xniHtf2aebUiSI_S1eO08oh0Cru5Kq77U-MVm6mXtorevDipa_a5YafrnRTALhACtG08J50BVJDK_AILInQLUnRlqgdpJJmVHklDy7C_gHqBGCjVlXUEFYPQoBPms1nT6cZtAGZ-p1MwwvVpVPvAKBWS6RTdEXOipIjtC7mQZwBPW6SBFDtCsJlsTJv4J8Pt6FoF5yyowtjuSqPAi4a-V7lD-2_Iowp0RtRkCgm1eBsB8Q1JhdaVB2ImodVyAh5ICzNY7ydwoGKt39P9ZiUcqmD9ImjU01iUWQDMiN9ObiMTCrLOnDkR0p6FktDEqJYXhG4hfjzljUtJbw",
+    "lebar": 4000,
+    "tinggi": 2250,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/103879982842914332280\">Angga Verdia</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIqNiFAor07v_rsEjlxkTP63xK6vC-PjqZRKqANHokN83F4E6VeLsbmPz44RJ-vgsPlOatmaOck26vpQCkNGILZQoOpQuMWQ5hahar3oGRlDUpDd21IbT2FssgRYQ0selWbtdc8uFburNkmYMQIpqVtHchd8Y4riANiUoG7tNCqctYNSobASGV5qd3jE_0AFBJAsoEiBEuTIX2gRipbsVIWPWUiwy4HyeX6BlvV6cLEAd5Ui5omb-arP-bDlHE2oTfpIA4yOa7guWyZUqnRavGM4eERjZ1XOzuEySWYxu0DP6URjGkpKzxY3ZIs8TLoojvxH_q-nV7Gd-HBXVXVVx6to0WgOJyP92xNu_DxLDVa7nf7XcZTc4kIXnH-h9k7AxMz-O0dNAhHOwa6r-NyUNEvMggdrrRk",
+    "lebar": 4208,
+    "tinggi": 2368,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/117473043338946763286\">Xrizal CalaVa</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIpptcE5K2xfq2VvqdI62dmr1RbiROD3bm80ojZlHTX6h4g4wzc8rS8nuv3CNC98i7GdgZgMXMdUkuHX8r-vRgjmRDKpoDcaH2S6gLHe9dqzRB1XbwCAFqJQ4ho4hUrzm99EzxupgCtdbYpEc8oDzmYB6VxqHgWZEDrcs9_DkIWV-lmJPxKMYzi023jyuBv55OSUAOp_R25YyqsswwMeJ1AoKIeQoW4W8wk0g1zd6eaM8aHu2OsuRteoaFYF9PFB55QwmFXH0-0FaMFnXUFYw0_xGk5pcub-r2rLO4uienoA4frjv-FnDbO2BfyrLP6g7LIDbE4TAMPanczqk2k0NLAcHWC1FTAenPHJEUL-y_pK4xiVViSjg1MtDo42MF5RXvYhAQm49qiUwF1MQGa2NnaPyAPtGns",
+    "lebar": 2250,
+    "tinggi": 4000,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/103879982842914332280\">Angga Verdia</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Watu Lawang": {
+  "place_id": "ChIJq6frfdaxeC4RzGhAR3-ZVC4",
+  "nama_google": "Pantai Watu Lawang ꦥꦼꦱꦶꦱꦶꦂꦮꦠꦸꦭꦮꦁ",
+  "alamat": "JC6G+VFX, Hutan, Kedungsalam, Kec. Donomulyo, Kabupaten Malang, Jawa Timur 65167, Indonesia",
+  "telepon": null,
+  "website": "https://www.facebook.com/gunungkombang",
+  "jam_buka": [
+   "Senin: Buka 24 jam",
+   "Selasa: Buka 24 jam",
+   "Rabu: Buka 24 jam",
+   "Kamis: Buka 24 jam",
+   "Jumat: Buka 24 jam",
+   "Sabtu: Buka 24 jam",
+   "Minggu: Buka 24 jam"
+  ],
+  "tautan_maps": "https://maps.google.com/?cid=3338461995723679948",
+  "foto": [
+   {
+    "ref": "Af18TIqupiJX_4EWlPfdAZGpdyBDgVuGX8ehFGG71JfUWYnQp17uuUrRTutwxti0dS7A_B8tXReKy-premgSQ3ehBHPzQJ2SyVz67e16Ht9xAfkIg-XgjT0Z3fwYKZVIZLPsV-uWAehEKEbfqh2UjYtaWzyb8FKh-LIeNnXRPruMyhzthdejnTqjHAxMQSViaYpHJaJf4lgBmic1SoonSX4zVLpKt1lFidWEKn94zAGlhD3zivcxaZaAQT6F-YM9e0EIb2U4xQjse-8z48mqHjlGmsd0rQCInol-qy3c_CdsMHDjXYRUob3d70q5j-yt2u_jIavQZhyzdEy0IKFXOZXa0Q3QqJJd-SwMRBHWVGvf3fBVOVwVnST_AreHXQv2fktfu2V1cNv0JZ6f8myMOlDsh1lyEL0",
+    "lebar": 4160,
+    "tinggi": 3120,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/101055755098752662471\">Nunuk Zubaidah</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIrtLQIjrmTVHdWYorRzvli-M3-EOB7vDoIaTMe7-bj77WZwjeVtfxGgS7VCBGfHIGPqvbFIwr1VaFpz_i9EHLlbjHFDoCIoRQuoROnpUAtO5wPMUW2bru9b4JwdzatMwe7f5XMKPbmIZrFEh5M75bOF6eJETmsg8ZwutpMgTc67oXPNVZW5BLaiFo0Ex8REs-d_kBcHd4sVcxvAJmcvQscfv3qi1_fLOUKFyNIGPHaAKSa_crPD9Gc691YjaoaB6WS94hKTP7ed5iZhRUaSrkt6HjxEo8ZX0IOsnD9Qo-8j4oxh1vBdCXBxzMQecb6wS5raXmaxnnUcOh4lWS_6xePXJZaKWUnsQ_SkM9A5aTAMQoLPG6TgNNDNcfQncRuZ61CCTCApXN7PP94U0wc70ek3CH8",
+    "lebar": 2688,
+    "tinggi": 1856,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/112617010755811780796\">Taka Nome</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIqf-7bJpmkkmLtq0tnfszNq6MDPmiErk6UOjN8mRKlJPUC88Zq2TUIuxzs85wBkgkc3ddMrAJ7fyHwiP9_ijrW1ud0rOfZ_WcdPyaE4RjVoYY57nyrtARCA8FCA34FfPbm8Q1qDcz2Tmnx6hS0zFqnmVYcKVJwr3TzO9Vy9G41wH1y1r0FGBozwYIbFW73Ycay7WB-eCi4313iZ2YrOdQ42MIVRxPDtCjhF3tQDaMvQm2-Fv9yYBejph5gg3XmR0ZPM1heQQQ-FOLdedujOuEO31Y4DmTJr1k_MI3w_NUIcnPaLxOptMHjfrjwpIz7QGPLWzgmXA5pcNKL1sVLteidgEUk4cVQf2UNhkptQHEBJQQjQE6Z-lTb4yPHqiZ2GrMM5H1BVoJnmMfCXJh4NTaFFwJb75Qo",
+    "lebar": 1220,
+    "tinggi": 1614,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/103621214766385526447\">Indah Kuza</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Padas Pecah": {
+  "place_id": "ChIJF6b52ymueC4RkO7aedkypfI",
+  "nama_google": "Pantai Padas Pecah ꦥꦼꦱꦶꦱꦶꦂꦥꦢꦱ꧀ꦥꦼꦕꦃ",
+  "alamat": "JC6H+FRF, Hutan, Kedungsalam, Kec. Donomulyo, Kabupaten Malang, Jawa Timur 65167, Indonesia",
+  "telepon": null,
+  "website": "https://www.facebook.com/pantaipadaspecah",
+  "jam_buka": [
+   "Senin: Buka 24 jam",
+   "Selasa: Buka 24 jam",
+   "Rabu: Buka 24 jam",
+   "Kamis: Buka 24 jam",
+   "Jumat: Buka 24 jam",
+   "Sabtu: Buka 24 jam",
+   "Minggu: Buka 24 jam"
+  ],
+  "tautan_maps": "https://maps.google.com/?cid=17484437037969501840",
+  "foto": [
+   {
+    "ref": "Af18TIriEMXXmWJH1m4ggWEvjcia6nfeMSdLunM_vUrvOauMKi2vs5VD859aXEg-MMAbNRR1c4yODA8GsDddhFTaZ7g8vWsm-FRoCQzuTd7zj_jikRpu0gOPXx-90q446qhxUoSjvZQfwWUlFEViKV5ePG4a2j8F5j6Fj2A9nAM8zffJF7vUssncKbE6vc1Op5hSZhPkN78_425NxrE5rAAYB0OOMilWkX5alq3KvoHKZH2faG5nY92UW7FKRvWaVj42rXbHKdmqWsm8WB7m0mppYc_K8ajXET2YPH0mazwolqWmDp3XUsztVNqQVX0ojOk48w7C-VSss74lqzdzWQ9lxwgT51oZEmaWmVHhDeVaMq9xsegndO3R_FeMUYNX2CqZ0oSYb3LpdFi7iQYqy8LdWFJlA8w",
+    "lebar": 2576,
+    "tinggi": 1932,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/117247762819197885744\">Fahreza Rakha</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIr2Q6XyFuj-4ZDF3Swgkp-w5o2qjC2ix2h7CLnINHKJY0-Gon0nJyoLdBlUWk2En-3j9vZ6TcV_NCsi0gJY7gFRFdhon9o3PKfxENB0lB2NhLVhi_G6Nmil4nY4sPSHHFp1ZFzy0XtSBPBS-cYa_lFEEwq_VwTDGXCTBHL8lRyef_cEMYzEwOeeNrwCslY_DrfmMJUqEH9zbZfpknKjj0Z4gmowhQr5hpB2N4o2_99x-NbkIHDqJLafkYJr1XqrKyUXx0mc7TqasWDlmJBz9bPf8uS8GhxTwgZUdTNREj96rTdNgfhU5n0dkRUOvvblsubCNhtlxYJaRBmqpxxs0BErUq2SAvxWzaVtwXPKeEw-llogfxJ5KAuQ-egjMUzl5JHVuwDvd0tfwa2dV1674XUmeRg",
+    "lebar": 4208,
+    "tinggi": 2368,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/117473043338946763286\">Xrizal CalaVa</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIqy0W65Chjb9vcGhBl3YfDUwuBuwvIeDh9fS5YDatg4g4PuKhZMkLQxgPm-MgVLXEgL3fRY-oyy82HvFR0NSUuCG7Xw0DP00hQSH60rHcXcITgT_9f40jNbYs-HkT2z6UF3rhcFMdJEWx94ZzuyGgl3i7adXODHu0DjOla5bfXLWEIG99YtG5w2A60QddcxgPY8wuHMiwMZ4ZCJ3IwiOMNP9-h-HRJWjiHhnilzpHHNyUACbAxFUuRAR2BwaerSFIVhxhHqST4XWP7DTGqH2MMJgPzd9RLd4qD79Oo0_P8AdHlm1GFZWbyVxj2GV4LZgB764Rz1N17fux6_J1Q17thiN8rcC-jS9ayswh4shMAAEvhYLPKsyg_SMIa7ZPv1Oluhdqu-6JbsHTPUOes5y4RVZFA",
+    "lebar": 1280,
+    "tinggi": 853,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/117247762819197885744\">Fahreza Rakha</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Kedung Celeng": {
+  "place_id": "ChIJh712JjmueC4RjDtZ1CeynyY",
+  "nama_google": "Pantai Kedung Celeng",
+  "alamat": "Pantai Kedung Celeng, Jalan Raya Banjarejo, Hutan, Kedungsalam, Kec. Donomulyo, Kabupaten Malang, Jawa Timur 65167, Indonesia",
+  "telepon": "0813-3318-3380",
+  "website": "https://www.facebook.com/PantaiKedungCeleng",
+  "jam_buka": [
+   "Senin: Buka 24 jam",
+   "Selasa: Buka 24 jam",
+   "Rabu: Buka 24 jam",
+   "Kamis: Buka 24 jam",
+   "Jumat: Buka 24 jam",
+   "Sabtu: Buka 24 jam",
+   "Minggu: Buka 24 jam"
+  ],
+  "tautan_maps": "https://maps.google.com/?cid=2783138978874342284",
+  "foto": [
+   {
+    "ref": "Af18TIohKHrN8pPR2AjZi7WYwQDzX0ITNJQSF-gtua5XRqyBGCBGZXSfb76KGI2_gpGuz_M5Ekt7JHKoekwC9aBbb_BoSgtcg_SEyAGO01qEMJ0ckiyQKTem4aeC4y6-OyEApTNwZA-wZKy0PukFsb4NdtatqT9hD56j8qEjffK7uS0pghqw7LM5StHDLbYqEZ_BtAYCXsrWjwsEPSNcNwe5ZyFZlVmd4UXZ0erh9VChIMY6rhgnfu-YZPP9fMQUzuwI-fbLOTQBnpQTKwD4FSOV7yu2hJPXECHvwtXaigma-i5L2p4dgIs6HPqDjmN7V3qbJhj4qGpzJRXuTfK0LfhAZGUXhFfpZzA8Cuats7T4oHVlqMvbOJjoUGxrJZXxAt3E_da8La8u6jgxrAnB3y1kopppJmdqJLo",
+    "lebar": 4800,
+    "tinggi": 3200,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/109387575730819251305\">Karnael Elisandria</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIoi1Al_aBVhKoH-7S0okaFILKz5VY9vjTiRh3ycfOEuRtT2Fu92eLQvgulWpdD9c0JyQtuc6_fEROGqU-As8cHgUMTlPvg_yjPqQ6iF1aWhcaFHUKgTs9xtDyca46SzUMwxSUhl84PcjtkjDvOebT1d8XI8nTGYQbdZfLrMtpJKG0nnsXlxoDgPebTvW71VTc0Fk0Qsa14vdMPjq5vDDGlZlkiyLynm9zH2QfiqabtQYh-3sh87CYeb1jSoDZL1z8hjQNAAz7K1xJNcuA90GXSQFte_K8Ys1obG6gIdFIuGUikOz5LjP8qDOfILirKWJfNscHpbW8rQtyXk3R5F5TQt-4KkiiZDkXlfCVwLx5xjtErxUWsJgSGxCo-3TRtbncG0yheWEXLusZgZRIC7HUR4WpcKw08",
+    "lebar": 2448,
+    "tinggi": 3264,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/113458716371217783052\">hikmah anjarrini</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIrkfpxRdAKeshPxvvgUgrudwX0Lbugw5zs8ClK-TF10lAZfq-sJ_upEl54AxDiENGhl-FO_mhRZUz4KB2mlSChtHifGA2Jv8vy5nAKYUX8V5zCz287JSV4e4f0_aYZcAbQSs_VbUc62AIdNWX2smJqdos0CIMbqYYtU2bi4tyn_iNJmdAjUByM351ccv02b3noC1b2HDQ9mwtURaEA65ITvPfaHHveGlF8yPCVq9ZUwdXFjUhfgdBVCDaqBNL0hIser3qNiWCAe1nmAYtEXLINX7XRDag_IcevkYQWDhL5gNomyEhrPkIF-SizW3BiBrQCHbSaYNP5_p4d9j7YyAbrl3WAW5mNKt8VLmJRzcNtuHupuhxCNVaDgnnP8FKHSXNQ1yWA0BLkjvVJ0_kHu-qW0yjk",
+    "lebar": 3264,
+    "tinggi": 2448,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/102340480168741798778\">cece uwu</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Ngledakan Ciut": {
+  "place_id": "ChIJZ7RrDSWueC4RPufbqsrzx3U",
+  "nama_google": "Pantai Ngledakan Ciut ꦥꦼꦱꦶꦱꦶꦂꦔ꧀ꦭꦼꦢꦏꦤ꧀ꦕꦶꦪꦸꦠ꧀",
+  "alamat": "JC4Q+PGR, Hutan, Kedungsalam, Kec. Donomulyo, Kabupaten Malang, Jawa Timur 65167, Indonesia",
+  "telepon": null,
+  "website": null,
+  "jam_buka": [
+   "Senin: Buka 24 jam",
+   "Selasa: Buka 24 jam",
+   "Rabu: Buka 24 jam",
+   "Kamis: Buka 24 jam",
+   "Jumat: Buka 24 jam",
+   "Sabtu: Buka 24 jam",
+   "Minggu: Buka 24 jam"
+  ],
+  "tautan_maps": "https://maps.google.com/?cid=8487020074578470718",
+  "foto": [
+   {
+    "ref": "Af18TIpXahXE7AumH7czYkY0Tj5TQ6N9IA1tGlTWRBKzu0spOEM-VUfRMf9j6jm_8l7e2_JlB7JVsPYzPSj7SK_5ChuTxYVkx2Z8gwuNrG5TgJDSrciNZMwNJlyglzHMHxHPIuWpG3UQ5nBbPLEjsyvGhewCuYI4VEUf9I3KfhyrCkqFCpgobMHSEJN4HG7ZjyOlKo0hc7FMWUNq2DCMXbUrVFoz9D3VDloyGLhlRg7xWmO6ADVRr8wiU5RsK1Jnx7gYA9D72kayxkF5XhwnXKDINsZJs45Cp6lkcYHZMg35KBHDSMGgn4_PQyTHbywdafX8j-8CqKnXL7DAqAroDCZsaqttiKpRULTUGmurAFH8p8aUebIfS-b0tWvWhwY5s1Qax_Cd5qk09md6HDohoFfdquTErnU",
+    "lebar": 540,
+    "tinggi": 403,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/104708563282739059029\">Eko Prasetyo</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIrd3DqAM36gRKSGhyPLTKsNxUEo6Q0ZIGSlKty9GJv9-aSGaW7hh_yZDY0vxJJU_oF_L9DdFko-LdCCYky6RCacxeXE4GSE0unKuqNQOSKaUw5SJ9JinkaooWPJ5YEZ7t7A2zUCCJKLeHyw7Y4ZgXmc8Q0c2qG9Lo-jpNGwBiWzP3_TRft-MgRmGtyGEk9dfuyBq593PHJlvIxyHtXaGsz46mTxeliHPZS_iOksqeaRrbvCoJzd4ZHmj93Sb7cVzWgQUY44kndoTwi4cx2YGGCDPfSZ_Cz0zzwbS-0Crpgp5Ng39WIpw-ff9gF_Wjy5J7CDR27tK3jdCNrujqhio8_wPDlY1Aut2bMudvlwBRrGuGJELLi5lL13cCzcvQ4I5OJ5g-PtYRQBUBn8Q2ezvsdr3LU",
+    "lebar": 4608,
+    "tinggi": 3456,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/117191435691301343644\">Atiharsa S Bagoes</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIq58Om47xTDwx8o0X8XFRTYWoGSpw7XjwEjHunNBkC78vP4m3DN_aE8-J9XQbGViXdGViCyuSarxuEo_Qei2_nHIE4mYIgRSRi6rM7GpXoeyfmICos0R_ILroym58NzHW6XZ6EHS2Ud4jUqycVDX9Fb9LaHOC0L9nHEL_rA3ZTToQ_j1jek0frwcafukEDnzrwRNg0-2tBc3WuBvafoSl9QBpMP8L6pl1RKcmHc5ThB4VYMMhjLhAJmrHo5gAnJK-bW-HsqRWpIumnFl9Wp1nJNxg3K14Hi6pmJvuq-lGzc_-8yJODAx1B6rKEeLQBoUO2N31kX_kun0Lnr7mNwAapfbeXODDtwXUiV-zJieVMcbu0Z3Bf_SyNv5MvbVZrAqNF0sPjk6ZFe58mmomZErrJcNps",
+    "lebar": 3120,
+    "tinggi": 4160,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/103063544379714483271\">Moh Ali Mas&#39;ud</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Weden Ciut": {
+  "place_id": "ChIJWyKVkDyueC4RRUkVxkX-AvA",
+  "nama_google": "Pantai Weden Ciut ꦥꦼꦱꦶꦱꦶꦂꦮꦼꦢꦺꦤ꧀ꦕꦶꦪꦸꦠ꧀",
+  "alamat": "JC3V+26X, Hutan, Kedungsalam, Kec. Donomulyo, Kabupaten Malang, Jawa Timur 65167, Indonesia",
+  "telepon": "0813-3318-3380",
+  "website": "https://www.facebook.com/WedenCiut",
+  "jam_buka": [
+   "Senin: Buka 24 jam",
+   "Selasa: Buka 24 jam",
+   "Rabu: Buka 24 jam",
+   "Kamis: Buka 24 jam",
+   "Jumat: Buka 24 jam",
+   "Sabtu: Buka 24 jam",
+   "Minggu: Buka 24 jam"
+  ],
+  "tautan_maps": "https://maps.google.com/?cid=17294665094685608261",
+  "foto": [
+   {
+    "ref": "Af18TIoMMwbsmHctEa3sXThW3TznK93iWFVpCoxMIptMOlkmQZCnnEcamCBBdEsKp0ibeDt1GKuopjUHn1Q_oQRyqSf0YlQ9fnRn_gGDkkeUOY6UN7AeUhSJ6KM5oKfwcVhONHwrD2fIRoZ_pJKuTgzIdS5SpIbauZVlswhjOQdskJkUIc64fuXne3BK7pscdlNZj4GQk-0i9JhO9UZPy1k4_La7xEhtRKb7hfDcBWhwwGqn_flmr05TDNLCYh56Jp-_MdRYBGqcatFbagsq0xvrvmHP-Ez7rbz7vwdAN2MKO0sfBcFpNNePqi9gkPeN9OYubEXZvUDlDiqGyHQ3KdNL-JFOE6O2-WPsPg0RextX9plr1Aoe2kBKdr7TkNetmkrPjyk_dLHXrSeJFsRdyQNlxv_DPQ",
+    "lebar": 1152,
+    "tinggi": 864,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/102844181731664226292\">Aris Maziddah</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIpneym0vGRIc4FLN-EOYTiogiAOD8T7Nxgrj3ADJVZvE_56AzRdtEQ2em-w3B84Ikiq4lvU1g657soqL3RgDrBow2OxBhATdhpUsIbfvcDWerG4YUwwb_s2Mg0sIro6w9MX8aRJgxzG4tQLT33I8xZd5A_KhxZIYuYA6LWymKV-gsMy7I0O5ZXAv6pLsGaCQNWDr5Hvslzt2T6PdsGiCfl7xEkrcJCWbI_tZoZwYGgS62bRgaABP1tUXKCbS9jYZ0jT7Tc12dXajf2JSU3Ln19XvTt3-2ZrUwUTwV7IOIF-FDa4Q-5otMIazU5i6bTVeq2-HWaasBVtktTbNw9bYyFgp_skyvrgRy391zZEOS7nQdxQfF-BjfqStBpJQttBY1fX7XmKg8vVtFQbWH9mOwKvag",
+    "lebar": 4160,
+    "tinggi": 2340,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/102752645852076372710\">harris slowroup</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIrKOb68UmxlCBXtChi_KL5WuHbovd3E3ftHlrIoYNE7ZsSaa8sbyIEm02o0rtl6awAoEo4eGStlmcDGGX8FOvwbX0bvx7vDn2Yra5QAHUOmNog1gQkEeHAok2xxIMdrjr7tSANpJ2cPP4xrPIn6ohPxMKjqT6SDvkt5W3Rw3ihREI-o8UMJ_PM_NrrRYB_4NrsZkW3lwbkVi6clmFMPHmVQ0S6SMe4DomXWAXQ1txVwoYIHcjJJJqOWSqH1p3kfka2Vk2iSszcMzT4LmpcSILiCvdiJij7N76ya8m2rfa4q6eUA5svKvbRMy-LRYYU-zLlJ52NYgu76OfbC4VnLmBb-S3e6QETMH7-a0BQMtvTgGKsPwBVvi_rTP9f1IPT1xcVClT5bOSFYKD5xwxlpbk3E_Q",
+    "lebar": 1600,
+    "tinggi": 900,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/111362107064283344107\">Rasyid</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Seling Kates": {
+  "place_id": "ChIJ83Pzz0CueC4RM3ssGgYgfXk",
+  "nama_google": "Pantai Seling Kates ꦥꦼꦱꦶꦱꦶꦂꦱꦼꦭꦶꦁꦏꦠꦺꦱ꧀",
+  "alamat": "JF34+93J, Sendang Kamulyan, Banjarejo, Kec. Donomulyo, Kabupaten Malang, Jawa Timur 65167, Indonesia",
+  "telepon": null,
+  "website": "https://www.facebook.com/selingkates/",
+  "jam_buka": [
+   "Senin: Buka 24 jam",
+   "Selasa: Buka 24 jam",
+   "Rabu: Buka 24 jam",
+   "Kamis: Buka 24 jam",
+   "Jumat: Buka 24 jam",
+   "Sabtu: Buka 24 jam",
+   "Minggu: Buka 24 jam"
+  ],
+  "tautan_maps": "https://maps.google.com/?cid=8754188461259127603",
+  "foto": [
+   {
+    "ref": "Af18TIp9udEIMCVLJ0fEGX8FGB_XY7el_GqZ5F-vIWGKXEiBcoCV3C1YyhwGCAEmau7_TesRan35Kl3kS8Abp43mLsmbL4xTwyerfaGyuEZqgs5Mxrj2P8Q-M2SmfTaEhVqlMGwmslE_2bEDcJu-SKj8GreRnKn5HDi0NR5eg_VEIKar8uCH3d_HRzuFx6Xq52w8ABpAEHrXUL5disYPf6sNHgIAK7ok331DI4jpyXUEyI6G9nL6gSoCJ7UlA-Xv6e0-9-CHOh6KiwoIesZhz8_pHqYxYWjjaY6SvhjwYStxfwU3DiTuyZKKjs9aNCgW26U_mXCL3Y-c2-BsWXYxtNSUzAjZPY-_rV44AOaaMCKLGzdvG9tuGgFM0ojbCOMt0XsuRgP9K3AO9ZClGxPBddlm4zu1h12GfyQ",
+    "lebar": 4016,
+    "tinggi": 3008,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/116206005362656800360\">trims mora</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIpQcOWp_LGvkSsdXsfLyqsEXiUUlffgdTIVXX1hfTr6-i8L8TwZX8H2v0hC0iKx-HGcJMGaw7wLSrhulE8c6pRN9ngF35TYLfa37fUyiiiQmHAxLBJx6esCQuXy06anYIR8W3OnS6RA4A4bq0I-OD3R2T3S061WUkBbLOWRRbzJb5Qnw3C2u62leR_PZl_eLQo-x0xg6QsK-Wi-qhy8P3pd2mWZP15R3UALMN8WOPq9Jpl13oEB6jS0ILJps1XnQkEVBnfeRShsN5fG_2OlL1hWlXqIkNBNeY-0_fMyK0VzVQRahZZMJ-T28C7ns2EblfgQUyBKd7PySPreZ-kt8ktbivr3ktNtdjGVZ6m7EuS9oMggUl6a5OAohcovZmMM-cL_xLCyxI0Gp9f89MKU84VwPAw-UVM",
+    "lebar": 4016,
+    "tinggi": 3008,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/116206005362656800360\">trims mora</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIpkrJCwegUu7WH6O69Syy9x6sjYSkVeQQRiYATzNFvlfz0lDJwf0iorEZADWPQLmIG7tKI_gpYpbabORKdY6rE-KcuaZOdnARsTpYJRRjj88LBjoPYbYoVEuDPnSUTl3LHAXVFn5-H7-uKBgQCug0SNQvSCmOG8f9HcNzBfeWFW3IyBqPLQgM3F9OyrBPzs-9BdWjmRzGNKQErPT_PKFPsJgthnfqozbubQp0VHfAaxR3_SIJKfRSFU9O0JVSFkChreSrDQ5soqG9pZkYhPm6mTLcAlOGTmMMJaiUAzzCgPTO6BytGXVhea1nAsGX89a3nxyIOTQlNKKg4QIGK9qGwYkuptT7SdTUZrhcy0EKiqSypr-RT-BjNhxbYDrC-WiIF43yZSlhRZxg-1c85ee2V1EoP3Fb0",
+    "lebar": 4640,
+    "tinggi": 3472,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/113248030335097385963\">Duro Tok</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Taman Ayu": {
+  "place_id": "ChIJTcZIq86peC4Rc2iZ2wT4TUE",
+  "nama_google": "Pantai Taman Ayu ꦥꦼꦱꦶꦱꦶꦂꦠꦩꦤ꧀ꦄꦪꦸ",
+  "alamat": "Pantai taman ayu, Area Gn., Sidurejo, Gedangan, Kabupaten Malang, Jawa Timur 65178, Indonesia",
+  "telepon": "0878-1171-1213",
+  "website": "https://sidita.disbudpar.jatimprov.go.id/destinasi/detail/e5edf76750ded852c1a5fffd0dc2f22a47fe8ef743078cb688bec740c431e1244045cef8460c8e9417f65b9853dd9f054f3320941ff1581cd6435b98501f82b7",
+  "jam_buka": [
+   "Senin: Buka 24 jam",
+   "Selasa: Buka 24 jam",
+   "Rabu: Buka 24 jam",
+   "Kamis: Buka 24 jam",
+   "Jumat: Buka 24 jam",
+   "Sabtu: Buka 24 jam",
+   "Minggu: Buka 24 jam"
+  ],
+  "tautan_maps": "https://maps.google.com/?cid=4705689885419858035",
+  "foto": [
+   {
+    "ref": "Af18TIqOMqbic8z-IgGHwmM3pFQJQOfUo_zyOEMs8lYic4PlTVZoI_dLTzzNQ5kO1nZ-dkmR_zrBVyeutSW2DXFeka1J65t8HKHB6d86JpLXOdCCa6AdkHfvJxXJNdYGGgdmWSsb8qAXC8nA-kN0JVJTp8NXwdVx7jeOSFBHSc5fPDAi9x3gHpzSi1yYdv6AXlsnEDYCblrjZ2FuYIu55TjyfwzE9YkYego7hiZx8U7wzVsX2980olV3hktjHr-VQ9u0mm97LSpzXuuzzX_13uj46fsk826qpF04hPFnZeVte20S70_k-OI0UF0ithy8okuGQYoI_fz5pH1m4iUPehtDnhMtXHh3j9EOqub6K4hPGMo1LSOZZ8PfxFqty0f1QbDQ3SjIbFrATX9xgTPSp1if490MqR4",
+    "lebar": 1280,
+    "tinggi": 960,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/112304977566386708146\">Ayesha Azwa Taman Ayu</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIohY4F1rT8EeKqBBzdMZKsJ6lojd1s-Az0nKpvjoWQOYfmj0eoiUNYIdlWOptfOyhPin4WWXC5Fn5j25q4debYohuFSx5P92guoExjEaNrClb2BlBUgAkox1fvD65NGP7TulaLb5NFxPgqXWC6MURWrk1BZhskpX8OUgjAWfvZOOZuANZjaAy-eOinrO4VcmcULKggXjMG2wc98NaLsvhGl9oNwXlNbGEDJZ6IHRh0spOrNc2HQB4Sklv8Z1aifOD0s0tK3KCEsVUorf-2Tabw8KVyDF8wKzLtlcbk7XSxpLeNLv_PHfxxbEAqy7RofJTQ6DgZMsHxkvXLjyzc801wd7x1186SlnLBVw7W7PyY6HBRRn8CyAbLMPDrhRQ6M4fF_Gd5P9UQFJpGCHUF460RZy4yy16Y",
+    "lebar": 4000,
+    "tinggi": 3000,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/113728981288471988479\">Agus Harianto</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIoLcfy9jp4yXnC8-jzCJEV83nfXMSJ47Ncyqxw0m9_EzutWufA3WgqIw92mKVfGVj-vM2g5uUztA8osbAJ_Ge-Byc_dA1fnaaPw3Ri5mRCfxv1GyI8IHVUojgnD1QxmuolGFfOxzM3RAkB-feMq3z8s3PwRsqNZdcmq3GgFK_7WXMqw77_qTvwA-z3ujDtnf9DpyxzLWzFnP4-aYpBktp0qfHnMJoIPTOKbw6I1KRdWeqe_kPD_MUatHh00sIse6WgY0_6417g0Ay1d9PPtH5kRf7CM5DkWCBxaYCuKv9Y0iBCK56zDgNleOz2nSfmIKhdCD6qLN2oIfqUfr8PHIKy0Y7_Dqaj2f4iRWMNAnIfCUM8s7eQD6veCO0Kogm6gln0_BYWI-tS1luH28wf7Ggg7kAc",
+    "lebar": 4096,
+    "tinggi": 3072,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/113349108539057014640\">Pantai Taman Ayu ꦥꦼꦱꦶꦱꦶꦂꦠꦩꦤ꧀ꦄꦪꦸ</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Mahadewi": {
+  "place_id": "ChIJD1gKIwAB1i0R2uTOkAdtLDY",
+  "nama_google": "Pantai Mahadewi",
+  "alamat": "HJ9Q+37, Umbulrejo, Gajahrejo, Gedangan, Kabupaten Malang, Jawa Timur 65178, Indonesia",
+  "telepon": null,
+  "website": null,
+  "jam_buka": null,
+  "tautan_maps": "https://maps.google.com/?cid=3903614856285054170",
+  "foto": [
+   {
+    "ref": "Af18TIpUl42pdqrb-fePYos6Mkq6m0vypnhySMihVKCNAtn-UIf4o8_0hOpRqh7N0odLochN3z5sZUgApTTxMw9tlct7gWtgh-7UOMyjjJo6HJB9qyzq02TgsLpryIliyV7jvnaSmErAzv3IYtC0x2h7ziPalSh4MqasZQkXRa_MlWqvrY8i7LVAm2Nww4LhXUZxcNAohmaS5EIHmyP10-K_liqdR8UK5pZBeV03fk5Iy-mNPbWzxw5InBLg5EOzWdfn5pf-6x3dBXl26wEKNVgLGBRldWdCC1vEHvb-C1IbKueZ9JkBR4EFk7s68j4yCYghHJz-r0N-FOPF__ZQ9s_d411oM3pSAuzXpO9nGXkOsQcXXvEP9mUbmfdMBcPssqDGntFy9qFnSaEYwiDOYD9Osoear4SEPvv_YR7h6GRgZPGoGg",
+    "lebar": 2268,
+    "tinggi": 4032,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/112052051570540893965\">Muhammad Aliffajaruddin A</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIr5zM2Q0nvMKRln3dho1u5tStztoDDF8Df7EFrQw3Ivox_XBzHxKpM1yZxZ3ky0EameED-tILs7XTDKo9oJWZWbRW3KVdRWR6GfPJlicFR0icnRvox1-qqijC7ABu0OzMhGMe-cn0mc_MeVyGD73CBh5Qh20bCXerlPouRohRD_t7ue7txsKhAStDPgc-LvjDjuqw9398fzpqOD71Rwb4KApw48P9tefZMBTs43q8LSgCKSDPm4XLVY_qbbdGN02YTu-wXrNDeZAFeUBFflsF2qzmkievy9JMkLV1pjtGveh-B_zPlW2nU6kw_yA1y3jQJszA8cRBbxQzOS-pVhpvBhEghVLV9dLCMuLXsFLBXkANBf1U2Xs_K46kEpeA3PbpsaK7IaMqq6mdIbwRA8ufACfSg3Lf34S_Eqiaf600_4gw",
+    "lebar": 3024,
+    "tinggi": 4032,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/112036614034492264751\">Griya Rias Hawa</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIrqE2htjQj0VdKg4fuDkodJBIi0VaT6ruRByHxqP8w9V8M0xx8f5BGS2zrWnnDKfPHQQ8ZwtsL1DwsgkzPo4c-b8AqZiwzdGa1EkbsDXbs8UU00uWNJZnKodnEtmqh9j7Fq9CdLgxOaS8NFkE5fRvppDf2dc2iA7TC7-CMHlq2G0r0s6cHFgk_MVDYiNSZbWRhjgK31YtkTIzzGetzWD3-H5CNet-v4n0OPMOE14nHnqHPdKaqHh1GbWmLuy5HpG9cH-ZULksb3zZAMTIFmVQYiU6pSM3poXfZEoXZBjQKdBHkjyJN0LXUX6doX97pCyh9nZsqFKWyT4fDbGkp0SpuV6NviHP4QhR1WYMsbCqiS9UjKWMHHXrk9_kbkTQ82qdoUhyGUwWTvx--i42Wfo1u4-kRfzVVq00iAqz8KFbgKEQ",
+    "lebar": 2268,
+    "tinggi": 4032,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/100820369484147709205\">Ike Amanda</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Kali Apus": {
+  "place_id": "ChIJ63sXt5cG1i0RmAMad5EsLmE",
+  "nama_google": "Pantai Kali Apus",
+  "alamat": "Pantai Kali Apus, Hutan, Tambakasri, Sumbermanjing Wetan, Malang Regency, East Java 65176, Indonesia",
+  "telepon": null,
+  "website": "https://www.facebook.com/KaliApus",
+  "jam_buka": [
+   "Senin: Buka 24 jam",
+   "Selasa: Buka 24 jam",
+   "Rabu: Buka 24 jam",
+   "Kamis: Buka 24 jam",
+   "Jumat: Buka 24 jam",
+   "Sabtu: Buka 24 jam",
+   "Minggu: Buka 24 jam"
+  ],
+  "tautan_maps": "https://maps.google.com/?cid=7002583473887773592",
+  "foto": [
+   {
+    "ref": "Af18TIpSfTHkFETF8bqZGxQybSY7xFLvWgyhNZGfjyjdP0BEqQS9zbwp3tBkJZ_9-GH1Y8VAYiw2lzXPSs2UmVXh8VjlUfBh3Aq5DlP_fLl2HHxLrFPJmrZ0u56QFXvjWUjKPAblUjYFruIp0UTkBHotcLZLkOj4SGon71lH06wJurDEv3l3-OeYgNRIeEwSijTAQ2CRE4se3b1QXe4vE1dsnPvsoeJUxZuu6PPFrb4s4uaNwaTjk4GhF1Nwtc4fQAVQsD_llLODM60YWvkCx-GKm9LyPL5co9HxwZV7KjNAHjCtADveIMjAW-tlVNBAXJ3VqFG3kBnxqM-kDAcqdbgdZRaAN1VRG-JY4jz_5LSPqbzVRwE9mz6Ljc0dClW5Sfk9rAQ8G1ahHx3_nXmIJUB104fvITV7hsE",
+    "lebar": 1280,
+    "tinggi": 720,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/117473043338946763286\">Xrizal CalaVa</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIoTeDKyLbe4nWPqdoO_qQFukhn-3KY-eY5CawXro5HGITjv8494wVL29mYQGNFIm2-R8ZRToB7Ms5Igs3AKITI1Nj5pWJMhoUwQGgnrVjCCSI2BS0LINa_I4l4r4GFUgLnf8EkIAgoKELJnMgGlSi22t8xF7OPhERsO-kg5KxAEPgW4z0eI83GgNI_Ull5iudMjIUvtpN1Iu4_06mVQWhttpajoHessii9BOcjAD9bGTAkMO_rjCb_mCGDl1Jg1npmv8cbrwJVxLm2mXESvgKeWE-VB6KQG0x2oSL3_POrB_cg83dZIkEMuJ1-k_w61Efb71MwgyxSOj3w8w77ToppzjXR9kX_K_0uYhYCrtbRNnrrUD0usbLGtst2Z6huKH8U4O3r28MYAalP26pxiSJVL7EtRy-w",
+    "lebar": 4000,
+    "tinggi": 3000,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/107142409274148232414\">Gedang ghodog</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIq-eZc6Tj32SQ4-Y6ct90563Eg60eBNXBBkkvbqxMH_zF_Uq6vD6MC2ZCtE_A5sRyhdCC_ogifJzlpvuI3Ve1MqShJrw1nOOFp78vqeAVTjrDVrh1N_ETJMQYY3lDtA1JCTBFOjcZv78ZTj0yMTW7XpOttlvA9DOUy12T4G1dzRV-GEjDmRV9OVMQV2YjAc7vycvz1AbagTSf74vuxvzJoqsHv1pUUroGh8gT-Jjh95yqA5qe_f_F5rMDOvwFHNFreA8gWHEStofT5GXzm5MQx6IxLzbjUQ4oIt-4TJnRD14po4i6atQymr_JVd9dNLSdJ6kop7sA_iRuF2BVBVi1J2ycO-LFhLJJ71Z6cHZXXKRr-YF1EXsm8d_wBtL8idkI2XApXnsAbqPpVgPnoR_eSw9uaZ",
+    "lebar": 999,
+    "tinggi": 1258,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/117843327249567653594\">Samsul KaMil</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Wedi Abang": {
+  "place_id": "ChIJ-3dmq4UG1i0R_upGa6kPlOw",
+  "nama_google": "Pantai Wedi Abang",
+  "alamat": "HQQ3+FPC, Gunung, Sidoasri, Kec. Sumbermanjing Wetan, Kabupaten Malang, Jawa Timur 65176, Indonesia",
+  "telepon": null,
+  "website": "https://www.facebook.com/WediAbang",
+  "jam_buka": [
+   "Senin: Buka 24 jam",
+   "Selasa: Buka 24 jam",
+   "Rabu: Buka 24 jam",
+   "Kamis: Buka 24 jam",
+   "Jumat: Buka 24 jam",
+   "Sabtu: Buka 24 jam",
+   "Minggu: Buka 24 jam"
+  ],
+  "tautan_maps": "https://maps.google.com/?cid=17047267709827869438",
+  "foto": [
+   {
+    "ref": "Af18TIoQfcmhsRPBRdJayk79k4xGM6mW_dnynReiqE-KCConHWsYMLSnR8Kva6sV0pReKpXpfnupwXzkyNnfXWMoEeNa3fA5cBntYOkflmKcWVvAnBGhdGMttT8EDitfu6y7Pjz7qE6H9Jyn44cD3lVyhApJtZVAJwb4kR3C96MDKuekQxugnPLyZ07QZtws6T3QAnpu6jPxINS5DcV1jreRI7S05iuzZhdbOMWhOpEd2jSLIZpisQnpWSOg7fm0MHDQMcm5ebFzpgPNM6JQCcRA-V4MZNL71rXNSlwHAy2gRNAuO0E9BtkgedXGnkcSOLdGCUCcu2ZFwQ64yU6d0takXA7PbaCAFGnzbbenr3-ah547e8EJWY8_7c2MrMlOvJU9I-jAEWHiypKMMerjBsMuIZZHzPk",
+    "lebar": 4032,
+    "tinggi": 1860,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/118197753818545349847\">RIZAL SDRX</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIo4BlADSmXoA_vXVuR3c0LR1M3o1OfXZLaJ9Grgd3cUzOX8xNUaykGPfybGm9MOJE5ZKwt5UDpaf4MjCO1qWhKb0o6gbnFikUU0NEgmVZzQRu1Foyh2yXTS7VF7ar3I2FV_BtJyrYrck1TdebGgVledQZ97j8EhdgP-Yn69s8UP-5JcP-J1Os7Q0WDTYuedyTNLVsaEFKcveDw3LuSgKNNPDULsJQFYZZqAAQAs1OrFshsgoIqMfD8xyM_L3IGFCeod_CpW9YUDSaudtS2-KnYORR46rudKMebreDS8YfzT6H6p3TfyXrJm06xwr4E9dV0ptDxO70xJG_3BO5U2GI1NMJbSxi4jjlZO-uGQ89QbTUYqRAJt4IKurnHY4Bpq5f1is0bd9ylkChvCimwR2oERS0-UW7NRLCiyP3gO7MfW",
+    "lebar": 1800,
+    "tinggi": 4000,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/113830796542259188853\">Luckysakti</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIoHZwv7CnTtw23NJyQNk-MX_wV8dH10AJSxeKCitQwUqdmsjMjeOQ5NSKE4AyaeBk6-Ra6H2PT7ZleQ3jqMJdohwx3BZVvU9mA8_l8jkit-cwSGnrZyxtKjwtrWKX5ZTKgsS1ojH6ID-EsCEWCOtIxibQfdybS1IJq0i8KOpbaYBICuez5cIG7ekOtfLaC-TdPtwrLa6AMbJlZBG6GUwtCsxVOLvkewRL96xrFPdLB0zk6jVE9VaGbaCqitAV9YUBAN5AJZYA50zONxnQ2wO_mT8MSfrEJSne7vuXWcxNYUkYTYVrR74jBPfvXgxvBaCBbgS-0Nf-ct8r5DbF4GaIo0MwCAGhsVRIBwQUm_pcmom_OCfaGXss5mutF9Iz8CPpfMRy2_zGRcOp5M4YScwzkqLmE",
+    "lebar": 4032,
+    "tinggi": 1860,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/118197753818545349847\">RIZAL SDRX</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Perawan Sidoasri": {
+  "place_id": "ChIJd3wO6cgF1i0RnD_8NJwLsw4",
+  "nama_google": "Pantai Perawan Sidoasri",
+  "alamat": "Pantai Perawan Sidoasri, Gunung, Sidoasri, Kec. Sumbermanjing Wetan, Kabupaten Malang, Jawa Timur 65176, Indonesia",
+  "telepon": null,
+  "website": "https://www.facebook.com/PantaiPerawanSidoasri",
+  "jam_buka": null,
+  "tautan_maps": "https://maps.google.com/?cid=1059203102893948828",
+  "foto": [
+   {
+    "ref": "Af18TIpLC4ASffAFyJctu9mkFGToIpcgqKl192kpaZ3JRjLGHmKnuagWnZZwWY1MTqV9cZ6_VxumNMVhdMdyk7r8PE6bhjYqxiXCQMlT85gHjFoKkLSD7KNdbN90IhdiZ4KjXOjnc1UWaEf31bo0IEtV1j8fiawMHx0sxHk676EeNgBro340CXo9lT0CN372mwW2wFDW3YtiOAHBy9Z3kDrAeFLq0tgpp1sdVGfCX7mEGIB9UJTfh_D912Baw-oCrVLRU_0Uv8UJT9UgcM7HkWI_1iZXkqV8AQLldfPpRWat4alhnkpMzne9Uf2pQua5S5N1hYgfH9z8bUN3s5ZBcysmPxePnYho9j7NxyYUvCUUk3K39JjAOqG0EVe56QeaS_Lx9zrJDm36ECjxbVJItJIt4foxqXMJzctCqXjBCunuidsYIQ",
+    "lebar": 3120,
+    "tinggi": 4160,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/109584016532346574459\">PPT Malang</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIrWEnCWoygX7h6G0-DQXvSBQyylHEXgKoicgpdHCaE_BrgRV75w6K1Rcl_b7L6e6sMgOKr6BmFE8ZFMbYtY299ooHZCEB0K3KyanSPcdDy8pFv-3J0gP72SJxybmX7wtc2T4GyyaGzinUSywQUDyvRyXkxIkpma0YyFIVsaQQdQzc6va1X6YljhK3jdru2mmAFkBhytNfaJNwydJMc90XMPUAR9aecTt4WkULR2Q9zTzfY2yWbTTW-0sa8gsFNGA_1U5CjMphz_NsVR3T1Y_wVUKXVljMvJ8k98x5tbiPwC--GBACxddsrn1yklfN_SroJbXz2XI3Nngl0fisga6yFUUPrUBGMp8Bk8_CQSRwMgpKNntnvdrY8xfmkmi7FTJosZ298myoe61o_NrfIppEl6lPbkF8JLVx-N-lwv058iYA",
+    "lebar": 4000,
+    "tinggi": 3000,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/110964006650050331633\">Jaafar Vandenberghe</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIoZhv97SHRVx6I82HAZ72craRY7gL3jSMqZ5kseh3RgklIZKWtR0LefnxDEagDnLqoIlfZOuEVbR9GHKU3SSxMkxH_mv1H-AAlvSNnmKhJkcgJao8ZlgrLb3olGrr3BROalpXaoap2mf-08--xhu01tQ451V6wgFApqfLBex5ERWvcRpoy-XYu9M--0eC7j2xt65KZ1hYKGSxi3MKi1ZXwOPpx7mfHqEWbNXX4JR1TbsDj1G-kXLNuCAIuX6qTaKE8CT8ahGjNLymhIqVgqdyua-Yc8f4HKKYOhORk6Jq6s39JjJmRGO0FAC8Kq0XE6sXG2pNbmkS-sw_h4FvgOKWH5fOIhdVGxlVi4m6szPhsIEqcJqBRNtEukRVlSfxK5sy7xDRY6oXDYbcuk06GZA9AXVA",
+    "lebar": 3024,
+    "tinggi": 4032,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/111892433828492360386\">You Suffer But Why?</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Banyu Anjlok": {
+  "place_id": "ChIJFTp5mV4P1i0ReEtuYutcvlc",
+  "nama_google": "Pantai Banyu Anjlok",
+  "alamat": "Lenggoksono, JRHC+5CC, Gunung, Purwodadi, Kec. Tirtoyudo, Kabupaten Malang, Jawa Timur 65182, Indonesia",
+  "telepon": "0813-9109-0391",
+  "website": "https://www.facebook.com/BanyuAnjlokMalang",
+  "jam_buka": null,
+  "tautan_maps": "https://maps.google.com/?cid=6322593092913220472",
+  "foto": [
+   {
+    "ref": "Af18TIqyKtic6ff-YkroGV8HQgNBKk7uKwm7yINgEiJHWn03kE0PnfPlJSXn9ebM2d6rgSIIMaUqMInlpVOxzLbB407puNhIxO7u_aA07ayu0s68HTkM5ZbqjU8YC-QqC9Zdn8jg3B_hB96QSX_aqAp7oTX_rObjfqoPF9VuJZcgpbTdz_-0V3-tUAsnfZnc6ea7zVl3W1BBvfL9mDOlmXQ26ZbVeNbqHnvkE5wtYjje9ABmNSneOSnfpSDsRx2B1MFm0t4y7E7PTTJa-jJdSQ_84BS58cS-80z0EefrIbPbAQlOX3S5XfKRg8xi-4W3A98Ur91Y6oGIVKQnh7-FZC1u-1fIBrD53agvB4jLcpI3Urj2sx8NVXDfGoNOWbxcr0QjJ_Q600gZ9l3a0gaLAQk10c01MXV-qYA",
+    "lebar": 1080,
+    "tinggi": 718,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/113327771602255432259\">Orisye Alhazen</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIpOY13UxClNxNKUE0g7WfWjdcgwF9a6lL3tKdukdQaJ-GhRNW0I4YmppBf0dEgIzwxmR4Q7LlRsLN7Drz1fYjUmm9sVM-wYZM57QBxntX4U2d29xte0zVLA7zKONRznRirSM9w_l5geYOFPblFZ-NtPe0Zq6p4VrHZP4KE-eEY_amH_DNpTTOLkC741D3jUbwWrSARj1aREmHAgfexz_m01Ipi_GdsnzC3ITmf-NrPuVBgo-DGASTjsVYu5oKx8YD7kdoLRgFU37Td0d9HE7Jw8D_NYk88PphF5OVvEhSG7pLOkKAMWuefkDuz9kzp5Jz6vYOXvYoTecBIFO2lnhGu_Af7w6aKUta7lojVIc2T5nFxEdwQ9CkuVX-ZJCH7AkR-nQDiugm-diHgSBj1DwZ4oaw",
+    "lebar": 3264,
+    "tinggi": 2448,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/116870924663153974206\">dewibowele Kabmalang</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIo3FXAMSrbaJY53h5l-IqyAeIEhMzsTWx2VrjSxObVQzYnfavPYg59eMJbjv42xqUZchbjOo7ObEGn3-8GJfRlEDYAsOR1SoSHz3kGfMO0DN2p2CNkFjqeQ6W_Wu6CouP7N0Ue-h9iZ9byNVXUm7M3CEmkWQwETNsbmoJFUu8GBtWycKN0pBstXppavlE4-tQ719-QQXTyB3ZT90vVHLfPeWtUV04vsGxyiMxwrt-FET9SUtpcWnCTeVWE6HHd6GMa1vWn_Mk39wx4fbguHify5NstgCjnq0dxrP2M9VFHd_LbLZmy_CHKKjaL8AMx5EwNYJNlFMgFHNlphv_o43-dD2E31J-_3PmBcjaU9xDG7r9-ITHODdT146gN6LwUr2DiD2z6eSrFUqboEl56kdmq4IKo",
+    "lebar": 4128,
+    "tinggi": 3096,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/114935983942172985020\">Rachmad Mustofa</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Seling Ombo": {
+  "place_id": "ChIJHaJLNUGueC4RCVOYtBuC6SQ",
+  "nama_google": "Pantai Seling Ombo ꦥꦼꦱꦶꦱꦶꦂꦱꦼꦭꦶꦁꦄꦩ꧀ꦧ",
+  "alamat": "JF34+MXJ, Sendang Kamulyan, Banjarejo, Kec. Donomulyo, Kabupaten Malang, Jawa Timur 65167, Indonesia",
+  "telepon": null,
+  "website": "https://www.facebook.com/SelingOmbo",
+  "jam_buka": [
+   "Senin: Buka 24 jam",
+   "Selasa: Buka 24 jam",
+   "Rabu: Buka 24 jam",
+   "Kamis: Buka 24 jam",
+   "Jumat: Buka 24 jam",
+   "Sabtu: Buka 24 jam",
+   "Minggu: Buka 24 jam"
+  ],
+  "tautan_maps": "https://maps.google.com/?cid=2659800110444598025",
+  "foto": [
+   {
+    "ref": "Af18TIrWUo6mz4QT3xIWjP2-HFvWhDwzfgNWhzSMQWv-18ZlbCLSOnjoHedhE73zDGXUC23cP-X0oC-lsPdhQBoN6mpIIywybMSfsARV8bgGmApWLr27dMaxVxGY-a1zk3jab4-HxtR41cL08X0bf1s9WpdvUTfgqQotCb4Pn9r5S0fdA9bzkXa26728w90Pm9Cr5fpakLYjJ9tXEg7iO7CjcDrCJQnISI_bH9hyvAc-H_-ENOSJ5-Wlzcio9H150Hiw9-nhZzgjEGJXny9C8Mj2d_gNCct83x2eef2d2edqItd8M9vw3r-ZieMwPguTKpX2Rllot79qqnqcncIzByggsKXj2UxyMs537VYDc7puJDyNLGFGNYZE1VVM4wZ5AVGHy44TscZKuDfxG_Og0eUGhkmJlNY",
+    "lebar": 4160,
+    "tinggi": 2352,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/100112987443901475759\">Hello Nana</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIqQelGxFYYkberOBC8vW8wZCcVQKP77F7d_81nQf-QxQtEnvBZhU3ChWWNDWzA03JJPVw9j5bXMJ0VvLkkjv-QubmwoPsxRPMdxwQp6dT46NdyELAkqNvjMl0af3f73wLQc8NupM_lrmyOmTiInV3eKdV46rtgD3WlTTelo-89OsdNE_hxOWcurfTlVajrEnDQ93UJryA1ike-dgS_RF6S0qncFF78EzNJ90spJ9XiGAeMnRjZEDxGDc9MC-oPwp5uDPR9kELLjGZcUexNUSMk-T27vBgXWr3MpsXqgDjRnciCtlLNJKiQBY791hb8IS79qzqxgKP5hJqSeUaBYGjc4kEJHSuTFPEFXVDDoO0auPjjqTvkG_RrfgYYDha7daI_ec3_-rqgXF_hD4A-AzqQDnBA",
+    "lebar": 4608,
+    "tinggi": 3456,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/109579077583307387254\">n syavira amelia</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIrL0u_7Q9hI5a5FAHxIdgqsvkKas2htGMQ5XJV0cOuQtvBKWrtQv9beYAwaXH3DwXgUnd8eukpe5aS_1LavGmn-K_7EDUAt4USggvtKlD8aQHJLdEGyg2dmDOPK7kdlX_a4ffV0C0nclTZ4MjKndQ0snhKMOxGvX66ra5GE0KwjIB-ij75Dq08DxkklEcMPgrDvPAJKOPtCQrE0SiBFM05i721sXvnAxdBQjatKHPllcIvhAY5qlxqWWnGbOsivZckcUI5Ax4uEDkd_H242xBbbfCGyBr0QiY9VlLGL50PMEL-LvSiPX9HTEBHgzgpnO0kiDIpltPESqIPxLcgaXHXqLN8HTGomJDs1NnjiqImpkxDlCnoJep2QXYAL7SawSROQZJjpLmt9qVGMrh3zmrtFEuQ",
+    "lebar": 3264,
+    "tinggi": 1836,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/118033347176641766207\">Helmi Anwar</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Watu Hoyak": {
+  "place_id": "ChIJ-6_VqkaueC4R5SwCgw8HRs4",
+  "nama_google": "Pantai Watu Hoyak",
+  "alamat": "JF35+PGC, Sendang Kamulyan, Banjarejo, Kec. Donomulyo, Kabupaten Malang, Jawa Timur 65167, Indonesia",
+  "telepon": "0813-3318-3380",
+  "website": "https://www.facebook.com/watuhoyak/",
+  "jam_buka": null,
+  "tautan_maps": "https://maps.google.com/?cid=14863575383386762469",
+  "foto": [
+   {
+    "ref": "Af18TIrLMDGOA-BjkIke92zC5MyOW1WYaluyEepsLWfWgJnhgL1bOwc53wl_YiX6La7nOKCGfKuSBb7DTTQEso2MbBD_u111K2NVzy-01JHi66KtTmG14teKSNMnEDcKpQDV5Fu0NM8lLg0Fm8PGcOruSLvZbfhx4OhDNeeJwg0nEcYVWFQ0YZg1QuCfZ17DqJ4MbbURW6NcaTR11X9vlkCikvPAOF_73e62OIiG3nsxYNpcQbbXFpVKV-ZuHwIpmAioKPyK_UsC9Y5iYRFJfScgf84Bo3eT2n_NidY1lxToTr0wclUtsHsiZyp4nx34Ba4jpsCgui4tcr9PPlEua6Eynd9PespekCOYIeP9D9qxncdwO9ejo6GWwv3yaY_eJig71DLcJ4ZS9Gutlif8wY8D3oBmKOKr4Ss",
+    "lebar": 3472,
+    "tinggi": 4640,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/108067335174875890331\">ZH Youtube</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIoZ1MWn7dJz6nNQOOMQPIEPY8NCr_5Z07ANZh0nGtZdb8vF1tAJYe0zsvbTjuEb_fsnOjlB8M0ZMnal7R-VVSkgPOhqBQbdVAz-s_l1YnHgyjd0FBUZ3Ni5kqel70yvvUG8XOvH5H0Cn89hPUpgWcCQp2uz86ydBwi6ootw0SbhERv1PpsqFDrQl3_2Rm3UiGCDkRpbAnBb7PS7BgeqMeewk-szKw0y-06KncCzToq3LzJsQTPTIj4kxIbFS1W_7slAqqZS9SURmlFkB-Y-sqO4MkZTYk51EBKlXYl7I0VDhBd3NDBxADx0yuO6KS7tm1-fqJsBs89zzVI5YNzBBJTXgmXCVm5B7nXaT3xKfua4YMZGBHH2yw4swPmTiMocB0LPNsjHwURvtWMj7dbpAJQR-AQ",
+    "lebar": 552,
+    "tinggi": 310,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/100766235202574200870\">gokilnya disini</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIrPGtU7DAJBv2m8vpYXMq9QGpAEUZWuLdqH0_gyS_zSbfJNUfLlkP1o3NTOZEE7M6wQ2nop3ZQd9aaTzhx_HQUoQ5V-JEG8nFHPFpZBrYebbmkbjMKwCEKI2orZ04qmLED3jk3eicXsBsbQsrDMfL4xCM5dhZXKF7vhi9QngsztK5RaZjS2rDEo08TGo6mc5P3myI96iO-LMPNgWrLmFiDDgXkvtZH8-K71AXGWWc6Ai0VgoKOr0lwmJ7_y60j-MxZi36w7JrDcrQSE9Xhx7z2JIzm4p8RvOCH0Z3MVz-N1v2D2OtymyG6XgiWepAa-ISM6PcGaFTbBDiNXxGrUzFVYi5Vlbfb981ED7z9i7-I8IEKoY1Bm_4JYeg31O1_afR_n7XWNY5sow5LKLBl91OdSxX3cRz0",
+    "lebar": 4608,
+    "tinggi": 3456,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/117473043338946763286\">Xrizal CalaVa</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Mrutu": {
+  "place_id": "ChIJHxy5-_CweC4RDO6NuqDV4Kc",
+  "nama_google": "Pantai Mrutu",
+  "alamat": "J9GF+Q5X, Sumberrejo, Sumberoto, Kec. Donomulyo, Kabupaten Malang, Jawa Timur, Indonesia",
+  "telepon": "0813-3318-3380",
+  "website": "https://www.facebook.com/pantaimrutu/",
+  "jam_buka": null,
+  "tautan_maps": "https://maps.google.com/?cid=12096903485418499596",
+  "foto": [
+   {
+    "ref": "Af18TIpO0MUGSR2BMWhNoEfM8A0zAcRQs1q5vSFkQF6tThwB-Vn6-JXy27-PZUukfwZm5AkKKUXZ_ul3hb9RkuHMZCyo1gC2q2cfqGznQzYryit5meV0val6cdf8qmGhMImBI70AZS6_HTM5OCKJjhtrftrWqJvga9eZTQBZ2I0Don0wWswcikNbneo3KioV5JA4GLs23HG7gGcpWOmXZcTszmZZprlVe9ivZX4gdFWHsQauknZxEKtfI-4CeMPmhSTmEJUcxBy1WiueKJWe6TSGNvCsDlKXcz414Qp9SBx8uK53oAOEwL-yUgy59aFEarWdAloYtbWQ1JT_Ty1yKapRTksX-DsesvgW8Tpt_ADqNE9n8Id2IuGtpKLCVqPS8yT94nBszaPRzNzUJGCB-8yvXmr-tBQu",
+    "lebar": 2288,
+    "tinggi": 2288,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/105942599380452988662\">Alexander Chandra</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIqSGzz_g6nwj7d8Qbyhp5mHSQ6PhbV8sXjZU_bneZ5K3tO1BObWclZ2KOzPfO4fdB7dEYbE2SIWe9nKUpIqST7tcgwAnLLMbgNDBGssIdVaPAVWmKbk-19A5Q6gazeFH2nwGOa81cGzHaB_N16_vpIwpEf9OFW3KDRDroAEiMM9BeDV-1zbVJbvFyi7mj6DDJfuLKuPmvFtOruWE_EQeXzB-G5dod_PlcBYBzYH-cOpWF9wNpPiy5X2dsAnlgFO7XOLk-ZiFt_bG2wam2KR17Wh9d-uEzo38_k_lNPP4qPg1TRXR5PKSR3VWBMgA9jBYIpETYSEs0N0DpZj5i9yW3_o9SnEdYpPlwLapGO20WuIy0buzHUiIDAz2JUf4qcMtFCVBVOZ2qWZX_CatAfFEgxcG3w",
+    "lebar": 4128,
+    "tinggi": 3096,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/104908602095145555845\">Irma zura</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIry6JU71Iv8_D6J98oyvOSUoopRcJ4bwE74iSjcTZlZwEiOShq6YlDwd_naDHyxCiQ4FZqZAjuZuimMVBMy02AaGx9uE0Pf0kGZJ8siBKUKtDUnrBAq3AGgL_T4MV1m5xLQ_Er7YYAAnwgNmUlATKvmyvrDpypdaCAbPgz7d75Javamv5JrwbOwgz_UCdqm9WXtJdHdAS6QdEueDKP9ftaXeZsTee7ESTWjxXX2zT-dShU-AUuym06CqQ1IiIzfxdi5b0446A68nbpzpyNv6vDSgxqzaxEjsyItKqS4s7xcumjdXnz7mb8yWgpcKN3TiZ-IWZO2OOiDzDCmDxUrHYRWspzUwYFWAiEhYmpXQeW4_Rv7k2-GF8_B94l6ae2XUvjdesorYfEh0uh2SxxB8uzXUdI3Yfc",
+    "lebar": 864,
+    "tinggi": 576,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/117422350923317606720\">Eky Rasta</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Ceruk": {
+  "place_id": "ChIJO1bLq06weC4R6K62iaPh3Dk",
+  "nama_google": "Pantai Ceruk ꦥꦼꦱꦶꦱꦶꦂꦕꦼꦫꦸꦏ꧀",
+  "alamat": "J9CX+HJ7, Gondang Rejo, Mentaraman, Kec. Donomulyo, Kabupaten Malang, Jawa Timur 65167, Indonesia",
+  "telepon": null,
+  "website": null,
+  "jam_buka": null,
+  "tautan_maps": "https://maps.google.com/?cid=4169455447544606440",
+  "foto": [
+   {
+    "ref": "Af18TIqgpQUUKLQDjxpzK9GM_50YLAnaAS5_1OgOlr-XJBFBI_XN-u-M0C-WsvAmXPLro_UjUeYXu_gWc2ANVGPacfhRpC-0LIGszln1B4TzU0rXa-oFbrI1MC9wOMiXlxyLWlruWk75j_2jzo3ZVnmpLXeDmsaAAssk0r9HHeDtOno4K3i-VybbQfxDaVR4xPj7iX9uhSOSSFfMw97fl564WL_aMceNEtgGnMlpbXomMv9EXN5-77-ZRMoty60cZISjBbMLRyyuolIcASLyIuavMOxYUEOuBnuNjgAUGqQPuOu1vanKMZtTeeZxXa__p0SPUp7E7ujrx_SEQ4ZlBl45IF4Q85tePusD2U2e2xvkGx62l-SToAer_rV0Ko3yzVGZxwBvCVWHw7qOqcia9GcAkfQydNavVk0",
+    "lebar": 4208,
+    "tinggi": 2368,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/117473043338946763286\">Xrizal CalaVa</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIqX5TW3S34vNFTMPW0nVNFY4W8Zb711OHvO8OmWMiaMTOamYW5royM7mz-NNViKOmw2fmG5mrKXba4I3xv6_Qfyyij-D2gb8YpP6RnsXvzpv59PnM-5TBpUPeWPk35w0N-aoES_65SIXWVCNuCHpGdP-zUlXeOGl-4mIHgLB3HTQFIi9_nk8Tdok6JzzZNrRdgFiMQEA2QEaUonT7OBqzKt5HYWdqN8MiRmg1lSXwM-epYZFmAa_pqmchOWH-nePuuyvdGzK2qjN2AwD7jnydsB1Ta6V41FTduMFJ_BUwSS_V6yMWajDxjYRtVKxzmS8XsH9HMN5AO1p-STABPRixnOD0_eYE7r7bvqi6wqoRI0LqxATxOj2Q2kAptzUdbG7cz_LBcrLUXRIBP_1jTV1_ZMv98",
+    "lebar": 4208,
+    "tinggi": 2368,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/106788997929906189604\">Mbonk Hulupes</a>"
+    ]
+   },
+   {
+    "ref": "Af18TIpikdDpI414hrv03Xi6bEUcFJyNNfuyci6SjEOIYTSsHBgn3Bmv7FGJb7LMC699ijIIjm3cSRmSmBPsIxYLYEg4T-tyOHydCb9nF1aheSymh5PgLGj7gIwJUB_vqHkbK9GyR967JrIaZhKKD4xT00fAwbMFwt_MSx7RW9RcUswcfMhtldUJ5gRwaUcg8nwJgVQo_STBMXVyvxlLh2elPztJ8Qz5P0gdPgEA3deFkSqaNav-t_5EbdLrMZzSUGliUU70OQvdxfNFCs16RdvjGs_ZCGhAsCm-TOZeOr4d-vJABYHUXRX7u9PLh6jeMYA9lyLjFZEDeMUnluxUoKZAfjGZbqLPN5ljK-3WXXs5St-ep-rT8uwkmiqwAJYBad7Cqf_HtdMu-J8ek-F9N_Sur77M528",
+    "lebar": 4608,
+    "tinggi": 3456,
+    "atribusi": [
+     "<a href=\"https://maps.google.com/maps/contrib/107057736029286327223\">azis mandiri</a>"
+    ]
+   }
+  ],
+  "diambil": "2026-12-30"
+ },
+ "Pantai Bojeng": {
+  "place_id": "ChIJBfT9QPOxeC4RzoGZainad0M",
+  "nama_google": "Pantai Bojeng",
+  "alamat": "JCC6+6P, Gondang Rejo, Mentaraman, Kec. Donomulyo, Kabupaten Malang, Jawa Timur 65167, Indonesia",
+  "telepon": null,
+  "website": null,
+  "jam_buka": null,
+  "tautan_maps": "https://maps.google.com/?cid=4861594194186699214",
+  "foto": [],
   "diambil": "2026-12-30"
  }
 }
