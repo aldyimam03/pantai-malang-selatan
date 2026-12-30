@@ -509,7 +509,7 @@ Setiap harga tersusun dari atas ke bawah: angka dengan satuan, badge "Perkiraan"
 - Bila gagal, tabel memakai data tertanam. Asal datanya selalu tertulis: "Diambil langsung dari BMKG, pukul 14.05 WIB" atau "Data cadangan, diambil 30 Desember 2026".
 - Tabel hanya memuat waktu yang belum lewat, paling banyak delapan baris. Bila semuanya sudah lewat, tabel diganti satu kalimat tebal yang menyarankan membuka lagi saat tersambung atau mengecek situs BMKG.
 - Tanpa data: "Prakiraan belum tersedia, desanya belum dipastikan."
-- Atribusi berupa teks "Cuaca: BMKG", tanpa logo.
+- Sumber disebut di judul "Cuaca (BMKG)" dan baris waktu pengambilan, tanpa logo.
 
 ### Aturan rating
 Tulis "Rating belum tersedia" selama datanya kosong, tanpa angka dan tanpa bintang. Angka hanya boleh datang dari `data/rating.json`; berkas itu belum ada, dan halaman tidak memanggil API Google. Logo Google (66 x 24px) hanya menandai asal rating, tidak dipakai di tempat lain.

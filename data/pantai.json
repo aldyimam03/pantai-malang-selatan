@@ -238,17 +238,17 @@
    "tanggal": "2023-09-11"
   },
   "fasilitas": {
-   "toilet": null,
-   "warung": null,
+   "toilet": true,
+   "warung": true,
    "mushola": null,
    "parkir": null,
    "camp": true,
    "penginapan": null
   },
-  "fasilitas_sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/peningkatan-pengunjung-pantai-bantol",
+  "fasilitas_sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/peningkatan-pengunjung-pantai-bantol + https://maps.google.com/?cid=12834619744099211875",
   "deskripsi": "Pantai berpasir putih halus di Desa Banjarejo yang memiliki laguna air tawar.",
   "deskripsi_sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/peningkatan-pengunjung-pantai-bantol",
-  "catatan_riset": "Orami menyarankan mobil jip karena akses lewat hutan jati sulit. Cuplikan pencarian direktoripariwisata.id (tanpa tanggal) menyebut ada lahan parkir serta tidak ada warung dan penginapan, tetapi halamannya tidak bisa dibuka.",
+  "catatan_riset": "Orami menyarankan mobil jip karena akses lewat hutan jati sulit. Cuplikan pencarian direktoripariwisata.id (tanpa tanggal) menyebut ada lahan parkir serta tidak ada warung dan penginapan, tetapi halamannya tidak bisa dibuka. Ulasan pengunjung di Google Maps (2026-10-19) menyebut ada toilet, warung.",
   "kec_status": null,
   "fasilitas_tanggal": "2023-09-11",
   "peringatan": null
@@ -266,11 +266,11 @@
   "catatan": "",
   "gmaps": "https://www.google.com/maps?q=-8.396379,112.515330",
   "tiket_masuk": {
-   "harga": 10000,
+   "harga": 15000,
    "satuan": "per orang",
-   "catatan": "Satu tiket berlaku juga untuk Pantai Selok dan Pantai Kondang Merak. TIMES Indonesia (2026-03-24): dewasa 10.000, anak-anak 5.000.",
-   "sumber": "https://www.hipwee.com/travel/rekomendasi-wisata-pantai-di-malang/",
-   "tanggal": "2026-07-03"
+   "catatan": "Menurut ulasan pengunjung di Google Maps. Satu tiket untuk Ngentup, Banyu Meneng, dan Selok. Sumber sebelumnya (2026-07-03) menyebut Rp10.000: https://www.hipwee.com/travel/rekomendasi-wisata-pantai-di-malang/",
+   "sumber": "https://maps.google.com/?cid=5173696628491289536",
+   "tanggal": "2026-07-21"
   },
   "parkir": {
    "motor": 10000,
@@ -377,11 +377,11 @@
    "tanggal": "2025-07-28"
   },
   "parkir": {
-   "motor": 5000,
-   "mobil": 10000,
-   "catatan": "Rumah123 dan Traveloka menyebut angka yang sama.",
-   "sumber": "https://www.goodnewsfromindonesia.id/indonesiana/wisata/pantai-batu-bengkung-uniknya-kolam-alami-di-pesisir-selatan-malang",
-   "tanggal": "2025-07-28"
+   "motor": 10000,
+   "mobil": 15000,
+   "catatan": "Menurut ulasan pengunjung di Google Maps. Sumber sebelumnya (2025-07-28) menyebut motor Rp5.000 dan mobil Rp10.000: https://www.goodnewsfromindonesia.id/indonesiana/wisata/pantai-batu-bengkung-uniknya-kolam-alami-di-pesisir-selatan-malang",
+   "sumber": "https://maps.google.com/?cid=7160192851793214378",
+   "tanggal": "2026-12-28"
   },
   "camp": {
    "tersedia": true,
@@ -760,7 +760,7 @@
  {
   "no": 16,
   "nama": "Pantai Gladakan",
-  "kec": "belum terverifikasi",
+  "kec": "Gedangan",
   "desa": "Gajahrejo",
   "lat": -8.4210679,
   "lon": 112.6104182,
@@ -827,11 +827,11 @@
    "tanggal": "2026-07-03"
   },
   "parkir": {
-   "motor": 15000,
-   "mobil": 20000,
-   "catatan": "Katadata (2022) menyebut lebih rendah: motor 5.000, mobil 10.000.",
-   "sumber": "https://www.orami.co.id/magazine/pantai-goa-cina",
-   "tanggal": "2024-12-09"
+   "motor": 10000,
+   "mobil": 15000,
+   "catatan": "Menurut ulasan pengunjung di Google Maps. Sumber sebelumnya (2024-12-09) menyebut motor Rp15.000 dan mobil Rp20.000: https://www.orami.co.id/magazine/pantai-goa-cina",
+   "sumber": "https://maps.google.com/?cid=6833614169239958525",
+   "tanggal": "2026-05-29"
   },
   "camp": {
    "tersedia": true,
@@ -988,25 +988,25 @@
    "tanggal": "2024-11-01"
   },
   "camp": {
-   "tersedia": null,
+   "tersedia": true,
    "harga": null,
    "satuan": null,
-   "catatan": "",
-   "sumber": null,
-   "tanggal": null
+   "catatan": "Berkemah disebut di ulasan pengunjung Google Maps; tarif tidak disebut.",
+   "sumber": "https://maps.google.com/?cid=3181357608268955878",
+   "tanggal": "2026-10-15"
   },
   "fasilitas": {
    "toilet": true,
    "warung": true,
    "mushola": null,
    "parkir": true,
-   "camp": null,
+   "camp": true,
    "penginapan": null
   },
-  "fasilitas_sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/ayo-ke-pantai-jembatan-panjang-malang",
+  "fasilitas_sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/ayo-ke-pantai-jembatan-panjang-malang + https://maps.google.com/?cid=3181357608268955878",
   "deskripsi": "Pantai berpasir putih yang dikelilingi hutan, dengan jembatan beton sekitar 100 meter menuju gugusan karang di lepas pantai.",
   "deskripsi_sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/ayo-ke-pantai-jembatan-panjang-malang",
-  "catatan_riset": "Sumber menempatkan pantai di Sumberbening, Kecamatan Bantur, bersebelahan dengan Balekambang; 1,6 km jalan terakhir sulit dilalui setelah hujan.",
+  "catatan_riset": "Sumber menempatkan pantai di Sumberbening, Kecamatan Bantur, bersebelahan dengan Balekambang; 1,6 km jalan terakhir sulit dilalui setelah hujan. Ulasan pengunjung di Google Maps (2026-10-15) menyebut ada tempat berkemah.",
   "kec_status": null,
   "fasilitas_tanggal": "2024-11-01",
   "peringatan": null
@@ -1024,11 +1024,11 @@
   "catatan": "",
   "gmaps": "https://www.google.com/maps?q=-8.428123,112.629392",
   "tiket_masuk": {
-   "harga": null,
-   "satuan": null,
-   "catatan": "",
-   "sumber": null,
-   "tanggal": null
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Menurut ulasan pengunjung di Google Maps.",
+   "sumber": "https://maps.google.com/?cid=3369623920821493250",
+   "tanggal": "2026-12-26"
   },
   "parkir": {
    "motor": null,
@@ -1046,19 +1046,19 @@
    "tanggal": null
   },
   "fasilitas": {
-   "toilet": null,
-   "warung": null,
-   "mushola": null,
-   "parkir": null,
+   "toilet": true,
+   "warung": true,
+   "mushola": true,
+   "parkir": true,
    "camp": null,
    "penginapan": null
   },
-  "fasilitas_sumber": null,
+  "fasilitas_sumber": "https://maps.google.com/?cid=3369623920821493250",
   "deskripsi": null,
   "deskripsi_sumber": null,
-  "catatan_riset": "Tidak ada data tiket atau fasilitas. Cuplikan pencarian ensiklopedia Stekom menyebut Pantai Jelangkung sebagai pecahan dari Pantai Bajulmati; mungkin pantai yang sama, tetapi halamannya tidak bisa dibuka.",
+  "catatan_riset": "Tidak ada data tiket atau fasilitas. Cuplikan pencarian ensiklopedia Stekom menyebut Pantai Jelangkung sebagai pecahan dari Pantai Bajulmati; mungkin pantai yang sama, tetapi halamannya tidak bisa dibuka. Ulasan pengunjung di Google Maps (2026-12-26) menyebut ada toilet, warung, mushola, parkir.",
   "kec_status": null,
-  "fasilitas_tanggal": null,
+  "fasilitas_tanggal": "2026-12-26",
   "peringatan": null
  },
  {
@@ -1150,19 +1150,19 @@
    "tanggal": null
   },
   "fasilitas": {
-   "toilet": null,
-   "warung": null,
+   "toilet": true,
+   "warung": true,
    "mushola": null,
    "parkir": null,
    "camp": null,
    "penginapan": null
   },
-  "fasilitas_sumber": null,
+  "fasilitas_sumber": "https://maps.google.com/?cid=17477223934658294065",
   "deskripsi": "Salah satu pantai yang bisa ditemui saat menyusuri Jalur Lintas Selatan (JLS) Malang ke arah barat.",
   "deskripsi_sumber": "https://news.detik.com/berita-jawa-timur/d-3832847/ini-pantai-indah-dan-menarik-di-jalur-malang-selatan",
-  "catatan_riset": "Hanya disebut namanya oleh detikNews (2018-01-25); tidak ada data tiket, parkir, camp, atau fasilitas.",
+  "catatan_riset": "Hanya disebut namanya oleh detikNews (2018-01-25); tidak ada data tiket, parkir, camp, atau fasilitas. Ulasan pengunjung di Google Maps (2026-07-07) menyebut ada toilet, warung.",
   "kec_status": null,
-  "fasilitas_tanggal": null,
+  "fasilitas_tanggal": "2026-07-07",
   "peringatan": null
  },
  {
@@ -1885,11 +1885,11 @@
    "tanggal": "2026-03-28"
   },
   "parkir": {
-   "motor": 10000,
+   "motor": 5000,
    "mobil": 15000,
-   "catatan": "Beberapa situs lain di hasil pencarian menyebut Rp5.000 motor dan Rp10.000 mobil.",
-   "sumber": "https://ceritakawan.goodnewsfromindonesia.id/wisata/bukit-waung-dan-pantai-modangan-2-suasana-di-1-lokasi-wisata",
-   "tanggal": "2024-09-24"
+   "catatan": "Menurut ulasan pengunjung di Google Maps. Tarif mobil Rp15.000 dari sumber lama (2024-09-24): https://ceritakawan.goodnewsfromindonesia.id/wisata/bukit-waung-dan-pantai-modangan-2-suasana-di-1-lokasi-wisata",
+   "sumber": "https://maps.google.com/?cid=265480320615935439",
+   "tanggal": "2026-11-14"
   },
   "camp": {
    "tersedia": true,
@@ -1905,12 +1905,12 @@
    "mushola": true,
    "parkir": true,
    "camp": true,
-   "penginapan": false
+   "penginapan": true
   },
-  "fasilitas_sumber": "https://radarkediri.jawapos.com/amp/wisata-kuliner/2603280013/pantai-modangan-malang-destinasi-pantai-selatan-dengan-paralayang-bukit-waung-yang-menantang-adrenalin",
+  "fasilitas_sumber": "https://radarkediri.jawapos.com/amp/wisata-kuliner/2603280013/pantai-modangan-malang-destinasi-pantai-selatan-dengan-paralayang-bukit-waung-yang-menantang-adrenalin + https://maps.google.com/?cid=265480320615935439",
   "deskripsi": "Pantai berpasir putih lembut dengan ombak relatif tenang, menghadap ke barat, dan bersebelahan dengan lokasi paralayang Bukit Waung.",
   "deskripsi_sumber": "https://radarkediri.jawapos.com/amp/wisata-kuliner/2603280013/pantai-modangan-malang-destinasi-pantai-selatan-dengan-paralayang-bukit-waung-yang-menantang-adrenalin",
-  "catatan_riset": "Penginapan resmi masih tahap pengembangan per 2026-03-28.",
+  "catatan_riset": "Penginapan resmi masih tahap pengembangan per 2026-03-28. Ulasan pengunjung di Google Maps (2026-12-11) menyebut ada penginapan.",
   "kec_status": null,
   "fasilitas_tanggal": "2026-03-28",
   "peringatan": null
@@ -1982,11 +1982,11 @@
   "catatan": "",
   "gmaps": "https://www.google.com/maps?q=-8.395637,112.517262",
   "tiket_masuk": {
-   "harga": 10000,
+   "harga": 15000,
    "satuan": "per orang",
-   "catatan": "Harga dewasa, anak-anak Rp5.000; satu tiket untuk Ngentup, Banyu Meneng, dan Selok. Berbeda: trenggaleknjenggelek.jawapos.com (2026-01-31) menyebut Rp15.000 per orang. Tanggal diambil dari tanggal wawancara di artikel.",
-   "sumber": "https://timesindonesia.co.id/wisata/583204/tak-hanya-balekambang-dan-pesisir-jls-wisatawan-bisa-singgahi-pantai-3-in-1-malang",
-   "tanggal": "2026-03-24"
+   "catatan": "Menurut ulasan pengunjung di Google Maps. Satu tiket untuk Ngentup, Banyu Meneng, dan Selok. Sumber sebelumnya (2026-03-24) menyebut Rp10.000: https://timesindonesia.co.id/wisata/583204/tak-hanya-balekambang-dan-pesisir-jls-wisatawan-bisa-singgahi-pantai-3-in-1-malang",
+   "sumber": "https://maps.google.com/?cid=5173696628491289536",
+   "tanggal": "2026-07-21"
   },
   "parkir": {
    "motor": 10000,
@@ -2236,11 +2236,11 @@
   "catatan": "",
   "gmaps": "https://www.google.com/maps?q=-8.427943,112.626328",
   "tiket_masuk": {
-   "harga": 15000,
+   "harga": 10000,
    "satuan": "per orang",
-   "catatan": "Sumber lain: popmama.com (2025-06-06) mulai Rp10.000; rumah123.com Rp10.000 sampai Rp15.000.",
-   "sumber": "https://nahwatravel.co.id/pantai-parang-dowo",
-   "tanggal": "2025-10-03"
+   "catatan": "Menurut ulasan pengunjung di Google Maps. Sumber sebelumnya (2025-10-03) menyebut Rp15.000: https://nahwatravel.co.id/pantai-parang-dowo",
+   "sumber": "https://maps.google.com/?cid=12590763532248079798",
+   "tanggal": "2026-07-15"
   },
   "parkir": {
    "motor": 5000,
@@ -2351,11 +2351,11 @@
   },
   "camp": {
    "tersedia": true,
-   "harga": null,
+   "harga": 0,
    "satuan": null,
-   "catatan": "Biaya camp tidak disebut. Sewa tenda Rp150.000 sampai Rp200.000 per malam; boleh membawa tenda sendiri.",
-   "sumber": "https://24travel.id/pantai-pasir-panjang-malang/",
-   "tanggal": "2026-02-13"
+   "catatan": "Ulasan pengunjung di Google Maps menyebut mendirikan tenda tanpa biaya tambahan. Sewa tenda Rp150.000 sampai Rp200.000 per malam menurut 24travel (2026-02-13): https://24travel.id/pantai-pasir-panjang-malang/",
+   "sumber": "https://maps.google.com/?cid=15846219526514572310",
+   "tanggal": "2026-01-02"
   },
   "fasilitas": {
    "toilet": true,
@@ -2363,15 +2363,19 @@
    "mushola": true,
    "parkir": true,
    "camp": true,
-   "penginapan": null
+   "penginapan": true
   },
-  "fasilitas_sumber": "https://sidita.disbudpar.jatimprov.go.id/destinasi/detail/8475ce2f3fa155ea9f03aedc01728952f617010f51cdc07f6f0267de6d17fb532881d60e2f96ea5457823631a47ddc5320e122a2bc958916623d93fcc9386c10",
+  "fasilitas_sumber": "https://sidita.disbudpar.jatimprov.go.id/destinasi/detail/8475ce2f3fa155ea9f03aedc01728952f617010f51cdc07f6f0267de6d17fb532881d60e2f96ea5457823631a47ddc5320e122a2bc958916623d93fcc9386c10 + https://maps.google.com/?cid=15846219526514572310",
   "deskripsi": "Pantai dengan hamparan pasir putih sekitar 700 meter.",
   "deskripsi_sumber": "https://sidita.disbudpar.jatimprov.go.id/destinasi/detail/8475ce2f3fa155ea9f03aedc01728952f617010f51cdc07f6f0267de6d17fb532881d60e2f96ea5457823631a47ddc5320e122a2bc958916623d93fcc9386c10",
-  "catatan_riset": "Fasilitas dan deskripsi dari SIDITA Disbudpar Jawa Timur (tanpa tanggal).",
+  "catatan_riset": "Fasilitas dan deskripsi dari SIDITA Disbudpar Jawa Timur (tanpa tanggal). Ulasan pengunjung di Google Maps (2026-01-02) menyebut ada penginapan.",
   "kec_status": null,
   "fasilitas_tanggal": null,
-  "peringatan": null
+  "peringatan": {
+   "kartu": "Berenang dilarang, ombak besar",
+   "teks": "Ulasan pengunjung di Google Maps (2025-05-12) menyebut dilarang mandi di laut karena ombak sangat besar.",
+   "sumber": "https://maps.google.com/?cid=15846219526514572310"
+  }
  },
  {
   "no": 48,
@@ -2794,11 +2798,11 @@
   "catatan": "",
   "gmaps": "https://www.google.com/maps?q=-8.397094,112.513624",
   "tiket_masuk": {
-   "harga": 10000,
+   "harga": 15000,
    "satuan": "per orang",
-   "catatan": "Harga dewasa, anak-anak Rp5.000; satu tiket untuk Ngentup, Banyu Meneng, dan Selok. Berbeda: trenggaleknjenggelek.jawapos.com (2026-01-31) Rp15.000; 24travel.id (2026-01-12) Rp12.000. Tanggal diambil dari tanggal wawancara di artikel.",
-   "sumber": "https://timesindonesia.co.id/wisata/583204/tak-hanya-balekambang-dan-pesisir-jls-wisatawan-bisa-singgahi-pantai-3-in-1-malang",
-   "tanggal": "2026-03-24"
+   "catatan": "Menurut ulasan pengunjung di Google Maps. Satu tiket untuk Ngentup, Banyu Meneng, dan Selok. Sumber sebelumnya (2026-03-24) menyebut Rp10.000: https://timesindonesia.co.id/wisata/583204/tak-hanya-balekambang-dan-pesisir-jls-wisatawan-bisa-singgahi-pantai-3-in-1-malang",
+   "sumber": "https://maps.google.com/?cid=5173696628491289536",
+   "tanggal": "2026-09-01"
   },
   "parkir": {
    "motor": 10000,
@@ -2925,12 +2929,12 @@
    "mushola": true,
    "parkir": true,
    "camp": true,
-   "penginapan": null
+   "penginapan": true
   },
-  "fasilitas_sumber": "https://hargacampur.com/harga-tiket-masuk-pantai-sendiki/",
+  "fasilitas_sumber": "https://hargacampur.com/harga-tiket-masuk-pantai-sendiki/ + https://maps.google.com/?cid=7891312113787972290",
   "deskripsi": "Pantai alami berpasir putih dan berair jernih yang dikelilingi pepohonan rindang.",
   "deskripsi_sumber": "https://www.orami.co.id/magazine/pantai-sendiki",
-  "catatan_riset": "",
+  "catatan_riset": "Ulasan pengunjung di Google Maps (2026-07-03) menyebut ada penginapan.",
   "kec_status": null,
   "fasilitas_tanggal": "2024-01-19",
   "peringatan": null
@@ -3371,18 +3375,18 @@
   },
   "fasilitas": {
    "toilet": null,
-   "warung": null,
+   "warung": true,
    "mushola": null,
    "parkir": null,
    "camp": null,
    "penginapan": null
   },
-  "fasilitas_sumber": null,
+  "fasilitas_sumber": "https://maps.google.com/?cid=8959070238965283266",
   "deskripsi": null,
   "deskripsi_sumber": null,
-  "catatan_riset": "Tidak ditemukan sumber yang menyebut nama ini. Mongabay menyebut \"Pulau Ampel\" di Balekambang, tetapi tidak ada bukti bahwa itu tempat yang sama.",
+  "catatan_riset": "Tidak ditemukan sumber yang menyebut nama ini. Mongabay menyebut \"Pulau Ampel\" di Balekambang, tetapi tidak ada bukti bahwa itu tempat yang sama. Ulasan pengunjung di Google Maps (2026-10-25) menyebut ada warung.",
   "kec_status": null,
-  "fasilitas_tanggal": null,
+  "fasilitas_tanggal": "2026-10-25",
   "peringatan": null
  },
  {
@@ -3425,15 +3429,19 @@
    "mushola": true,
    "parkir": true,
    "camp": true,
-   "penginapan": null
+   "penginapan": true
   },
-  "fasilitas_sumber": "https://www.popbela.com/lifestyle/travel/pantai-teluk-asmara-n3v01-00-m9g5t-0cmjc5",
+  "fasilitas_sumber": "https://www.popbela.com/lifestyle/travel/pantai-teluk-asmara-n3v01-00-m9g5t-0cmjc5 + https://maps.google.com/?cid=3704630875648759926",
   "deskripsi": "Pantai ini memiliki air biru kehijauan yang tenang, pasir putih, dan gugusan pulau kecil yang mirip Raja Ampat, dengan teluk yang menyerupai bentuk hati bila dilihat dari atas.",
   "deskripsi_sumber": "https://www.detik.com/jatim/foto/d-8206940/menikmati-keindahan-pantai-teluk-asmara",
-  "catatan_riset": "detikJatim dan Popbela menyebut lokasinya di Desa Tambakrejo, sedangkan sumber lain menulis Sitiarjo.",
+  "catatan_riset": "detikJatim dan Popbela menyebut lokasinya di Desa Tambakrejo, sedangkan sumber lain menulis Sitiarjo. Ulasan pengunjung di Google Maps (2026-12-29) menyebut ada penginapan.",
   "kec_status": null,
   "fasilitas_tanggal": null,
-  "peringatan": null
+  "peringatan": {
+   "kartu": "Berenang dilarang, ombak besar",
+   "teks": "Ulasan pengunjung di Google Maps (2026-09-27) menyebut tidak boleh berenang karena ombak tidak bersahabat.",
+   "sumber": "https://maps.google.com/?cid=3704630875648759926"
+  }
  },
  {
   "no": 69,
@@ -3910,18 +3918,18 @@
   "catatan": "",
   "gmaps": "https://www.google.com/maps?q=-8.428206,112.615393",
   "tiket_masuk": {
-   "harga": null,
-   "satuan": null,
-   "catatan": "",
-   "sumber": null,
-   "tanggal": null
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Menurut ulasan pengunjung di Google Maps.",
+   "sumber": "https://maps.google.com/?cid=5315171940102549067",
+   "tanggal": "2026-12-05"
   },
   "parkir": {
    "motor": null,
-   "mobil": null,
-   "catatan": "",
-   "sumber": null,
-   "tanggal": null
+   "mobil": 15000,
+   "catatan": "Menurut ulasan pengunjung di Google Maps.",
+   "sumber": "https://maps.google.com/?cid=5315171940102549067",
+   "tanggal": "2026-12-05"
   },
   "camp": {
    "tersedia": null,
@@ -3935,16 +3943,16 @@
    "toilet": null,
    "warung": null,
    "mushola": null,
-   "parkir": null,
+   "parkir": true,
    "camp": null,
    "penginapan": null
   },
-  "fasilitas_sumber": null,
+  "fasilitas_sumber": "https://maps.google.com/?cid=5315171940102549067",
   "deskripsi": null,
   "deskripsi_sumber": null,
-  "catatan_riset": "Tidak ditemukan sumber yang menyebut nama ini.",
+  "catatan_riset": "Tidak ditemukan sumber yang menyebut nama ini. Ulasan pengunjung di Google Maps (2026-12-05) menyebut ada parkir.",
   "kec_status": null,
-  "fasilitas_tanggal": null,
+  "fasilitas_tanggal": "2026-12-05",
   "peringatan": null
  },
  {
@@ -4118,11 +4126,11 @@
   "catatan": "",
   "gmaps": "https://www.google.com/maps?q=-8.405090,112.526512",
   "tiket_masuk": {
-   "harga": null,
-   "satuan": null,
-   "catatan": "",
-   "sumber": null,
-   "tanggal": null
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Menurut ulasan pengunjung di Google Maps.",
+   "sumber": "https://maps.google.com/?cid=9367239754628167807",
+   "tanggal": "2026-07-22"
   },
   "parkir": {
    "motor": null,
@@ -4143,16 +4151,16 @@
    "toilet": null,
    "warung": null,
    "mushola": null,
-   "parkir": null,
+   "parkir": true,
    "camp": null,
    "penginapan": null
   },
-  "fasilitas_sumber": null,
+  "fasilitas_sumber": "https://maps.google.com/?cid=9367239754628167807",
   "deskripsi": null,
   "deskripsi_sumber": null,
-  "catatan_riset": "Tidak ditemukan sumber yang menyebut nama ini. Pantai lain di Desa Sumberbening muncul di hasil pencarian.",
+  "catatan_riset": "Tidak ditemukan sumber yang menyebut nama ini. Pantai lain di Desa Sumberbening muncul di hasil pencarian. Ulasan pengunjung di Google Maps (2026-07-22) menyebut ada parkir.",
   "kec_status": null,
-  "fasilitas_tanggal": null,
+  "fasilitas_tanggal": "2026-07-22",
   "peringatan": null
  },
  {
@@ -4382,27 +4390,27 @@
    "tanggal": null
   },
   "camp": {
-   "tersedia": null,
+   "tersedia": true,
    "harga": null,
    "satuan": null,
-   "catatan": "",
-   "sumber": null,
-   "tanggal": null
+   "catatan": "Berkemah disebut di ulasan pengunjung Google Maps; tarif tidak disebut.",
+   "sumber": "https://maps.google.com/?cid=2659800110444598025",
+   "tanggal": "2025-04-02"
   },
   "fasilitas": {
    "toilet": null,
    "warung": null,
    "mushola": null,
    "parkir": null,
-   "camp": null,
+   "camp": true,
    "penginapan": null
   },
-  "fasilitas_sumber": null,
+  "fasilitas_sumber": "https://maps.google.com/?cid=2659800110444598025",
   "deskripsi": null,
   "deskripsi_sumber": null,
-  "catatan_riset": "",
+  "catatan_riset": "Ulasan pengunjung di Google Maps (2025-04-02) menyebut ada tempat berkemah.",
   "kec_status": null,
-  "fasilitas_tanggal": null,
+  "fasilitas_tanggal": "2025-04-02",
   "peringatan": null
  },
  {
@@ -4432,27 +4440,27 @@
    "tanggal": null
   },
   "camp": {
-   "tersedia": null,
+   "tersedia": true,
    "harga": null,
    "satuan": null,
-   "catatan": "",
-   "sumber": null,
-   "tanggal": null
+   "catatan": "Berkemah disebut di ulasan pengunjung Google Maps; tarif tidak disebut.",
+   "sumber": "https://maps.google.com/?cid=14863575383386762469",
+   "tanggal": "2025-04-02"
   },
   "fasilitas": {
    "toilet": null,
    "warung": null,
    "mushola": null,
    "parkir": null,
-   "camp": null,
+   "camp": true,
    "penginapan": null
   },
-  "fasilitas_sumber": null,
+  "fasilitas_sumber": "https://maps.google.com/?cid=14863575383386762469",
   "deskripsi": null,
   "deskripsi_sumber": null,
-  "catatan_riset": "",
+  "catatan_riset": "Ulasan pengunjung di Google Maps (2025-04-02) menyebut ada tempat berkemah.",
   "kec_status": null,
-  "fasilitas_tanggal": null,
+  "fasilitas_tanggal": "2025-04-02",
   "peringatan": null
  },
  {
@@ -4682,27 +4690,27 @@
    "tanggal": null
   },
   "camp": {
-   "tersedia": null,
+   "tersedia": true,
    "harga": null,
    "satuan": null,
-   "catatan": "",
-   "sumber": null,
-   "tanggal": null
+   "catatan": "Berkemah disebut di ulasan pengunjung Google Maps; tarif tidak disebut.",
+   "sumber": "https://maps.google.com/?cid=17754238484737651329",
+   "tanggal": "2025-04-07"
   },
   "fasilitas": {
    "toilet": null,
    "warung": null,
    "mushola": null,
    "parkir": null,
-   "camp": null,
+   "camp": true,
    "penginapan": null
   },
-  "fasilitas_sumber": null,
+  "fasilitas_sumber": "https://maps.google.com/?cid=17754238484737651329",
   "deskripsi": null,
   "deskripsi_sumber": null,
-  "catatan_riset": "",
+  "catatan_riset": "Ulasan pengunjung di Google Maps (2025-04-07) menyebut ada tempat berkemah.",
   "kec_status": null,
-  "fasilitas_tanggal": null,
+  "fasilitas_tanggal": "2025-04-07",
   "peringatan": null
  },
  {
@@ -5082,27 +5090,27 @@
    "tanggal": null
   },
   "camp": {
-   "tersedia": null,
+   "tersedia": true,
    "harga": null,
    "satuan": null,
-   "catatan": "",
-   "sumber": null,
-   "tanggal": null
+   "catatan": "Berkemah disebut di ulasan pengunjung Google Maps; tarif tidak disebut.",
+   "sumber": "https://maps.google.com/?cid=8754188461259127603",
+   "tanggal": "2026-12-06"
   },
   "fasilitas": {
    "toilet": null,
    "warung": null,
    "mushola": null,
    "parkir": null,
-   "camp": null,
+   "camp": true,
    "penginapan": null
   },
-  "fasilitas_sumber": null,
+  "fasilitas_sumber": "https://maps.google.com/?cid=8754188461259127603",
   "deskripsi": null,
   "deskripsi_sumber": null,
-  "catatan_riset": "",
+  "catatan_riset": "Ulasan pengunjung di Google Maps (2026-12-06) menyebut ada tempat berkemah.",
   "kec_status": null,
-  "fasilitas_tanggal": null,
+  "fasilitas_tanggal": "2026-12-06",
   "peringatan": null
  },
  {
@@ -5118,41 +5126,41 @@
   "catatan": "",
   "gmaps": "https://www.google.com/maps?q=-8.407483,112.573002",
   "tiket_masuk": {
-   "harga": null,
-   "satuan": null,
-   "catatan": "",
-   "sumber": null,
-   "tanggal": null
+   "harga": 10000,
+   "satuan": "per orang",
+   "catatan": "Menurut ulasan pengunjung di Google Maps.",
+   "sumber": "https://maps.google.com/?cid=4705689885419858035",
+   "tanggal": "2026-10-05"
   },
   "parkir": {
    "motor": null,
-   "mobil": null,
-   "catatan": "",
-   "sumber": null,
-   "tanggal": null
+   "mobil": 15000,
+   "catatan": "Menurut ulasan pengunjung di Google Maps.",
+   "sumber": "https://maps.google.com/?cid=4705689885419858035",
+   "tanggal": "2026-10-05"
   },
   "camp": {
-   "tersedia": null,
+   "tersedia": true,
    "harga": null,
    "satuan": null,
-   "catatan": "",
-   "sumber": null,
-   "tanggal": null
+   "catatan": "Berkemah disebut di ulasan pengunjung Google Maps; tarif tidak disebut.",
+   "sumber": "https://maps.google.com/?cid=4705689885419858035",
+   "tanggal": "2026-10-05"
   },
   "fasilitas": {
    "toilet": null,
-   "warung": null,
+   "warung": true,
    "mushola": null,
-   "parkir": null,
-   "camp": null,
+   "parkir": true,
+   "camp": true,
    "penginapan": null
   },
-  "fasilitas_sumber": null,
+  "fasilitas_sumber": "https://maps.google.com/?cid=4705689885419858035",
   "deskripsi": null,
   "deskripsi_sumber": null,
-  "catatan_riset": "",
+  "catatan_riset": "Ulasan pengunjung di Google Maps (2026-10-05) menyebut ada tempat berkemah, warung, parkir.",
   "kec_status": null,
-  "fasilitas_tanggal": null,
+  "fasilitas_tanggal": "2026-10-05",
   "peringatan": null
  },
  {
@@ -5332,27 +5340,27 @@
    "tanggal": null
   },
   "camp": {
-   "tersedia": null,
+   "tersedia": true,
    "harga": null,
    "satuan": null,
-   "catatan": "",
-   "sumber": null,
-   "tanggal": null
+   "catatan": "Berkemah disebut di ulasan pengunjung Google Maps; tarif tidak disebut.",
+   "sumber": "https://maps.google.com/?cid=1059203102893948828",
+   "tanggal": "2025-04-05"
   },
   "fasilitas": {
    "toilet": null,
    "warung": null,
    "mushola": null,
-   "parkir": null,
-   "camp": null,
+   "parkir": true,
+   "camp": true,
    "penginapan": null
   },
-  "fasilitas_sumber": null,
+  "fasilitas_sumber": "https://maps.google.com/?cid=1059203102893948828",
   "deskripsi": null,
   "deskripsi_sumber": null,
-  "catatan_riset": "",
+  "catatan_riset": "Ulasan pengunjung di Google Maps (2025-11-13) menyebut ada tempat berkemah, parkir.",
   "kec_status": null,
-  "fasilitas_tanggal": null,
+  "fasilitas_tanggal": "2025-11-13",
   "peringatan": null
  },
  {

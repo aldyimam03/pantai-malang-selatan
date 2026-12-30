@@ -7202,6 +7202,81 @@
      "kelembapan": 79
     }
    ]
+  },
+  "Pantai Gladakan": {
+   "adm4": "35.07.29.2002",
+   "desa": "Gajahrejo",
+   "kecamatan": "Gedangan",
+   "lokasiBmkg": {
+    "lat": -8.3890622796,
+    "lon": 112.6318631358
+   },
+   "ramalan": [
+    {
+     "waktu": "2026-12-30 12:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 1.9,
+     "arahAngin": "SE",
+     "kelembapan": 87
+    },
+    {
+     "waktu": "2026-12-30 15:00 WIB",
+     "suhu": 27,
+     "cuaca": "Hujan Petir",
+     "anginKmJam": 2.7,
+     "arahAngin": "E",
+     "kelembapan": 86
+    },
+    {
+     "waktu": "2026-12-30 18:00 WIB",
+     "suhu": 26,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.4,
+     "arahAngin": "NE",
+     "kelembapan": 96
+    },
+    {
+     "waktu": "2026-12-30 21:00 WIB",
+     "suhu": 25,
+     "cuaca": "Udara Kabur",
+     "anginKmJam": 6.9,
+     "arahAngin": "N",
+     "kelembapan": 89
+    },
+    {
+     "waktu": "2026-12-31 00:00 WIB",
+     "suhu": 24,
+     "cuaca": "Hujan Ringan",
+     "anginKmJam": 3.6,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 03:00 WIB",
+     "suhu": 24,
+     "cuaca": "Kabut/Asap",
+     "anginKmJam": 4.8,
+     "arahAngin": "N",
+     "kelembapan": 92
+    },
+    {
+     "waktu": "2026-12-31 06:00 WIB",
+     "suhu": 27,
+     "cuaca": "Berawan",
+     "anginKmJam": 3.8,
+     "arahAngin": "NE",
+     "kelembapan": 82
+    },
+    {
+     "waktu": "2026-12-31 09:00 WIB",
+     "suhu": 29,
+     "cuaca": "Berawan",
+     "anginKmJam": 7.5,
+     "arahAngin": "SE",
+     "kelembapan": 78
+    }
+   ]
   }
  }
 }
